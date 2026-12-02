@@ -126,12 +126,12 @@ dressed as real.</p></div><div class="filmwrap"><button class="farrow" id="fprev
 <figcaption><b>P5</b> TCGA-BRCA Multi-Omics</figcaption></figure><figure class="frame"><img src="assets/img/P2.png" alt="Readmission Prediction" loading="lazy">
 <figcaption><b>P2</b> Readmission Prediction</figcaption></figure><figure class="frame"><img src="assets/img/P11.png" alt="Clinical NLP" loading="lazy">
 <figcaption><b>P11</b> Clinical NLP</figcaption></figure><figure class="frame"><img src="assets/img/P3.png" alt="HL7 → FHIR → OMOP Engine" loading="lazy">
-<figcaption><b>P3</b> HL7 → FHIR → OMOP Engine</figcaption></figure><figure class="frame"><img src="assets/img/P8.png" alt="FHIR Mini-Demo" loading="lazy">
-<figcaption><b>P8</b> FHIR Mini-Demo</figcaption></figure><figure class="frame"><img src="assets/img/P9.png" alt="Diabetes Readmission Dashboard" loading="lazy">
-<figcaption><b>P9</b> Diabetes Readmission Dashboard</figcaption></figure><figure class="frame"><img src="assets/img/P10.png" alt="Hospital KPI Dashboard" loading="lazy">
+<figcaption><b>P3</b> HL7 → FHIR → OMOP Engine</figcaption></figure><figure class="frame"><img src="assets/img/P8.png" alt="FHIR R4 Data Pipeline" loading="lazy">
+<figcaption><b>P8</b> FHIR R4 Data Pipeline</figcaption></figure><figure class="frame"><img src="assets/img/P9.png" alt="Diabetes Readmission Analytics" loading="lazy">
+<figcaption><b>P9</b> Diabetes Readmission Analytics</figcaption></figure><figure class="frame"><img src="assets/img/P10.png" alt="Hospital KPI Dashboard" loading="lazy">
 <figcaption><b>P10</b> Hospital KPI Dashboard</figcaption></figure><figure class="frame"><img src="assets/img/P6.png" alt="Operations & Quality Intelligence" loading="lazy">
-<figcaption><b>P6</b> Operations & Quality Intelligence</figcaption></figure><figure class="frame"><img src="assets/img/P7.png" alt="SQL Patient Database" loading="lazy">
-<figcaption><b>P7</b> SQL Patient Database</figcaption></figure></div><button class="farrow" id="fnext" aria-label="Next">›</button></div>
+<figcaption><b>P6</b> Operations & Quality Intelligence</figcaption></figure><figure class="frame"><img src="assets/img/P7.png" alt="Clinical Database & SQL Analytics" loading="lazy">
+<figcaption><b>P7</b> Clinical Database & SQL Analytics</figcaption></figure></div><button class="farrow" id="fnext" aria-label="Next">›</button></div>
 <p class="filmhint">Drag, use the arrows, or just watch — it moves on its own</p>
 <div style="height:26px"></div><div class="filters" id="filters"></div><div class="grid" id="grid"><article class="card reveal" data-layer="Genomics">
 <div class="thumb"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline" loading="lazy"></div>
@@ -152,8 +152,8 @@ dressed as real.</p></div><div class="filmwrap"><button class="farrow" id="fprev
 <div class="thumb"><img src="assets/img/P2.png" alt="Readmission Prediction" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="pid2">P2</span><span class="lay2">Clinical ML</span></div><h3>Readmission Prediction</h3><p class="tag">Calibrated risk, audited fairness</p>
 <p class="obj"><span>Objective</span>Predict 30-day readmission without leaking patients between train and test.</p>
-<p class="obj"><span>Outcome</span></p><ul><li>Patient-level split — zero leakage</li><li>AUC 0.642, ECE 0.0069; top-decile lift 2.15×</li><li>SHAP explanations + fairness slices + model card</li></ul>
-<p class="skills">XGBoost · SHAP · fairness</p><a class="btn" href="assets/pdf/P2_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Clinical ML">
+<p class="obj"><span>Outcome</span></p><ul><li>Patient-level split — zero leakage; bootstrap CIs</li><li>Gradient boosting AUROC 0.669, ECE 0.0055; top-20% captures 38% of readmissions</li><li>Fairness audit: sex parity close; discrimination weakens at 90+</li></ul>
+<p class="skills">Gradient boosting · calibration · fairness</p><a class="btn" href="assets/pdf/P2_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Clinical ML">
 <div class="thumb"><img src="assets/img/P11.png" alt="Clinical NLP" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="pid2">P11</span><span class="lay2">Clinical ML</span></div><h3>Clinical NLP</h3><p class="tag">Notes into structure</p>
 <p class="obj"><span>Objective</span>De-identify clinical notes and extract medications and problems with negation.</p>
@@ -164,31 +164,31 @@ dressed as real.</p></div><div class="filmwrap"><button class="farrow" id="fprev
 <p class="obj"><span>Objective</span>Parse an HL7 v2 feed into FHIR R4 and transform it to OMOP CDM losslessly.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>773 HL7 messages reconciled exactly, stage to stage</li><li>99.24% measurement concept coverage</li><li>Edge cases logged — never silently dropped</li></ul>
 <p class="skills">HL7 v2 · FHIR R4 · OMOP CDM</p><a class="btn" href="assets/pdf/P3_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Interoperability">
-<div class="thumb"><img src="assets/img/P8.png" alt="FHIR Mini-Demo" loading="lazy"></div>
-<div class="cbody"><div class="meta"><span class="pid2">P8</span><span class="lay2">Interoperability</span></div><h3>FHIR Mini-Demo</h3><p class="tag">A live FHIR client</p>
-<p class="obj"><span>Objective</span>Query a live FHIR server and turn resources into analysis-ready cohorts.</p>
-<p class="obj"><span>Outcome</span></p><ul><li>1,711 LOINC observations from a live HAPI run</li><li>HbA1c cohort: 32.3% above the diabetes threshold</li><li>Sandbox artifacts flagged, not reported</li></ul>
-<p class="skills">FHIR REST · LOINC · DQ judgment</p><a class="btn" href="assets/pdf/P8_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
-<div class="thumb"><img src="assets/img/P9.png" alt="Diabetes Readmission Dashboard" loading="lazy"></div>
-<div class="cbody"><div class="meta"><span class="pid2">P9</span><span class="lay2">Hospital Analytics</span></div><h3>Diabetes Readmission Dashboard</h3><p class="tag">Who comes back, and why</p>
+<div class="thumb"><img src="assets/img/P8.png" alt="FHIR R4 Data Pipeline" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P8</span><span class="lay2">Interoperability</span></div><h3>FHIR R4 Data Pipeline</h3><p class="tag">Query, validate, normalize, produce</p>
+<p class="obj"><span>Objective</span>Pull live FHIR data, measure its quality, normalize it — then emit valid FHIR back.</p>
+<p class="obj"><span>Outcome</span></p><ul><li>3,591 resources snapshotted; 96.6% of Observations valid, errors taxonomized</li><li>UCUM harmonization + plausibility flags on 2,995 tidy rows</li><li>ICU alarms → FHIR DetectedIssue bundle, POST + read-back verified</li></ul>
+<p class="skills">FHIR R4 · LOINC/UCUM · validation</p><a class="btn" href="assets/pdf/P8_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
+<div class="thumb"><img src="assets/img/P9.png" alt="Diabetes Readmission Analytics" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P9</span><span class="lay2">Hospital Analytics</span></div><h3>Diabetes Readmission Analytics</h3><p class="tag">Who comes back, and why</p>
 <p class="obj"><span>Objective</span>Explain 30-day readmission across 130 US hospitals with adjusted effects.</p>
-<p class="obj"><span>Outcome</span></p><ul><li>99,343 eligible encounters; 11.39% readmitted</li><li>Prior visits dominate: adjusted OR 3.34</li><li>Eligibility rules that respect competing outcomes</li></ul>
-<p class="skills">SQL · adjusted ORs · ICD-9 honesty</p><a class="btn" href="assets/pdf/P9_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
+<p class="obj"><span>Outcome</span></p><ul><li>99,340 eligible encounters; 11.39% readmitted (8.98% first encounter)</li><li>Each prior stay: OR 1.31; transfers to rehab: OR 2.67</li><li>Two-field discharge follow-up list for the quality team</li></ul>
+<p class="skills">Adjusted ORs · DQ audit · ICD-9 honesty</p><a class="btn" href="assets/pdf/P9_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
 <div class="thumb"><img src="assets/img/P10.png" alt="Hospital KPI Dashboard" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="pid2">P10</span><span class="lay2">Hospital Analytics</span></div><h3>Hospital KPI Dashboard</h3><p class="tag">Capacity, flow, cost — one view</p>
-<p class="obj"><span>Objective</span>Model hospital capacity and cost drivers in a production Power BI design.</p>
-<p class="obj"><span>Outcome</span></p><ul><li>100,000 admissions; exact daily census</li><li>Modeled occupancy 60.2%, assumption labelled</li><li>Full Power BI model: 16 DAX measures</li></ul>
-<p class="skills">Power BI · DAX · star schema</p><a class="btn" href="assets/pdf/P10_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
+<p class="obj"><span>Objective</span>Precisely defined KPIs in a working 3-page dashboard, plus a capacity model.</p>
+<p class="obj"><span>Outcome</span></p><ul><li>29,561 encounters; ED 154.8/1,000 pt-yrs; coverage 52.5% (Synthea, labelled)</li><li>Top 5 patients = 50.9% of readmissions</li><li>Capacity model: exact census, modeled occupancy 60.2%</li></ul>
+<p class="skills">Streamlit · Power BI/DAX · star schema</p><a class="btn" href="assets/pdf/P10_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
 <div class="thumb"><img src="assets/img/P6.png" alt="Operations & Quality Intelligence" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="pid2">P6</span><span class="lay2">Hospital Analytics</span></div><h3>Operations & Quality Intelligence</h3><p class="tag">Signals, not noise</p>
 <p class="obj"><span>Objective</span>Separate real quality signals from random variation, then size the beds.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>Risk-adjusted funnel plots for 10 departments</li><li>SPC: zero special-cause signals in 23 months</li><li>Simulation: +20% demand needs +150 beds</li></ul>
 <p class="skills">Funnel plots · SPC · simulation</p><a class="btn" href="assets/pdf/P6_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Foundation">
-<div class="thumb"><img src="assets/img/P7.png" alt="SQL Patient Database" loading="lazy"></div>
-<div class="cbody"><div class="meta"><span class="pid2">P7</span><span class="lay2">Foundation</span></div><h3>SQL Patient Database</h3><p class="tag">The EHR, modeled cleanly</p>
-<p class="obj"><span>Objective</span>Design an 8-table patient database that rebuilds deterministically.</p>
-<p class="obj"><span>Outcome</span></p><ul><li>8 tables, ICD-10, 16 report queries</li><li>Deterministic rebuild verified byte-for-byte</li><li>Every data-quality check at zero</li></ul>
-<p class="skills">SQL · schema design · EHR modeling</p><a class="btn" href="assets/pdf/P7_case_study.pdf">Case study ↗</a></div></article></div></section>
+<div class="thumb"><img src="assets/img/P7.png" alt="Clinical Database & SQL Analytics" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P7</span><span class="lay2">Foundation</span></div><h3>Clinical Database & SQL Analytics</h3><p class="tag">The EHR, modeled cleanly</p>
+<p class="obj"><span>Objective</span>A constraint-enforced clinical database with audited ETL and verified analytics.</p>
+<p class="obj"><span>Outcome</span></p><ul><li>53,346 encounters · 299,255 observations; SNOMED/LOINC/RxNorm explicit</li><li>SQL ↔ Python cross-check exact: 1,102 stays, 373 readmissions</li><li>15 analytical queries + measured index optimization</li></ul>
+<p class="skills">SQL · ETL audit · terminology</p><a class="btn" href="assets/pdf/P7_case_study.pdf">Case study ↗</a></div></article></div></section>
 <section class="research" id="research"><div class="shead"><div class="sno">02 — RESEARCH · PUBLISHED PAPER</div>
 <h2>Proteomics × bioinformatics<br><em>for brain-injury biomarkers</em></h2>
 <p class="ssub"><b style="color:var(--ink)">Integration of Proteomics and Bioinformatics in Traumatic Brain Injury
