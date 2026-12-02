@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed — Biomedical Informatics | Clinical Genomics & Hospital Data Systems</title>
+<meta name="description" content="Eleven executed biomedical informatics projects: genomics pipelines, FHIR interoperability, clinical prediction and hospital operations. Every number reproducible.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05070d;--panel:#0b0f1a;--line:#1c2436;--ink:#eef2f8;--mut:#93a1b8;--teal:#2dd4bf;--coral:#ff5c39;--gold:#e8c15a}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font-family:'Space Grotesk',system-ui,sans-serif;overflow-x:hidden}
+::selection{background:var(--teal);color:#04211c}
+#boot{position:fixed;inset:0;background:#04060b;z-index:99;display:flex;align-items:center;justify-content:center;transition:opacity .7s}
+#boot.done{opacity:0;pointer-events:none}.term{font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1.9;color:#c7d2e4;background:#0a0e18;border:1px solid var(--line);border-radius:14px;padding:26px 30px;max-width:520px;width:90%}
+.term b{color:var(--teal)} .term .ok{color:var(--teal)}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 28px;mix-blend-mode:difference}
+.logo{font-weight:700;letter-spacing:.14em}.logo span{color:var(--coral)}
+nav .links a{color:#fff;text-decoration:none;margin-left:22px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;padding:120px 6vw 60px;gap:30px;position:relative}
+.kicker{color:var(--coral);letter-spacing:.35em;font-size:12px;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:'Fraunces',serif;font-weight:560;font-size:clamp(56px,9vw,124px);line-height:.95}
+h1 em{font-style:italic;color:var(--teal)}
+.hero p.lead{color:var(--mut);font-size:19px;line-height:1.65;max-width:560px;margin:24px 0}
+.cta{display:inline-block;background:var(--ink);color:#05070d;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:600}
+.cta.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:10px}
+#helixwrap{position:relative;height:560px}
+#helix{width:100%;height:100%}
+.dimbtn{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);background:rgba(10,14,24,.8);border:1px solid var(--line);color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer;font-family:inherit}
+.dimbtn i{color:var(--coral);font-style:normal}
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite;font-family:'JetBrains Mono',monospace;color:var(--mut)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:90px 6vw}.shead{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+h2{font-family:'Fraunces',serif;font-size:clamp(34px,5vw,58px);font-weight:560}h2 em{color:var(--coral);font-style:italic}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.stat .n{font-size:42px;font-weight:700;color:var(--teal)}.stat .l{color:var(--mut);margin-top:6px}
+.film{display:flex;gap:16px;overflow-x:auto;padding:10px 2px 18px;scroll-snap-type:x mandatory}
+.frame{flex:0 0 340px;scroll-snap-align:start;background:#0a0e18;border:1px solid var(--line);border-radius:10px;padding:10px}
+.frame img{width:100%;height:210px;object-fit:cover;border-radius:6px;background:#fff}
+.frame figcaption{padding:10px 4px 4px;color:var(--mut);font-size:14px}.frame b{color:var(--gold)}
+.filters button{margin:0 8px 18px 0;padding:9px 18px;border-radius:999px;border:1px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer;font-family:inherit}
+.filters button.on{background:var(--teal);color:#04211c;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);border-color:var(--teal)}
+.thumb{position:relative}.thumb img{width:100%;height:200px;object-fit:cover;background:#fff;display:block}
+.pid{position:absolute;top:12px;left:12px;background:#05070d;color:var(--gold);padding:5px 11px;border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:12px}
+.cbody{padding:20px}.layer{color:var(--coral);font-size:11px;letter-spacing:.25em;text-transform:uppercase}
+.card h3{font-size:22px;margin:8px 0 4px}.tag{color:var(--mut);font-style:italic;font-family:'Fraunces',serif}
+.card ul{padding-left:17px;line-height:1.55;color:#c7d2e4;margin:12px 0}.skills{color:var(--mut);font-size:13px;font-family:'JetBrains Mono',monospace}
+.btn{display:inline-block;margin-top:14px;color:var(--teal);text-decoration:none;border:1px solid var(--teal);padding:8px 16px;border-radius:999px}
+.btn:hover{background:var(--teal);color:#04211c}
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.step{border-top:2px solid var(--line);padding-top:18px}.step .no{font-family:'JetBrains Mono',monospace;font-size:44px;color:transparent;-webkit-text-stroke:1.5px var(--teal)}
+.step h3{margin:10px 0 6px}.step p{color:var(--mut);line-height:1.6}
+table{width:100%;border-collapse:collapse;background:var(--panel)}td{border:1px solid var(--line);padding:13px 16px;line-height:1.5}
+td:first-child{color:var(--gold);white-space:nowrap;font-weight:600}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about p{color:var(--mut);line-height:1.75;font-size:17px}.about p b{color:var(--ink)}
+.bigcta{text-align:center;padding:110px 6vw}.bigcta h2{font-size:clamp(40px,7vw,84px)}
+footer{border-top:1px solid var(--line);padding:26px 6vw;color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr}#helixwrap{height:380px}.about{grid-template-columns:1fr}nav .links{display:none}}
+</style></head><body>
+<div id="boot"><div class="term" id="term"></div></div>
+<nav><div class="logo">MOHAMED<span>.</span>BIO</div><div class="links">
+<a href="#work">Work</a><a href="#projects">Projects</a><a href="#method">Method</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header class="hero"><div>
+<div class="kicker">Biomedical Informatics · Clinical Genomics &amp; Hospital Data Systems</div>
+<h1>The human<br>behind the <em>data.</em></h1>
+<p class="lead">Eleven executed projects across genomics pipelines, FHIR interoperability, clinical
+prediction and hospital operations. Every number on this page was produced by a run you can
+reproduce — assumptions labelled, null findings reported, synthetic data never dressed as real.</p>
+<a class="cta" href="#projects">Explore the work ↗</a><a class="cta ghost" href="assets/pdf/one_pager.pdf">One-pager PDF</a>
+</div><div id="helixwrap"><canvas id="helix"></canvas>
+<button class="dimbtn" id="dimbtn"><i>●</i> Click to explore the data dimension</button></div></header>
+<div class="marquee"><div id="mq"></div></div>
+<section><div class="stats">
+<div class="stat reveal"><div class="n" data-n="11">0</div><div class="l">executed projects</div></div>
+<div class="stat reveal"><div class="n" data-n="271">0</div><div class="l">automated verification checks passing</div></div>
+<div class="stat reveal"><div class="n" data-n="310">0</div><div class="l">thousand+ real records analyzed</div></div>
+<div class="stat reveal"><div class="n" data-n="4">0</div><div class="l">layers: foundation → flagship</div></div>
+</div></section>
+<section id="work"><div class="shead"><h2>Selected work — <em>where evidence takes visual form.</em></h2></div>
+<div class="film"><figure class="frame"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline">
+<figcaption><b>P1</b> Clinical Genomics FHIR Pipeline</figcaption></figure><figure class="frame"><img src="assets/img/P4.png" alt="Production RNA-seq Pipeline">
+<figcaption><b>P4</b> Production RNA-seq Pipeline</figcaption></figure><figure class="frame"><img src="assets/img/P5.png" alt="TCGA-BRCA Multi-Omics">
+<figcaption><b>P5</b> TCGA-BRCA Multi-Omics</figcaption></figure><figure class="frame"><img src="assets/img/P2.png" alt="Readmission Prediction">
+<figcaption><b>P2</b> Readmission Prediction</figcaption></figure><figure class="frame"><img src="assets/img/P11.png" alt="Clinical NLP">
+<figcaption><b>P11</b> Clinical NLP</figcaption></figure><figure class="frame"><img src="assets/img/P3.png" alt="HL7 → FHIR → OMOP Engine">
+<figcaption><b>P3</b> HL7 → FHIR → OMOP Engine</figcaption></figure><figure class="frame"><img src="assets/img/P8.png" alt="FHIR Mini-Demo">
+<figcaption><b>P8</b> FHIR Mini-Demo</figcaption></figure><figure class="frame"><img src="assets/img/P9.png" alt="Diabetes Readmission Dashboard">
+<figcaption><b>P9</b> Diabetes Readmission Dashboard</figcaption></figure><figure class="frame"><img src="assets/img/P10.png" alt="Hospital KPI Dashboard">
+<figcaption><b>P10</b> Hospital KPI Dashboard</figcaption></figure><figure class="frame"><img src="assets/img/P6.png" alt="Operations & Quality Intelligence">
+<figcaption><b>P6</b> Operations & Quality Intelligence</figcaption></figure><figure class="frame"><img src="assets/img/P7.png" alt="SQL Patient Database">
+<figcaption><b>P7</b> SQL Patient Database</figcaption></figure></div></section>
+<section id="projects"><div class="shead"><h2>All eleven <em>projects.</em></h2></div>
+<div class="filters" id="filters"></div><div class="grid" id="grid"><article class="card reveal" data-layer="Genomics">
+<div class="thumb"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline figure" loading="lazy">
+<span class="pid">P1</span></div><div class="cbody"><div class="layer">Genomics</div>
+<h3>Clinical Genomics FHIR Pipeline</h3><p class="tag">From variant to bedside alert</p><ul><li>21 ClinVar variants annotated live by Ensembl VEP</li><li>FHIR Genomics bundle validated programmatically</li><li>3 high CDS alerts: BRCA1 + TP53 pathways</li></ul><p class="skills">FHIR Genomics · VEP · ClinVar · CDS</p>
+<a class="btn" href="assets/pdf/P1_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Genomics">
+<div class="thumb"><img src="assets/img/P4.png" alt="Production RNA-seq Pipeline figure" loading="lazy">
+<span class="pid">P4</span></div><div class="cbody"><div class="layer">Genomics</div>
+<h3>Production RNA-seq Pipeline</h3><p class="tag">Nextflow, end to end</p><ul><li>21/21 Nextflow tasks on full-depth ENA yeast data</li><li>Salmon mapping 48.7% — unmapped rRNA documented</li><li>11 DE genes: the phosphate regulon answers</li></ul><p class="skills">Nextflow · Salmon · DESeq2</p>
+<a class="btn" href="assets/pdf/P4_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Genomics">
+<div class="thumb"><img src="assets/img/P5.png" alt="TCGA-BRCA Multi-Omics figure" loading="lazy">
+<span class="pid">P5</span></div><div class="cbody"><div class="layer">Genomics</div>
+<h3>TCGA-BRCA Multi-Omics</h3><p class="tag">Cancer genomes, honestly powered</p><ul><li>195 tumors + 50 normals from GDC open access</li><li>6,848 DE genes; TP53 53%, PIK3CA 28.4%</li><li>Survival underpowered — stated, not dressed up</li></ul><p class="skills">GDC · DESeq2 · Cox models</p>
+<a class="btn" href="assets/pdf/P5_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Clinical ML">
+<div class="thumb"><img src="assets/img/P2.png" alt="Readmission Prediction figure" loading="lazy">
+<span class="pid">P2</span></div><div class="cbody"><div class="layer">Clinical ML</div>
+<h3>Readmission Prediction</h3><p class="tag">Calibrated risk, audited fairness</p><ul><li>Patient-level split — zero leakage</li><li>AUC 0.642, ECE 0.0069; top-decile lift 2.15×</li><li>SHAP explanations + fairness slices + model card</li></ul><p class="skills">XGBoost · SHAP · fairness</p>
+<a class="btn" href="assets/pdf/P2_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Clinical ML">
+<div class="thumb"><img src="assets/img/P11.png" alt="Clinical NLP figure" loading="lazy">
+<span class="pid">P11</span></div><div class="cbody"><div class="layer">Clinical ML</div>
+<h3>Clinical NLP</h3><p class="tag">Notes into structure</p><ul><li>4,966 real clinical notes</li><li>De-identification F1 0.917 on seeded ground truth</li><li>8,427 medication mentions validated via RxNorm</li></ul><p class="skills">NLP · de-id · RxNorm · NegEx</p>
+<a class="btn" href="assets/pdf/P11_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Interoperability">
+<div class="thumb"><img src="assets/img/P3.png" alt="HL7 → FHIR → OMOP Engine figure" loading="lazy">
+<span class="pid">P3</span></div><div class="cbody"><div class="layer">Interoperability</div>
+<h3>HL7 → FHIR → OMOP Engine</h3><p class="tag">Three standards, one truth</p><ul><li>773 HL7 messages reconciled exactly, stage to stage</li><li>99.24% measurement concept coverage</li><li>Edge cases logged — never silently dropped</li></ul><p class="skills">HL7 v2 · FHIR R4 · OMOP CDM</p>
+<a class="btn" href="assets/pdf/P3_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Interoperability">
+<div class="thumb"><img src="assets/img/P8.png" alt="FHIR Mini-Demo figure" loading="lazy">
+<span class="pid">P8</span></div><div class="cbody"><div class="layer">Interoperability</div>
+<h3>FHIR Mini-Demo</h3><p class="tag">A live FHIR client</p><ul><li>1,711 LOINC observations from a live HAPI run</li><li>HbA1c cohort: 32.3% above the diabetes threshold</li><li>Sandbox artifacts flagged, not reported</li></ul><p class="skills">FHIR REST · LOINC · DQ judgment</p>
+<a class="btn" href="assets/pdf/P8_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
+<div class="thumb"><img src="assets/img/P9.png" alt="Diabetes Readmission Dashboard figure" loading="lazy">
+<span class="pid">P9</span></div><div class="cbody"><div class="layer">Hospital Analytics</div>
+<h3>Diabetes Readmission Dashboard</h3><p class="tag">Who comes back, and why</p><ul><li>99,343 eligible encounters; 11.39% readmitted</li><li>Prior visits dominate: adjusted OR 3.34</li><li>Eligibility rules that respect competing outcomes</li></ul><p class="skills">SQL · adjusted ORs · ICD-9 honesty</p>
+<a class="btn" href="assets/pdf/P9_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
+<div class="thumb"><img src="assets/img/P10.png" alt="Hospital KPI Dashboard figure" loading="lazy">
+<span class="pid">P10</span></div><div class="cbody"><div class="layer">Hospital Analytics</div>
+<h3>Hospital KPI Dashboard</h3><p class="tag">Capacity, flow, cost — one view</p><ul><li>100,000 admissions; exact daily census</li><li>Modeled occupancy 60.2%, assumption labelled</li><li>Full Power BI model: 16 DAX measures</li></ul><p class="skills">Power BI · DAX · star schema</p>
+<a class="btn" href="assets/pdf/P10_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
+<div class="thumb"><img src="assets/img/P6.png" alt="Operations & Quality Intelligence figure" loading="lazy">
+<span class="pid">P6</span></div><div class="cbody"><div class="layer">Hospital Analytics</div>
+<h3>Operations & Quality Intelligence</h3><p class="tag">Signals, not noise</p><ul><li>Risk-adjusted funnel plots for 10 departments</li><li>SPC: zero special-cause signals in 23 months</li><li>Simulation: +20% demand needs +150 beds</li></ul><p class="skills">Funnel plots · SPC · simulation</p>
+<a class="btn" href="assets/pdf/P6_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Foundation">
+<div class="thumb"><img src="assets/img/P7.png" alt="SQL Patient Database figure" loading="lazy">
+<span class="pid">P7</span></div><div class="cbody"><div class="layer">Foundation</div>
+<h3>SQL Patient Database</h3><p class="tag">The EHR, modeled cleanly</p><ul><li>8 tables, ICD-10, 16 report queries</li><li>Deterministic rebuild verified byte-for-byte</li><li>Every data-quality check at zero</li></ul><p class="skills">SQL · schema design · EHR modeling</p>
+<a class="btn" href="assets/pdf/P7_case_study.pdf">Case study ↗</a></div></article></div></section>
+<section id="method"><div class="shead"><h2>How the work <em>earns trust.</em></h2></div>
+<div class="method">
+<div class="step reveal"><div class="no">01</div><h3>Provenance first</h3><p>Real public data with citations and snapshots — GDC, UCI, ClinVar, ENA, HAPI FHIR. Synthetic feeds are labelled synthetic, always.</p></div>
+<div class="step reveal"><div class="no">02</div><h3>Execute, don't describe</h3><p>Pipelines run, models train, messages reconcile. If a number appears here, a script produced it and a test re-derived it.</p></div>
+<div class="step reveal"><div class="no">03</div><h3>Verify adversarially</h3><p>Patient-level splits against leakage, funnel limits against noise, negative tests against validators that agree with everything.</p></div>
+<div class="step reveal"><div class="no">04</div><h3>Report the nulls</h3><p>Underpowered survival, uniform synthetic departments, a weak name detector — the limits ship beside the headlines.</p></div>
+</div></section>
+<section id="skills"><div class="shead"><h2>Skills <em>matrix.</em></h2></div><table>
+<tr><td>Interoperability</td><td>HL7 v2 · FHIR R4 incl. Genomics Reporting · OMOP CDM · LOINC / ICD-10 / RxNorm / SNOMED</td></tr>
+<tr><td>Genomics</td><td>Nextflow · Salmon · DESeq2 · Ensembl VEP · ClinVar · GDC/TCGA · variant interpretation</td></tr>
+<tr><td>Clinical ML</td><td>Calibrated prediction · SHAP · fairness auditing · clinical NLP &amp; de-identification</td></tr>
+<tr><td>Hospital operations</td><td>Power BI + DAX · KPI design · funnel plots · SPC · Monte Carlo capacity simulation</td></tr>
+<tr><td>Data engineering</td><td>SQL modeling · Python pipelines · star schemas · data-quality frameworks</td></tr>
+</table></section>
+<section class="about"><div><h2>He goes by <em>Mohamed.</em></h2></div>
+<div><p>A biomedical informatician working where <b>genomes meet hospital systems</b> — building
+pipelines that turn variants into FHIR reports, encounters into calibrated risk, and admissions
+into capacity decisions. The through-line of this portfolio is simple: <b>clinical meaning
+survives every transformation</b>, from HL7 segment to OMOP row to boardroom KPI.</p></div></section>
+<section class="bigcta" id="contact"><h2>Let's build<br><em>your</em> system.</h2>
+<p style="color:var(--mut);margin:18px 0 26px">Genomics pipelines · FHIR interoperability · hospital analytics</p>
+<a class="cta" href="assets/pdf/one_pager.pdf">Download the one-pager</a></section>
+<footer><span>Biomedical Informatics portfolio — 11 projects, executed &amp; verified</span>
+<span>Data: GDC · UCI · ClinVar · ENA · HAPI FHIR · Kaggle (Apache 2.0)</span></footer>
+<script>
+// boot terminal
+const lines=['<b>mohamed@bio</b> ~ zsh','$ portfolio start','<span class="ok">✔</span> genomics pipelines ......... P1 · P4 · P5','<span class="ok">✔</span> interoperability ........... P3 · P8','<span class="ok">✔</span> clinical ML ................ P2 · P11','<span class="ok">✔</span> hospital analytics ......... P6 · P9 · P10','<span class="ok">✔</span> foundation ................. P7','<span class="ok">➜</span> 271 checks passing — ready'];
+const term=document.getElementById('term');let li=0;
+(function type(){if(li<lines.length){term.innerHTML+=lines[li++]+'<br>';setTimeout(type,180)}else setTimeout(()=>document.getElementById('boot').classList.add('done'),420)})();
+// marquee
+const items='FHIR R4 ✦ NEXTFLOW ✦ OMOP CDM ✦ POWER BI ✦ DESEQ2 ✦ HL7 V2 ✦ SHAP ✦ VEP ✦ SQL ✦ RXNORM ✦ ';
+document.getElementById('mq').textContent=items.repeat(4);
+// counters + reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
+e.target.querySelectorAll?.('.n').forEach(()=>{});if(e.target.classList.contains('stat')){const el=e.target.querySelector('.n'),t=+el.dataset.n;let c=0;const iv=setInterval(()=>{c+=Math.ceil(t/40);if(c>=t){c=t;clearInterval(iv)}el.textContent=c},24)}}}),{threshold:.2});
+document.querySelectorAll('.reveal,.stat').forEach(el=>io.observe(el));
+// filters
+const layers=['All',...new Set([...document.querySelectorAll('.card')].map(c=>c.dataset.layer))];
+const f=document.getElementById('filters');
+layers.forEach((l,i)=>{const b=document.createElement('button');b.textContent=l;if(!i)b.className='on';
+b.onclick=()=>{f.querySelectorAll('button').forEach(x=>x.className='');b.className='on';
+document.querySelectorAll('.card').forEach(c=>c.style.display=(l=='All'||c.dataset.layer==l)?'':'none')};f.appendChild(b)});
+// particle DNA helix: dots <-> base letters
+const cv=document.getElementById('helix'),ctx=cv.getContext('2d');let W,H,mode=0,mx=0,my=0,t=0;
+function size(){W=cv.width=cv.offsetWidth*devicePixelRatio;H=cv.height=cv.offsetHeight*devicePixelRatio}size();addEventListener('resize',size);
+cv.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5});
+document.getElementById('dimbtn').onclick=()=>{mode=1-mode;document.getElementById('dimbtn').innerHTML=mode?'<i>●</i> Click to see the human behind the data':'<i>●</i> Click to explore the data dimension'};
+const bases='ACGT';const cols=['#2dd4bf','#ff5c39','#e8c15a','#7dd3fc'];
+function draw(){t+=.008;ctx.clearRect(0,0,W,H);const cx=W/2+mx*40,amp=W*.16,n=90;
+for(let i=0;i<n;i++){const y=(i/(n-1))*H*.92+H*.04,ph=i*.32+t*2;
+for(let s=0;s<2;s++){const a=ph+s*Math.PI,x=cx+Math.sin(a)*amp,z=Math.cos(a),r=(2.2+z*1.4)*devicePixelRatio;
+ctx.globalAlpha=.35+z*.3;ctx.fillStyle=cols[(i+s)%4];
+if(mode){ctx.font=`${(9+z*3)*devicePixelRatio}px JetBrains Mono`;ctx.fillText(bases[(i+s)%4],x,y)}else{ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill()}}
+if(i%3==0){ctx.globalAlpha=.25;ctx.strokeStyle='#3b4a68';ctx.beginPath();ctx.moveTo(cx+Math.sin(ph)*amp,y);ctx.lineTo(cx+Math.sin(ph+Math.PI)*amp,y);ctx.stroke()}}
+ctx.globalAlpha=1;requestAnimationFrame(draw)}draw();
+</script></body></html>
