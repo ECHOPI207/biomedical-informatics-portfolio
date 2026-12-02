@@ -39,19 +39,18 @@ section{padding:96px 6vw;position:relative}
 h2{font-family:'Archivo',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(32px,4.6vw,56px);line-height:1.02;margin-top:10px}
 h2 em{font-family:'Fraunces',serif;font-weight:400;font-style:italic;text-transform:none;color:var(--vio2)}
 .ssub{color:var(--mut);max-width:720px;line-height:1.7;margin-top:14px;font-size:16px}
-.film{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 20px;scroll-snap-type:x mandatory}
+.film{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 20px;scroll-snap-type:x mandatory;scrollbar-width:none}.film::-webkit-scrollbar{display:none}
 .frame{flex:0 0 350px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;transition:border-color .3s}
-.frame:hover{border-color:var(--vio2)}.frame img{width:100%;height:215px;object-fit:cover;border-radius:8px;background:#fff}
+.frame:hover{border-color:var(--vio2)}.frame img{width:100%;height:215px;object-fit:contain;border-radius:8px;background:#fff;padding:8px}
 .frame figcaption{padding:11px 4px 4px;color:var(--mut);font-size:14px}.frame b{color:var(--gold);font-family:'JetBrains Mono',monospace}
 .filters button{margin:0 8px 20px 0;padding:9px 18px;border-radius:999px;border:1px solid var(--vio2);background:transparent;color:var(--vio2);cursor:pointer;font-family:inherit;font-weight:600}
 .filters button.on{background:var(--vio);color:#fff;border-color:var(--vio)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(335px,1fr));gap:20px}
 .card{background:linear-gradient(180deg,#120d2b,#0c0920);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s}
 .card:hover{transform:translateY(-7px);border-color:var(--vio2);box-shadow:0 24px 50px rgba(94,23,235,.28)}
-.thumb{position:relative;overflow:hidden}.thumb img{width:100%;height:205px;object-fit:cover;background:#fff;display:block;transition:transform .5s}
+.thumb{position:relative;overflow:hidden}.thumb img{width:100%;height:225px;object-fit:contain;background:#fff;display:block;padding:10px;transition:transform .5s}
 .card:hover .thumb img{transform:scale(1.05)}
-.pid{position:absolute;top:12px;left:12px;background:#070510;color:var(--gold);padding:5px 11px;border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:12px}
-.lay{position:absolute;top:12px;right:12px;background:rgba(94,23,235,.85);color:#fff;padding:5px 11px;border-radius:999px;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.meta{display:flex;gap:8px;margin-bottom:10px}.pid2{background:#070510;color:var(--gold);padding:4px 10px;border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:11px;border:1px solid var(--line)}.lay2{background:rgba(94,23,235,.25);color:#cdbffc;padding:4px 10px;border-radius:999px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(139,92,246,.4)}
 .cbody{padding:22px}.card h3{font-size:22px;margin-bottom:4px}.tag{color:var(--vio2);font-style:italic;font-family:'Fraunces',serif;font-size:17px}
 .obj{color:#d9d2f7;line-height:1.55;margin-top:12px}.obj span{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.24em;color:var(--teal);text-transform:uppercase;margin-bottom:4px}
 .card ul{padding-left:17px;line-height:1.55;color:#cfc6f5}.skills{color:var(--mut);font-size:12.5px;font-family:'JetBrains Mono',monospace;margin-top:12px}
@@ -66,7 +65,7 @@ h2 em{font-family:'Fraunces',serif;font-weight:400;font-style:italic;text-transf
 .leg{font-size:12.5px;color:var(--mut);line-height:1.6}.leg b{color:var(--ink)}
 .pipe{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.pipe span{border:1px solid var(--line);background:rgba(94,23,235,.14);padding:8px 14px;border-radius:999px;font-size:13px}
 .pipe b{color:var(--vio2)}
-.timeline{max-width:820px;margin-top:10px}
+.jgrid{display:grid;grid-template-columns:1.5fr .8fr;gap:44px;align-items:start}.timeline{margin-top:10px}.certs{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}.certs h3{font-family:'Archivo',sans-serif;font-size:19px;margin-bottom:10px}.certs ul{padding-left:17px;line-height:1.7;color:var(--mut)}@media(max-width:920px){.jgrid{grid-template-columns:1fr}}
 .tl{display:grid;grid-template-columns:110px 26px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
 .tl .yr{font-family:'Archivo',sans-serif;font-weight:900;color:var(--vio2);font-size:20px}
 .tl .dot{width:13px;height:13px;border-radius:50%;background:var(--vio);margin-top:6px;box-shadow:0 0 0 5px rgba(94,23,235,.2)}
@@ -128,58 +127,58 @@ you can reproduce.</p>
 two-page case study. Assumptions are labelled, null findings are reported, and synthetic data is never
 dressed as real.</p></div>
 <div class="filters" id="filters"></div><div class="grid" id="grid"><article class="card reveal" data-layer="Genomics">
-<div class="thumb"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline" loading="lazy"><span class="pid">P1</span><span class="lay">Genomics</span></div>
-<div class="cbody"><h3>Clinical Genomics FHIR Pipeline</h3><p class="tag">From variant to bedside alert</p>
+<div class="thumb"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P1</span><span class="lay2">Genomics</span></div><h3>Clinical Genomics FHIR Pipeline</h3><p class="tag">From variant to bedside alert</p>
 <p class="obj"><span>Objective</span>Turn a VCF into a clinician-ready FHIR Genomics report with decision support.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>21 ClinVar variants annotated live by Ensembl VEP</li><li>FHIR bundle validated programmatically</li><li>3 high CDS alerts: BRCA1 + TP53 pathways</li></ul>
 <p class="skills">FHIR Genomics · VEP · ClinVar · CDS</p><a class="btn" href="assets/pdf/P1_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Genomics">
-<div class="thumb"><img src="assets/img/P4.png" alt="Production RNA-seq Pipeline" loading="lazy"><span class="pid">P4</span><span class="lay">Genomics</span></div>
-<div class="cbody"><h3>Production RNA-seq Pipeline</h3><p class="tag">Nextflow, end to end</p>
+<div class="thumb"><img src="assets/img/P4.png" alt="Production RNA-seq Pipeline" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P4</span><span class="lay2">Genomics</span></div><h3>Production RNA-seq Pipeline</h3><p class="tag">Nextflow, end to end</p>
 <p class="obj"><span>Objective</span>A reproducible RNA-seq workflow from raw reads to differential expression.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>21/21 Nextflow tasks on full-depth ENA yeast data</li><li>Salmon mapping 48.7% — unmapped rRNA documented</li><li>11 DE genes: the phosphate regulon answers</li></ul>
 <p class="skills">Nextflow · Salmon · DESeq2</p><a class="btn" href="assets/pdf/P4_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Genomics">
-<div class="thumb"><img src="assets/img/P5.png" alt="TCGA-BRCA Multi-Omics" loading="lazy"><span class="pid">P5</span><span class="lay">Genomics</span></div>
-<div class="cbody"><h3>TCGA-BRCA Multi-Omics</h3><p class="tag">Cancer genomes, honestly powered</p>
+<div class="thumb"><img src="assets/img/P5.png" alt="TCGA-BRCA Multi-Omics" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P5</span><span class="lay2">Genomics</span></div><h3>TCGA-BRCA Multi-Omics</h3><p class="tag">Cancer genomes, honestly powered</p>
 <p class="obj"><span>Objective</span>Integrate GDC expression, mutations and survival in breast cancer.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>195 tumors + 50 normals from GDC open access</li><li>6,848 DE genes; TP53 53%, PIK3CA 28.4%</li><li>Survival underpowered — stated, not dressed up</li></ul>
 <p class="skills">GDC · DESeq2 · Cox models</p><a class="btn" href="assets/pdf/P5_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Clinical ML">
-<div class="thumb"><img src="assets/img/P2.png" alt="Readmission Prediction" loading="lazy"><span class="pid">P2</span><span class="lay">Clinical ML</span></div>
-<div class="cbody"><h3>Readmission Prediction</h3><p class="tag">Calibrated risk, audited fairness</p>
+<div class="thumb"><img src="assets/img/P2.png" alt="Readmission Prediction" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P2</span><span class="lay2">Clinical ML</span></div><h3>Readmission Prediction</h3><p class="tag">Calibrated risk, audited fairness</p>
 <p class="obj"><span>Objective</span>Predict 30-day readmission without leaking patients between train and test.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>Patient-level split — zero leakage</li><li>AUC 0.642, ECE 0.0069; top-decile lift 2.15×</li><li>SHAP explanations + fairness slices + model card</li></ul>
 <p class="skills">XGBoost · SHAP · fairness</p><a class="btn" href="assets/pdf/P2_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Clinical ML">
-<div class="thumb"><img src="assets/img/P11.png" alt="Clinical NLP" loading="lazy"><span class="pid">P11</span><span class="lay">Clinical ML</span></div>
-<div class="cbody"><h3>Clinical NLP</h3><p class="tag">Notes into structure</p>
+<div class="thumb"><img src="assets/img/P11.png" alt="Clinical NLP" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P11</span><span class="lay2">Clinical ML</span></div><h3>Clinical NLP</h3><p class="tag">Notes into structure</p>
 <p class="obj"><span>Objective</span>De-identify clinical notes and extract medications and problems with negation.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>4,966 real clinical notes</li><li>De-identification F1 0.917 on seeded ground truth</li><li>8,427 medication mentions validated via RxNorm</li></ul>
 <p class="skills">NLP · de-id · RxNorm · NegEx</p><a class="btn" href="assets/pdf/P11_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Interoperability">
-<div class="thumb"><img src="assets/img/P3.png" alt="HL7 → FHIR → OMOP Engine" loading="lazy"><span class="pid">P3</span><span class="lay">Interoperability</span></div>
-<div class="cbody"><h3>HL7 → FHIR → OMOP Engine</h3><p class="tag">Three standards, one truth</p>
+<div class="thumb"><img src="assets/img/P3.png" alt="HL7 → FHIR → OMOP Engine" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P3</span><span class="lay2">Interoperability</span></div><h3>HL7 → FHIR → OMOP Engine</h3><p class="tag">Three standards, one truth</p>
 <p class="obj"><span>Objective</span>Parse an HL7 v2 feed into FHIR R4 and transform it to OMOP CDM losslessly.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>773 HL7 messages reconciled exactly, stage to stage</li><li>99.24% measurement concept coverage</li><li>Edge cases logged — never silently dropped</li></ul>
 <p class="skills">HL7 v2 · FHIR R4 · OMOP CDM</p><a class="btn" href="assets/pdf/P3_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Interoperability">
-<div class="thumb"><img src="assets/img/P8.png" alt="FHIR Mini-Demo" loading="lazy"><span class="pid">P8</span><span class="lay">Interoperability</span></div>
-<div class="cbody"><h3>FHIR Mini-Demo</h3><p class="tag">A live FHIR client</p>
+<div class="thumb"><img src="assets/img/P8.png" alt="FHIR Mini-Demo" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P8</span><span class="lay2">Interoperability</span></div><h3>FHIR Mini-Demo</h3><p class="tag">A live FHIR client</p>
 <p class="obj"><span>Objective</span>Query a live FHIR server and turn resources into analysis-ready cohorts.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>1,711 LOINC observations from a live HAPI run</li><li>HbA1c cohort: 32.3% above the diabetes threshold</li><li>Sandbox artifacts flagged, not reported</li></ul>
 <p class="skills">FHIR REST · LOINC · DQ judgment</p><a class="btn" href="assets/pdf/P8_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
-<div class="thumb"><img src="assets/img/P9.png" alt="Diabetes Readmission Dashboard" loading="lazy"><span class="pid">P9</span><span class="lay">Hospital Analytics</span></div>
-<div class="cbody"><h3>Diabetes Readmission Dashboard</h3><p class="tag">Who comes back, and why</p>
+<div class="thumb"><img src="assets/img/P9.png" alt="Diabetes Readmission Dashboard" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P9</span><span class="lay2">Hospital Analytics</span></div><h3>Diabetes Readmission Dashboard</h3><p class="tag">Who comes back, and why</p>
 <p class="obj"><span>Objective</span>Explain 30-day readmission across 130 US hospitals with adjusted effects.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>99,343 eligible encounters; 11.39% readmitted</li><li>Prior visits dominate: adjusted OR 3.34</li><li>Eligibility rules that respect competing outcomes</li></ul>
 <p class="skills">SQL · adjusted ORs · ICD-9 honesty</p><a class="btn" href="assets/pdf/P9_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
-<div class="thumb"><img src="assets/img/P10.png" alt="Hospital KPI Dashboard" loading="lazy"><span class="pid">P10</span><span class="lay">Hospital Analytics</span></div>
-<div class="cbody"><h3>Hospital KPI Dashboard</h3><p class="tag">Capacity, flow, cost — one view</p>
+<div class="thumb"><img src="assets/img/P10.png" alt="Hospital KPI Dashboard" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P10</span><span class="lay2">Hospital Analytics</span></div><h3>Hospital KPI Dashboard</h3><p class="tag">Capacity, flow, cost — one view</p>
 <p class="obj"><span>Objective</span>Model hospital capacity and cost drivers in a production Power BI design.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>100,000 admissions; exact daily census</li><li>Modeled occupancy 60.2%, assumption labelled</li><li>Full Power BI model: 16 DAX measures</li></ul>
 <p class="skills">Power BI · DAX · star schema</p><a class="btn" href="assets/pdf/P10_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Hospital Analytics">
-<div class="thumb"><img src="assets/img/P6.png" alt="Operations & Quality Intelligence" loading="lazy"><span class="pid">P6</span><span class="lay">Hospital Analytics</span></div>
-<div class="cbody"><h3>Operations & Quality Intelligence</h3><p class="tag">Signals, not noise</p>
+<div class="thumb"><img src="assets/img/P6.png" alt="Operations & Quality Intelligence" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P6</span><span class="lay2">Hospital Analytics</span></div><h3>Operations & Quality Intelligence</h3><p class="tag">Signals, not noise</p>
 <p class="obj"><span>Objective</span>Separate real quality signals from random variation, then size the beds.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>Risk-adjusted funnel plots for 10 departments</li><li>SPC: zero special-cause signals in 23 months</li><li>Simulation: +20% demand needs +150 beds</li></ul>
 <p class="skills">Funnel plots · SPC · simulation</p><a class="btn" href="assets/pdf/P6_case_study.pdf">Case study ↗</a></div></article><article class="card reveal" data-layer="Foundation">
-<div class="thumb"><img src="assets/img/P7.png" alt="SQL Patient Database" loading="lazy"><span class="pid">P7</span><span class="lay">Foundation</span></div>
-<div class="cbody"><h3>SQL Patient Database</h3><p class="tag">The EHR, modeled cleanly</p>
+<div class="thumb"><img src="assets/img/P7.png" alt="SQL Patient Database" loading="lazy"></div>
+<div class="cbody"><div class="meta"><span class="pid2">P7</span><span class="lay2">Foundation</span></div><h3>SQL Patient Database</h3><p class="tag">The EHR, modeled cleanly</p>
 <p class="obj"><span>Objective</span>Design an 8-table patient database that rebuilds deterministically.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>8 tables, ICD-10, 16 report queries</li><li>Deterministic rebuild verified byte-for-byte</li><li>Every data-quality check at zero</li></ul>
 <p class="skills">SQL · schema design · EHR modeling</p><a class="btn" href="assets/pdf/P7_case_study.pdf">Case study ↗</a></div></article></div></section>
@@ -213,7 +212,7 @@ C-score — AlphaFold TM-scores above 0.99, near-native accuracy. Full manuscrip
 submission; the complete analysis archive (alignments, models, evaluation sheets) accompanies the thesis.</p></section>
 <section id="journey"><div class="shead"><div class="sno">04 — JOURNEY</div>
 <h2>From devices<br><em>to data systems</em></h2></div>
-<div class="timeline">
+<div class="jgrid"><div class="timeline">
 <div class="tl reveal"><div class="yr">2019</div><div class="dot"></div><div><h3>B.Sc. Applied Medical Sciences — Biomedical Equipment</h3>
 <p>A foundation in medical sciences and biomedical devices: how clinical hardware generates the data everything else depends on.</p></div></div>
 <div class="tl reveal"><div class="yr">2023–25</div><div class="dot"></div><div><h3>Teaching Assistant — October 6 University &amp; Al-Ryada University</h3>
@@ -224,16 +223,21 @@ submission; the complete analysis archive (alignments, models, evaluation sheets
 <p>Structural bioinformatics of GFAP, S100B and UCHL-1: phylogenetics, AlphaFold modeling and motif analysis toward targeted TBI diagnostics.</p></div></div>
 <div class="tl reveal"><div class="yr">Now</div><div class="dot"></div><div><h3>Biomedical Informatics — Clinical Genomics &amp; Hospital Data Systems</h3>
 <p>Genomics pipelines, FHIR interoperability, clinical prediction and hospital operations — executed, verified, reproducible.</p></div></div>
-</div></section>
+</div><aside class="certs reveal"><h3>Certifications</h3>
+<ul><li>Digital Egypt Pioneers (DEPI) — Data Analytics</li><li>Data Analytics Nanodegree — ALX Africa</li>
+<li>Python for Data Science — ALX Africa</li><li>HCIA-AI V4.0 — Huawei ICT Academy</li></ul>
+<h3 style="margin-top:22px">Focus areas</h3>
+<ul><li>Biomedical informatics &amp; computational biology</li><li>Omics data integration</li>
+<li>Healthcare analytics &amp; clinical decision support</li></ul></aside></div></section>
 <section id="github"><div class="shead"><div class="sno">05 — BEYOND THE ELEVEN</div>
 <h2>Selected<br><em>GitHub work</em></h2></div>
 <div class="grid">
-<article class="card reveal"><div class="thumb"><img src="assets/img/G1.png" alt="NutriAware" loading="lazy"><span class="pid">GH</span><span class="lay">Health platform</span></div>
+<article class="card reveal"><div class="thumb"><img src="assets/img/G1.png" alt="NutriAware" loading="lazy"></div>
 <div class="cbody"><h3>NutriAware — Malnutrition Intelligence Platform</h3><p class="tag">AI assessment meets evidence-based nutrition</p>
 <p class="obj"><span>Objective</span>Assess and monitor malnutrition risk with machine learning and clinician consultation.</p>
 <ul><li>AI risk assessment, doctor–patient consultation, knowledge base</li><li>Role-based access: patients, doctors, nutritionists, admins</li><li>CI deploys; methodology &amp; research protocol included</li></ul>
 <p class="skills">React · TypeScript · Firebase</p><a class="btn" href="https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform">View on GitHub ↗</a></div></article>
-<article class="card reveal"><div class="thumb"><img src="assets/img/G2.png" alt="StarVac device" loading="lazy"><span class="pid">GH</span><span class="lay">Biomedical engineering</span></div>
+<article class="card reveal"><div class="thumb"><img src="assets/img/G2.png" alt="StarVac device" loading="lazy"></div>
 <div class="cbody"><h3>StarVac — Vacuum Therapy System</h3><p class="tag">From schematic to working device</p>
 <p class="obj"><span>Objective</span>Automate vacuum (cupping) therapy with precise pressure, rhythm and safety limits.</p>
 <ul><li>PIC-controlled suction, pulsing and safety interlocks</li><li>Firmware in C, modular PCB schematics, BOM and data-sheet</li><li>Real hardware prototype with LCD interface</li></ul>
