@@ -15,7 +15,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;op
 .term b{color:var(--vio2)}.term .ok{color:var(--teal)}
 nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 30px;background:rgba(7,5,16,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(139,92,246,.18)}
 .logo{font-family:'Archivo',sans-serif;font-weight:900;letter-spacing:.1em}.logo span{color:var(--vio2)}
-nav .links a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+nav .links a{color:var(--ink);text-decoration:none;margin-left:17px;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.85}
 nav .links a:hover{opacity:1;color:var(--vio2)}
 .hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:130px 6vw 70px;gap:36px;position:relative;background:radial-gradient(900px 520px at 82% 18%,rgba(94,23,235,.34),transparent 60%),radial-gradient(700px 460px at 8% 88%,rgba(45,212,191,.12),transparent 60%),linear-gradient(180deg,var(--bg2),var(--bg))}
 .kicker{color:var(--teal);letter-spacing:.32em;font-size:11px;text-transform:uppercase;margin-bottom:20px;font-family:'JetBrains Mono',monospace}
@@ -36,11 +36,12 @@ h1 .thin{display:block;font-family:'Fraunces',serif;font-weight:400;font-style:i
 .marquee div{display:inline-block;animation:mq 28s linear infinite;font-family:'JetBrains Mono',monospace;color:var(--mut);font-size:13px}
 @keyframes mq{to{transform:translateX(-50%)}}
 section{padding:96px 6vw;position:relative}
-.shead{margin-bottom:38px}.sno{font-family:'JetBrains Mono',monospace;color:var(--vio2);font-size:13px;letter-spacing:.3em}
+.shead{margin-bottom:38px}.subh{font-family:'Archivo',sans-serif;font-weight:900;text-transform:uppercase;font-size:22px;letter-spacing:.04em;margin-bottom:18px;color:#fff}.sno{font-family:'JetBrains Mono',monospace;color:var(--vio2);font-size:13px;letter-spacing:.3em}
 h2{font-family:'Archivo',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(32px,4.6vw,56px);line-height:1.02;margin-top:10px}
 h2 em{font-family:'Fraunces',serif;font-weight:400;font-style:italic;text-transform:none;color:var(--vio2)}
 .ssub{color:var(--mut);max-width:720px;line-height:1.7;margin-top:14px;font-size:16px}
-.filmwrap{position:relative}.film{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 20px;scrollbar-width:none;cursor:grab}.film::-webkit-scrollbar{display:none}.film.drag{cursor:grabbing;scroll-snap-type:none}
+.filmwrap{position:relative}.film{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 14px;cursor:grab;scrollbar-width:thin;scrollbar-color:var(--vio2) #171233}
+.film::-webkit-scrollbar{height:8px}.film::-webkit-scrollbar-track{background:#171233;border-radius:99px}.film::-webkit-scrollbar-thumb{background:linear-gradient(90deg,var(--vio),var(--vio2));border-radius:99px}.film.drag{cursor:grabbing;scroll-snap-type:none}
 .farrow{position:absolute;top:42%;z-index:5;width:46px;height:46px;border-radius:50%;border:1px solid var(--vio2);background:rgba(13,10,31,.88);color:#fff;font-size:26px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.5)}
 .farrow:hover{background:var(--vio)}#fprev{left:-8px}#fnext{right:-8px}.filmhint{color:var(--mut);font-size:12.5px;font-family:'JetBrains Mono',monospace;margin-top:4px}
 .frame{flex:0 0 350px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;transition:border-color .3s}
@@ -96,7 +97,7 @@ footer{border-top:1px solid var(--line);padding:26px 6vw;color:var(--mut);displa
 </style></head><body>
 <div id="boot"><div class="term" id="term"></div></div>
 <nav><div class="logo">M. MOSTAFA<span>.</span></div><div class="links">
-<a href="#work">Work</a><a href="#research">Research</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<a href="#projects">Projects</a><a href="#research">Research</a><a href="#more">More Work</a><a href="#journey">Journey</a><a href="#skills">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
 <header class="hero"><div>
 <div class="kicker">Biomedical Informatics · Assistant Lecturer &amp; Data Analyst</div>
 <h1>Mohamed<br>Mostafa<span class="thin">the human behind the data</span></h1>
@@ -114,8 +115,11 @@ you can reproduce.</p>
 <div id="helixwrap"><div class="helixcap">DNA · live render</div><canvas id="helix"></canvas>
 <button class="dimbtn" id="dimbtn">🧬 Explore the data dimension →</button></div></header>
 <div class="marquee"><div id="mq"></div></div>
-<section id="work"><div class="shead"><div class="sno">01 — SELECTED WORK</div>
-<h2>Where evidence<br><em>takes visual form</em></h2></div><div class="filmwrap"><button class="farrow" id="fprev" aria-label="Previous">‹</button>
+<section id="projects"><div class="shead"><div class="sno">01 — PROJECTS</div>
+<h2>Where evidence<br><em>takes visual form</em></h2>
+<p class="ssub">Eleven executed projects — each ships code, data provenance, figures, automated tests and a
+two-page case study. Assumptions are labelled, null findings are reported, and synthetic data is never
+dressed as real.</p></div><div class="filmwrap"><button class="farrow" id="fprev" aria-label="Previous">‹</button>
 <div class="film" id="film"><figure class="frame"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline" loading="lazy">
 <figcaption><b>P1</b> Clinical Genomics FHIR Pipeline</figcaption></figure><figure class="frame"><img src="assets/img/P4.png" alt="Production RNA-seq Pipeline" loading="lazy">
 <figcaption><b>P4</b> Production RNA-seq Pipeline</figcaption></figure><figure class="frame"><img src="assets/img/P5.png" alt="TCGA-BRCA Multi-Omics" loading="lazy">
@@ -128,13 +132,8 @@ you can reproduce.</p>
 <figcaption><b>P10</b> Hospital KPI Dashboard</figcaption></figure><figure class="frame"><img src="assets/img/P6.png" alt="Operations & Quality Intelligence" loading="lazy">
 <figcaption><b>P6</b> Operations & Quality Intelligence</figcaption></figure><figure class="frame"><img src="assets/img/P7.png" alt="SQL Patient Database" loading="lazy">
 <figcaption><b>P7</b> SQL Patient Database</figcaption></figure></div><button class="farrow" id="fnext" aria-label="Next">›</button></div>
-<p class="filmhint">Drag, use the arrows, or just watch — it moves on its own</p></section>
-<section id="projects"><div class="shead"><div class="sno">02 — PROJECTS</div>
-<h2>Eleven projects,<br><em>zero invented numbers</em></h2>
-<p class="ssub">Each project ships code, data provenance, figures, a data dictionary, automated tests and a
-two-page case study. Assumptions are labelled, null findings are reported, and synthetic data is never
-dressed as real.</p></div>
-<div class="filters" id="filters"></div><div class="grid" id="grid"><article class="card reveal" data-layer="Genomics">
+<p class="filmhint">Drag, use the arrows, or just watch — it moves on its own</p>
+<div style="height:26px"></div><div class="filters" id="filters"></div><div class="grid" id="grid"><article class="card reveal" data-layer="Genomics">
 <div class="thumb"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="pid2">P1</span><span class="lay2">Genomics</span></div><h3>Clinical Genomics FHIR Pipeline</h3><p class="tag">From variant to bedside alert</p>
 <p class="obj"><span>Objective</span>Turn a VCF into a clinician-ready FHIR Genomics report with decision support.</p>
@@ -190,7 +189,7 @@ dressed as real.</p></div>
 <p class="obj"><span>Objective</span>Design an 8-table patient database that rebuilds deterministically.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>8 tables, ICD-10, 16 report queries</li><li>Deterministic rebuild verified byte-for-byte</li><li>Every data-quality check at zero</li></ul>
 <p class="skills">SQL · schema design · EHR modeling</p><a class="btn" href="assets/pdf/P7_case_study.pdf">Case study ↗</a></div></article></div></section>
-<section class="research" id="research"><div class="shead"><div class="sno">03 — RESEARCH · MASTER'S THESIS</div>
+<section class="research" id="research"><div class="shead"><div class="sno">02 — RESEARCH · PUBLISHED PAPER</div>
 <h2>Proteomics × bioinformatics<br><em>for brain-injury biomarkers</em></h2>
 <p class="ssub"><b style="color:var(--ink)">Integration of Proteomics and Bioinformatics in Traumatic Brain Injury
 Biomarker Discovery</b> — a structural-bioinformatics study of the three clinically used TBI biomarkers
@@ -223,28 +222,10 @@ in traumatic brain injury biomarker discovery.</b> <i>BioTechnologia</i> 2025;10
 <p class="pubmeta">Published 5 June 2025 · Indexed in PubMed Central · M.Sc. thesis, University of Sadat City</p>
 <a class="btn" href="https://doi.org/10.5114/bta/202470">Read the paper (DOI) ↗</a>
 <a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-structural-bioinformatics">Data &amp; analysis repo ↗</a></div></section>
-<section id="journey"><div class="shead"><div class="sno">04 — JOURNEY</div>
-<h2>From devices<br><em>to data systems</em></h2></div>
-<div class="jgrid"><div class="timeline">
-<div class="tl reveal"><div class="yr">2019</div><div class="dot"></div><div><h3>B.Sc. Medical Sciences — Biomedical Equipment, October 6 University</h3>
-<p>Excellent with Honors (GPA 3.89/4.00). Graduation project: design and implementation of a vacuum therapy machine — the prototype that became StarVac.</p></div></div>
-<div class="tl reveal"><div class="yr">2019–24</div><div class="dot"></div><div><h3>Demonstrator — October 6 University</h3>
-<p>Five years teaching Medical Informatics, Biostatistics, AI with Python and embedded systems; graduation-project supervision, quality assurance and accreditation work (NAQAAE, ISO 9001).</p></div></div>
-<div class="tl reveal"><div class="yr">2024–25</div><div class="dot"></div><div><h3>Teaching Assistant — Al-Ryada University (RST)</h3>
-<p>Faculty of CS &amp; AI: Medical Informatics, Medical Data Acquisition and Medical Text Processing; student information systems, surveys and quality files.</p></div></div>
-<div class="tl reveal"><div class="yr">2025</div><div class="dot"></div><div><h3>M.Sc. Bioinformatics — University of Sadat City</h3>
-<p>Genetic Engineering &amp; Biotechnology (Bioinformatics – Databases). Thesis on TBI biomarkers published in BioTechnologia (2025).</p></div></div>
-<div class="tl reveal"><div class="yr">Now</div><div class="dot"></div><div><h3>Second M.Sc. (Medical Informatics) + PhD studies</h3>
-<p>Registered thesis VT-CARE-AP: context-aware ICU ventricular-tachycardia alarm prioritization with FHIR reporting. Health Informatics instructor and freelance data analyst.</p></div></div>
-</div><aside class="certs reveal"><h3>Certifications</h3>
-<ul><li>Medical Informatics — Al-Azhar × Linnaeus (Erasmus+), 2022</li><li>Digital Egypt Pioneers (DEPI) — Data Analytics, 2024–25</li>
-<li>Data Analytics Programme — ALX, 2025</li><li>HCIA-AI V4.0 — Huawei ICT Academy</li>
-<li>Total Quality Management — Ain Shams University</li><li>ISO 9001:2015 &amp; ISO 45001:2018</li></ul>
-<h3 style="margin-top:22px">Focus areas</h3>
-<ul><li>Biomedical informatics &amp; computational biology</li><li>Omics data integration</li>
-<li>Healthcare analytics &amp; clinical decision support</li></ul></aside></div></section>
-<section id="github"><div class="shead"><div class="sno">05 — BEYOND THE ELEVEN</div>
-<h2>Selected<br><em>GitHub work</em></h2></div>
+<section id="more"><div class="shead"><div class="sno">03 — MORE WORK</div>
+<h2>Beyond<br><em>the eleven</em></h2>
+<p class="ssub">Selected GitHub builds and earlier data-analytics work — the wider body of work around the eleven projects.</p></div>
+<h3 class="subh">GitHub builds</h3>
 <div class="grid">
 <article class="card reveal"><div class="thumb"><img src="assets/img/G1.png" alt="NutriAware" loading="lazy"></div>
 <div class="cbody"><h3>NutriAware — Malnutrition Intelligence Platform</h3><p class="tag">AI assessment meets evidence-based nutrition</p>
@@ -259,11 +240,10 @@ in traumatic brain injury biomarker discovery.</b> <i>BioTechnologia</i> 2025;10
 </div>
 <p class="ssub"><b style="color:var(--ink)">In progress:</b>
 <a href="https://github.com/ECHOPI207/vt-care-ap" style="color:var(--teal)">VT-CARE-AP</a> — retrospective evaluation of ICU ventricular-tachycardia alarms with FHIR R4 outputs ·
-<a href="https://github.com/ECHOPI207/Antimicrobial-Peptide-Discovery-via-RL" style="color:var(--teal)">Antimicrobial Peptide Discovery via RL</a> — reinforcement-learning peptide discovery.</p></section>
-<section id="analytics"><div class="shead"><div class="sno">05B — DATA ANALYTICS FOUNDATIONS</div>
-<h2>Earlier analytics<br><em>work</em></h2>
-<p class="ssub">Business-analytics dashboards from earlier in the journey — the foundation the clinical
-work above was built on. Dataset sizes are stated; effects are described, not inflated.</p></div>
+<a href="https://github.com/ECHOPI207/Antimicrobial-Peptide-Discovery-via-RL" style="color:var(--teal)">Antimicrobial Peptide Discovery via RL</a> — reinforcement-learning peptide discovery.</p>
+<div style="height:34px"></div><h3 class="subh">Data analytics foundations</h3>
+<p class="ssub" style="margin-bottom:20px">Business-analytics dashboards from earlier in the journey — the foundation the clinical
+work was built on. Dataset sizes are stated; effects are described, not inflated.</p>
 <div class="grid">
 <article class="card reveal"><div class="cbody"><div class="meta"><span class="pid2">DA-1</span><span class="lay2">Excel · Power BI</span></div>
 <h3>Customer Churn Analysis</h3><p class="tag">Who leaves, and what predicts it</p>
@@ -286,15 +266,27 @@ work above was built on. Dataset sizes are stated; effects are described, not in
 <ul><li>1,470 employees; overall attrition 16.12%</li><li>Department and tenure risk breakdowns for HR action</li></ul>
 <p class="skills">Power BI · HR analytics</p></div></article>
 </div></section>
-<section id="method"><div class="shead"><div class="sno">06 — METHOD</div>
-<h2>How the work<br><em>earns trust</em></h2></div>
-<div class="method">
-<div class="step reveal"><div class="no">01</div><h3>Provenance first</h3><p>Real public data with citations and snapshots — GDC, UCI, ClinVar, ENA, HAPI FHIR. Synthetic feeds are labelled synthetic, always.</p></div>
-<div class="step reveal"><div class="no">02</div><h3>Execute, don't describe</h3><p>Pipelines run, models train, messages reconcile. If a number appears here, a script produced it and a test re-derived it.</p></div>
-<div class="step reveal"><div class="no">03</div><h3>Verify adversarially</h3><p>Patient-level splits against leakage, funnel limits against noise, negative tests against validators that agree with everything.</p></div>
-<div class="step reveal"><div class="no">04</div><h3>Report the nulls</h3><p>Underpowered survival, uniform synthetic departments, a weak name detector — the limits ship beside the headlines.</p></div>
-</div></section>
-<section id="skills"><div class="shead"><div class="sno">07 — SKILLS &amp; SERVICES</div>
+<section id="journey"><div class="shead"><div class="sno">04 — JOURNEY</div>
+<h2>From devices<br><em>to data systems</em></h2></div>
+<div class="jgrid"><div class="timeline">
+<div class="tl reveal"><div class="yr">2019</div><div class="dot"></div><div><h3>B.Sc. Medical Sciences — Biomedical Equipment, October 6 University</h3>
+<p>Excellent with Honors (GPA 3.89/4.00). Graduation project: design and implementation of a vacuum therapy machine — the prototype that became StarVac.</p></div></div>
+<div class="tl reveal"><div class="yr">2019–24</div><div class="dot"></div><div><h3>Demonstrator — October 6 University</h3>
+<p>Five years teaching Medical Informatics, Biostatistics, AI with Python and embedded systems; graduation-project supervision, quality assurance and accreditation work (NAQAAE, ISO 9001).</p></div></div>
+<div class="tl reveal"><div class="yr">2024–25</div><div class="dot"></div><div><h3>Teaching Assistant — Al-Ryada University (RST)</h3>
+<p>Faculty of CS &amp; AI: Medical Informatics, Medical Data Acquisition and Medical Text Processing; student information systems, surveys and quality files.</p></div></div>
+<div class="tl reveal"><div class="yr">2025</div><div class="dot"></div><div><h3>M.Sc. Bioinformatics — University of Sadat City</h3>
+<p>Genetic Engineering &amp; Biotechnology (Bioinformatics – Databases). Thesis on TBI biomarkers published in BioTechnologia (2025).</p></div></div>
+<div class="tl reveal"><div class="yr">Now</div><div class="dot"></div><div><h3>Second M.Sc. (Medical Informatics) + PhD studies</h3>
+<p>Registered thesis VT-CARE-AP: context-aware ICU ventricular-tachycardia alarm prioritization with FHIR reporting. Health Informatics instructor and freelance data analyst.</p></div></div>
+</div><aside class="certs reveal"><h3>Certifications</h3>
+<ul><li>Medical Informatics — Al-Azhar × Linnaeus (Erasmus+), 2022</li><li>Digital Egypt Pioneers (DEPI) — Data Analytics, 2024–25</li>
+<li>Data Analytics Programme — ALX, 2025</li><li>HCIA-AI V4.0 — Huawei ICT Academy</li>
+<li>Total Quality Management — Ain Shams University</li><li>ISO 9001:2015 &amp; ISO 45001:2018</li></ul>
+<h3 style="margin-top:22px">Focus areas</h3>
+<ul><li>Biomedical informatics &amp; computational biology</li><li>Omics data integration</li>
+<li>Healthcare analytics &amp; clinical decision support</li></ul></aside></div></section>
+<section id="skills"><div class="shead"><div class="sno">05 — SERVICES &amp; SKILLS</div>
 <h2>What I can<br><em>build for you</em></h2></div>
 <div class="svc">
 <div class="s reveal"><div class="n">01</div><h3>Genomics pipelines</h3><p>Nextflow workflows, variant annotation and interpretation, FHIR Genomics reporting with clinical decision support.</p></div>
@@ -308,8 +300,16 @@ work above was built on. Dataset sizes are stated; effects are described, not in
 <tr><td>Clinical ML</td><td>Calibrated prediction · SHAP · fairness auditing · clinical NLP &amp; de-identification</td></tr>
 <tr><td>Hospital operations</td><td>Power BI + DAX · KPI design · funnel plots · SPC · Monte Carlo capacity simulation</td></tr>
 <tr><td>Data engineering</td><td>SQL modeling · Python pipelines · star schemas · data-quality frameworks</td></tr>
-</table></section>
-<section class="about"><div><div class="sno">08 — ABOUT</div><h2 style="margin-top:10px">He goes by<br><em>Mohamed Mostafa</em></h2></div>
+</table>
+<div style="height:44px"></div><h3 class="subh">How the work earns trust</h3>
+<div class="method">
+<div class="step reveal"><div class="no">01</div><h3>Provenance first</h3><p>Real public data with citations and snapshots — GDC, UCI, ClinVar, ENA, HAPI FHIR. Synthetic feeds are labelled synthetic, always.</p></div>
+<div class="step reveal"><div class="no">02</div><h3>Execute, don't describe</h3><p>Pipelines run, models train, messages reconcile. If a number appears here, a script produced it and a test re-derived it.</p></div>
+<div class="step reveal"><div class="no">03</div><h3>Verify adversarially</h3><p>Patient-level splits against leakage, funnel limits against noise, negative tests against validators that agree with everything.</p></div>
+<div class="step reveal"><div class="no">04</div><h3>Report the nulls</h3><p>Underpowered survival, uniform synthetic departments, a weak name detector — the limits ship beside the headlines.</p></div>
+</div></section>
+
+<section class="about" id="about"><div><div class="sno">06 — ABOUT</div><h2 style="margin-top:10px">He goes by<br><em>Mohamed Mostafa</em></h2></div>
 <div><p><b>Mohamed Mostafa Mohamed</b> — Biomedical Informatics Assistant Lecturer &amp; Data Analyst based in
 Giza, Egypt. M.Sc. in Bioinformatics (University of Sadat City, 2025) with a peer-reviewed BioTechnologia
 paper, a second M.Sc. in Medical Informatics in progress, and more than five years of university teaching
@@ -317,7 +317,7 @@ across October 6 and Al-Ryada universities. He works where
 <b>genomes meet hospital systems</b>: pipelines that turn variants into FHIR reports, encounters into
 calibrated risk, and admissions into capacity decisions. The through-line of this portfolio is simple:
 <b>clinical meaning survives every transformation</b>, from HL7 segment to OMOP row to boardroom KPI.</p></div></section>
-<section class="bigcta" id="contact"><div class="sno">09 — CONTACT</div>
+<section class="bigcta" id="contact"><div class="sno">07 — CONTACT</div>
 <h2>Let's work together<br><em>and create something great</em></h2>
 <p style="color:var(--mut);margin-top:16px">Genomics pipelines · FHIR interoperability · hospital analytics · Giza, Egypt</p>
 <div class="cbtns">
