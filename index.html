@@ -28,7 +28,8 @@ h1 .thin{display:block;font-family:'Fraunces',serif;font-weight:400;font-style:i
 .hstats{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap}.hstat .n{font-family:'Archivo',sans-serif;font-weight:900;font-size:30px;color:#fff}.hstat .l{color:var(--mut);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
 #helixwrap{position:relative;height:600px;border-radius:24px;background:linear-gradient(160deg,rgba(94,23,235,.16),rgba(13,10,31,.4));border:1px solid rgba(139,92,246,.28);overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
 #helix{width:100%;height:100%;display:block}
-.dimbtn{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:rgba(10,6,26,.85);border:1px solid rgba(139,92,246,.5);color:var(--ink);padding:10px 18px;border-radius:999px;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.dimbtn{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--vio),#7c3aed);border:1px solid #a78bfa;color:#fff;padding:14px 26px;border-radius:999px;cursor:pointer;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 14px 36px rgba(94,23,235,.55);animation:pulse 2.2s ease-in-out infinite;z-index:6}
+.dimbtn:hover{filter:brightness(1.15)}@keyframes pulse{0%,100%{box-shadow:0 14px 36px rgba(94,23,235,.55),0 0 0 0 rgba(139,92,246,.45)}50%{box-shadow:0 14px 36px rgba(94,23,235,.55),0 0 0 12px rgba(139,92,246,0)}}
 .dimbtn i{color:var(--coral);font-style:normal}
 .helixcap{position:absolute;top:16px;left:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;color:var(--mut);text-transform:uppercase}
 .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:15px 0;background:rgba(13,10,31,.6)}
@@ -39,7 +40,9 @@ section{padding:96px 6vw;position:relative}
 h2{font-family:'Archivo',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(32px,4.6vw,56px);line-height:1.02;margin-top:10px}
 h2 em{font-family:'Fraunces',serif;font-weight:400;font-style:italic;text-transform:none;color:var(--vio2)}
 .ssub{color:var(--mut);max-width:720px;line-height:1.7;margin-top:14px;font-size:16px}
-.film{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 20px;scroll-snap-type:x mandatory;scrollbar-width:none}.film::-webkit-scrollbar{display:none}
+.filmwrap{position:relative}.film{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 20px;scrollbar-width:none;cursor:grab}.film::-webkit-scrollbar{display:none}.film.drag{cursor:grabbing;scroll-snap-type:none}
+.farrow{position:absolute;top:42%;z-index:5;width:46px;height:46px;border-radius:50%;border:1px solid var(--vio2);background:rgba(13,10,31,.88);color:#fff;font-size:26px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.farrow:hover{background:var(--vio)}#fprev{left:-8px}#fnext{right:-8px}.filmhint{color:var(--mut);font-size:12.5px;font-family:'JetBrains Mono',monospace;margin-top:4px}
 .frame{flex:0 0 350px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;transition:border-color .3s}
 .frame:hover{border-color:var(--vio2)}.frame img{width:100%;height:215px;object-fit:contain;border-radius:8px;background:#fff;padding:8px}
 .frame figcaption{padding:11px 4px 4px;color:var(--mut);font-size:14px}.frame b{color:var(--gold);font-family:'JetBrains Mono',monospace}
@@ -63,6 +66,9 @@ h2 em{font-family:'Fraunces',serif;font-weight:400;font-style:italic;text-transf
 .bar{height:9px;border-radius:99px;background:#1c1540;overflow:hidden;display:flex;margin:8px 0 6px}
 .bar i{display:block;height:100%}.bhelix{background:linear-gradient(90deg,var(--vio),var(--vio2))}.bbeta{background:var(--coral)}.bcoil{background:var(--gold)}
 .leg{font-size:12.5px;color:var(--mut);line-height:1.6}.leg b{color:var(--ink)}
+.pubcard{background:linear-gradient(140deg,rgba(94,23,235,.28),rgba(16,12,36,.7));border:1px solid var(--vio2);border-radius:18px;padding:24px;margin-top:26px}
+.pubtag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.24em;color:var(--teal)}
+.pubcite{font-size:17px;line-height:1.65;margin:10px 0 6px}.pubmeta{color:var(--mut);font-size:13.5px}
 .pipe{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.pipe span{border:1px solid var(--line);background:rgba(94,23,235,.14);padding:8px 14px;border-radius:999px;font-size:13px}
 .pipe b{color:var(--vio2)}
 .jgrid{display:grid;grid-template-columns:1.5fr .8fr;gap:44px;align-items:start}.timeline{margin-top:10px}.certs{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}.certs h3{font-family:'Archivo',sans-serif;font-size:19px;margin-bottom:10px}.certs ul{padding-left:17px;line-height:1.7;color:var(--mut)}@media(max-width:920px){.jgrid{grid-template-columns:1fr}}
@@ -102,14 +108,15 @@ you can reproduce.</p>
 <div class="hstats">
 <div class="hstat"><div class="n" data-n="11">0</div><div class="l">Executed projects</div></div>
 <div class="hstat"><div class="n" data-n="271">0</div><div class="l">Verification checks</div></div>
-<div class="hstat"><div class="n" data-n="3">0</div><div class="l">TBI biomarkers modeled</div></div>
+<div class="hstat"><div class="n" data-n="1">0</div><div class="l">Peer-reviewed paper</div></div>
 <div class="hstat"><div class="n" data-n="310">0</div><div class="l">K+ records analyzed</div></div>
 </div></div>
 <div id="helixwrap"><div class="helixcap">DNA · live render</div><canvas id="helix"></canvas>
-<button class="dimbtn" id="dimbtn"><i>●</i> Click to explore the data dimension</button></div></header>
+<button class="dimbtn" id="dimbtn">🧬 Explore the data dimension →</button></div></header>
 <div class="marquee"><div id="mq"></div></div>
 <section id="work"><div class="shead"><div class="sno">01 — SELECTED WORK</div>
-<h2>Where evidence<br><em>takes visual form</em></h2></div><div class="film"><figure class="frame"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline" loading="lazy">
+<h2>Where evidence<br><em>takes visual form</em></h2></div><div class="filmwrap"><button class="farrow" id="fprev" aria-label="Previous">‹</button>
+<div class="film" id="film"><figure class="frame"><img src="assets/img/P1.png" alt="Clinical Genomics FHIR Pipeline" loading="lazy">
 <figcaption><b>P1</b> Clinical Genomics FHIR Pipeline</figcaption></figure><figure class="frame"><img src="assets/img/P4.png" alt="Production RNA-seq Pipeline" loading="lazy">
 <figcaption><b>P4</b> Production RNA-seq Pipeline</figcaption></figure><figure class="frame"><img src="assets/img/P5.png" alt="TCGA-BRCA Multi-Omics" loading="lazy">
 <figcaption><b>P5</b> TCGA-BRCA Multi-Omics</figcaption></figure><figure class="frame"><img src="assets/img/P2.png" alt="Readmission Prediction" loading="lazy">
@@ -120,7 +127,8 @@ you can reproduce.</p>
 <figcaption><b>P9</b> Diabetes Readmission Dashboard</figcaption></figure><figure class="frame"><img src="assets/img/P10.png" alt="Hospital KPI Dashboard" loading="lazy">
 <figcaption><b>P10</b> Hospital KPI Dashboard</figcaption></figure><figure class="frame"><img src="assets/img/P6.png" alt="Operations & Quality Intelligence" loading="lazy">
 <figcaption><b>P6</b> Operations & Quality Intelligence</figcaption></figure><figure class="frame"><img src="assets/img/P7.png" alt="SQL Patient Database" loading="lazy">
-<figcaption><b>P7</b> SQL Patient Database</figcaption></figure></div></section>
+<figcaption><b>P7</b> SQL Patient Database</figcaption></figure></div><button class="farrow" id="fnext" aria-label="Next">›</button></div>
+<p class="filmhint">Drag, use the arrows, or just watch — it moves on its own</p></section>
 <section id="projects"><div class="shead"><div class="sno">02 — PROJECTS</div>
 <h2>Eleven projects,<br><em>zero invented numbers</em></h2>
 <p class="ssub">Each project ships code, data provenance, figures, a data dictionary, automated tests and a
@@ -208,24 +216,30 @@ calcium-binding domain (cd05027, E 1.7e-47) tying structure to post-TBI neuroinf
 three. Peptidase_C12 motif (cd09616, E 3.2e-127) clarifies its dual protective/pathogenic role after TBI.</p></div>
 </div>
 <p class="ssub">Across 42 sequences per protein, AlphaFold and I-TASSER ranked best by RMSD, TM-score and
-C-score — AlphaFold TM-scores above 0.99, near-native accuracy. Full manuscript prepared for journal
-submission; the complete analysis archive (alignments, models, evaluation sheets) accompanies the thesis.</p></section>
+C-score — AlphaFold TM-scores above 0.99, near-native accuracy.</p>
+<div class="pubcard reveal"><div class="pubtag">PUBLISHED · PEER-REVIEWED</div>
+<p class="pubcite">Mohamed MM, El-Absawy EA, Ahmed HM, Hasan ME. <b>Integration of proteomics and bioinformatics
+in traumatic brain injury biomarker discovery.</b> <i>BioTechnologia</i> 2025;106(2):123–150.</p>
+<p class="pubmeta">Published 5 June 2025 · Indexed in PubMed Central · M.Sc. thesis, University of Sadat City</p>
+<a class="btn" href="https://doi.org/10.5114/bta/202470">Read the paper (DOI) ↗</a>
+<a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-structural-bioinformatics">Data &amp; analysis repo ↗</a></div></section>
 <section id="journey"><div class="shead"><div class="sno">04 — JOURNEY</div>
 <h2>From devices<br><em>to data systems</em></h2></div>
 <div class="jgrid"><div class="timeline">
-<div class="tl reveal"><div class="yr">2019</div><div class="dot"></div><div><h3>B.Sc. Applied Medical Sciences — Biomedical Equipment</h3>
-<p>A foundation in medical sciences and biomedical devices: how clinical hardware generates the data everything else depends on.</p></div></div>
-<div class="tl reveal"><div class="yr">2023–25</div><div class="dot"></div><div><h3>Teaching Assistant — October 6 University &amp; Al-Ryada University</h3>
-<p>Teaching data analysis and programming; hands-on guidance in Python, SQL and visualization for biomedical students.</p></div></div>
-<div class="tl reveal"><div class="yr">2024</div><div class="dot"></div><div><h3>AI Career Internship &amp; Data Analyst Intern</h3>
-<p>Intensive training in machine learning and data-driven solutions; dashboards and reporting on real-world data projects.</p></div></div>
-<div class="tl reveal"><div class="yr">2025</div><div class="dot"></div><div><h3>M.Sc. Bioinformatics — TBI biomarker thesis</h3>
-<p>Structural bioinformatics of GFAP, S100B and UCHL-1: phylogenetics, AlphaFold modeling and motif analysis toward targeted TBI diagnostics.</p></div></div>
-<div class="tl reveal"><div class="yr">Now</div><div class="dot"></div><div><h3>Biomedical Informatics — Clinical Genomics &amp; Hospital Data Systems</h3>
-<p>Genomics pipelines, FHIR interoperability, clinical prediction and hospital operations — executed, verified, reproducible.</p></div></div>
+<div class="tl reveal"><div class="yr">2019</div><div class="dot"></div><div><h3>B.Sc. Medical Sciences — Biomedical Equipment, October 6 University</h3>
+<p>Excellent with Honors (GPA 3.89/4.00). Graduation project: design and implementation of a vacuum therapy machine — the prototype that became StarVac.</p></div></div>
+<div class="tl reveal"><div class="yr">2019–24</div><div class="dot"></div><div><h3>Demonstrator — October 6 University</h3>
+<p>Five years teaching Medical Informatics, Biostatistics, AI with Python and embedded systems; graduation-project supervision, quality assurance and accreditation work (NAQAAE, ISO 9001).</p></div></div>
+<div class="tl reveal"><div class="yr">2024–25</div><div class="dot"></div><div><h3>Teaching Assistant — Al-Ryada University (RST)</h3>
+<p>Faculty of CS &amp; AI: Medical Informatics, Medical Data Acquisition and Medical Text Processing; student information systems, surveys and quality files.</p></div></div>
+<div class="tl reveal"><div class="yr">2025</div><div class="dot"></div><div><h3>M.Sc. Bioinformatics — University of Sadat City</h3>
+<p>Genetic Engineering &amp; Biotechnology (Bioinformatics – Databases). Thesis on TBI biomarkers published in BioTechnologia (2025).</p></div></div>
+<div class="tl reveal"><div class="yr">Now</div><div class="dot"></div><div><h3>Second M.Sc. (Medical Informatics) + PhD studies</h3>
+<p>Registered thesis VT-CARE-AP: context-aware ICU ventricular-tachycardia alarm prioritization with FHIR reporting. Health Informatics instructor and freelance data analyst.</p></div></div>
 </div><aside class="certs reveal"><h3>Certifications</h3>
-<ul><li>Digital Egypt Pioneers (DEPI) — Data Analytics</li><li>Data Analytics Nanodegree — ALX Africa</li>
-<li>Python for Data Science — ALX Africa</li><li>HCIA-AI V4.0 — Huawei ICT Academy</li></ul>
+<ul><li>Medical Informatics — Al-Azhar × Linnaeus (Erasmus+), 2022</li><li>Digital Egypt Pioneers (DEPI) — Data Analytics, 2024–25</li>
+<li>Data Analytics Programme — ALX, 2025</li><li>HCIA-AI V4.0 — Huawei ICT Academy</li>
+<li>Total Quality Management — Ain Shams University</li><li>ISO 9001:2015 &amp; ISO 45001:2018</li></ul>
 <h3 style="margin-top:22px">Focus areas</h3>
 <ul><li>Biomedical informatics &amp; computational biology</li><li>Omics data integration</li>
 <li>Healthcare analytics &amp; clinical decision support</li></ul></aside></div></section>
@@ -246,6 +260,32 @@ submission; the complete analysis archive (alignments, models, evaluation sheets
 <p class="ssub"><b style="color:var(--ink)">In progress:</b>
 <a href="https://github.com/ECHOPI207/vt-care-ap" style="color:var(--teal)">VT-CARE-AP</a> — retrospective evaluation of ICU ventricular-tachycardia alarms with FHIR R4 outputs ·
 <a href="https://github.com/ECHOPI207/Antimicrobial-Peptide-Discovery-via-RL" style="color:var(--teal)">Antimicrobial Peptide Discovery via RL</a> — reinforcement-learning peptide discovery.</p></section>
+<section id="analytics"><div class="shead"><div class="sno">05B — DATA ANALYTICS FOUNDATIONS</div>
+<h2>Earlier analytics<br><em>work</em></h2>
+<p class="ssub">Business-analytics dashboards from earlier in the journey — the foundation the clinical
+work above was built on. Dataset sizes are stated; effects are described, not inflated.</p></div>
+<div class="grid">
+<article class="card reveal"><div class="cbody"><div class="meta"><span class="pid2">DA-1</span><span class="lay2">Excel · Power BI</span></div>
+<h3>Customer Churn Analysis</h3><p class="tag">Who leaves, and what predicts it</p>
+<p class="obj"><span>Objective</span>Analyze churn patterns and demographics to find the customers most at risk of leaving.</p>
+<ul><li>Churn rates segmented by demographics and account features</li><li>Visual reporting built for retention decisions</li></ul>
+<p class="skills">Excel · Power BI · segmentation</p></div></article>
+<article class="card reveal"><div class="cbody"><div class="meta"><span class="pid2">DA-2</span><span class="lay2">Excel · Power BI</span></div>
+<h3>Sales Performance Report</h3><p class="tag">Revenue, regions, product lines</p>
+<p class="obj"><span>Objective</span>Turn raw sales records into a monthly performance view management can act on.</p>
+<ul><li>Monthly revenue and product-line breakdowns</li><li>Interactive filters for region and category drill-down</li></ul>
+<p class="skills">Excel · Power BI · KPI reporting</p></div></article>
+<article class="card reveal"><div class="cbody"><div class="meta"><span class="pid2">DA-3</span><span class="lay2">Power BI</span></div>
+<h3>Data Professional Survey</h3><p class="tag">630 professionals, one labor market</p>
+<p class="obj"><span>Objective</span>Explore how data professionals work: roles, salaries, tools and satisfaction.</p>
+<ul><li>630 survey respondents analyzed</li><li>Role, salary-band and tool-preference breakdowns</li></ul>
+<p class="skills">Power BI · survey analysis</p></div></article>
+<article class="card reveal"><div class="cbody"><div class="meta"><span class="pid2">DA-4</span><span class="lay2">Power BI</span></div>
+<h3>Employee Turnover Analysis</h3><p class="tag">Why people leave</p>
+<p class="obj"><span>Objective</span>Measure attrition drivers across departments, tenure and satisfaction.</p>
+<ul><li>1,470 employees; overall attrition 16.12%</li><li>Department and tenure risk breakdowns for HR action</li></ul>
+<p class="skills">Power BI · HR analytics</p></div></article>
+</div></section>
 <section id="method"><div class="shead"><div class="sno">06 — METHOD</div>
 <h2>How the work<br><em>earns trust</em></h2></div>
 <div class="method">
@@ -270,14 +310,16 @@ submission; the complete analysis archive (alignments, models, evaluation sheets
 <tr><td>Data engineering</td><td>SQL modeling · Python pipelines · star schemas · data-quality frameworks</td></tr>
 </table></section>
 <section class="about"><div><div class="sno">08 — ABOUT</div><h2 style="margin-top:10px">He goes by<br><em>Mohamed Mostafa</em></h2></div>
-<div><p><b>Mohamed Mostafa Mohamed</b> — Biomedical Informatics Assistant Lecturer &amp; Data Analyst
-(B.Sc. Biomedical Equipment, M.Sc. Bioinformatics), based in Cairo, Egypt. He works where
+<div><p><b>Mohamed Mostafa Mohamed</b> — Biomedical Informatics Assistant Lecturer &amp; Data Analyst based in
+Giza, Egypt. M.Sc. in Bioinformatics (University of Sadat City, 2025) with a peer-reviewed BioTechnologia
+paper, a second M.Sc. in Medical Informatics in progress, and more than five years of university teaching
+across October 6 and Al-Ryada universities. He works where
 <b>genomes meet hospital systems</b>: pipelines that turn variants into FHIR reports, encounters into
 calibrated risk, and admissions into capacity decisions. The through-line of this portfolio is simple:
 <b>clinical meaning survives every transformation</b>, from HL7 segment to OMOP row to boardroom KPI.</p></div></section>
 <section class="bigcta" id="contact"><div class="sno">09 — CONTACT</div>
 <h2>Let's work together<br><em>and create something great</em></h2>
-<p style="color:var(--mut);margin-top:16px">Genomics pipelines · FHIR interoperability · hospital analytics · Cairo, Egypt</p>
+<p style="color:var(--mut);margin-top:16px">Genomics pipelines · FHIR interoperability · hospital analytics · Giza, Egypt</p>
 <div class="cbtns">
 <a class="cta" href="mailto:Mohamed.Mostafa.req@gmail.com">Email me ↗</a>
 <a class="cta ghost" href="https://www.linkedin.com/in/mohamed-mostafa-mohamed">LinkedIn ↗</a>
@@ -300,11 +342,20 @@ const f=document.getElementById('filters');
 layers.forEach((l,i)=>{const b=document.createElement('button');b.textContent=l;if(!i)b.className='on';
 b.onclick=()=>{f.querySelectorAll('button').forEach(x=>x.className='');b.className='on';
 document.querySelectorAll('.card[data-layer]').forEach(c=>c.style.display=(l=='All'||c.dataset.layer==l)?'':'none')};f.appendChild(b)});
+// ---- filmstrip: drag + arrows + gentle auto-scroll ----
+const film=document.getElementById('film');let fdown=false,fx=0,fs=0,fpause=false;
+film.addEventListener('pointerdown',e=>{fdown=true;fx=e.clientX;fs=film.scrollLeft;film.classList.add('drag');film.setPointerCapture(e.pointerId)});
+film.addEventListener('pointermove',e=>{if(fdown)film.scrollLeft=fs-(e.clientX-fx)});
+['pointerup','pointercancel'].forEach(ev=>film.addEventListener(ev,()=>{fdown=false;film.classList.remove('drag')}));
+film.addEventListener('mouseenter',()=>fpause=true);film.addEventListener('mouseleave',()=>fpause=false);
+document.getElementById('fprev').onclick=()=>film.scrollBy({left:-380,behavior:'smooth'});
+document.getElementById('fnext').onclick=()=>film.scrollBy({left:380,behavior:'smooth'});
+setInterval(()=>{if(!fpause&&!fdown){film.scrollLeft+=1.1;if(film.scrollLeft+film.clientWidth>=film.scrollWidth-4)film.scrollLeft=0}},28);
 // ---- premium particle DNA helix ----
 const cv=document.getElementById('helix'),ctx=cv.getContext('2d');let W,H,mode=0,mx=0,my=0,t=0,scrollFade=1;
 function size(){W=cv.width=cv.offsetWidth*devicePixelRatio;H=cv.height=cv.offsetHeight*devicePixelRatio}size();addEventListener('resize',size);
 cv.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5});
-document.getElementById('dimbtn').onclick=()=>{mode=1-mode;document.getElementById('dimbtn').innerHTML=mode?'<i>●</i> Click to see the human behind the data':'<i>●</i> Click to explore the data dimension'};
+document.getElementById('dimbtn').onclick=()=>{mode=1-mode;document.getElementById('dimbtn').innerHTML=mode?'← See the human behind the data':'🧬 Explore the data dimension →'};
 const bases='ACGT';const cols=['#8b5cf6','#2dd4bf','#e8c15a','#ff5c39'];
 const N=110,parts=[];
 for(let i=0;i<N;i++)parts.push({i,ph:Math.random()*6.28,sp:.5+Math.random()});
