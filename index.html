@@ -323,7 +323,7 @@ calibrated risk, and variant pipelines end in FHIR reports a clinician can act o
 <footer><span>© 2026 Mohamed Mostafa Mohamed — Health &amp; Biomedical Informatics · 11 projects + thesis research, executed &amp; verified</span>
 <span>Data: GDC · UCI · ClinVar · ENA · HAPI FHIR · UniProt/NCBI</span></footer>
 <script>
-const lines=['<b>mohamed@bio</b> ~ zsh','$ portfolio start','<span class="ok">✔</span> genomics pipelines ......... P1 · P4 · P5','<span class="ok">✔</span> interoperability ........... P3 · P8','<span class="ok">✔</span> clinical ML ................ P2 · P11','<span class="ok">✔</span> hospital analytics ......... P6 · P9 · P10','<span class="ok">✔</span> thesis research ............ GFAP · S100B · UCHL-1','<span class="ok">➜</span> 185 automated tests passing — ready'];
+const lines=['<b>mohamed@bio</b> ~ zsh','$ portfolio start','<span class="ok">✔</span> genomics pipelines ......... 09 · 11 · 10','<span class="ok">✔</span> interoperability ........... 08 · 05','<span class="ok">✔</span> clinical ML ................ 03 · 07','<span class="ok">✔</span> hospital analytics ......... 06 · 02 · 01','<span class="ok">✔</span> thesis research ............ GFAP · S100B · UCHL-1','<span class="ok">➜</span> 185 automated tests passing — ready'];
 const term=document.getElementById('term');let li=0;
 if(sessionStorage.getItem('booted')||matchMedia('(prefers-reduced-motion: reduce)').matches){document.getElementById('boot').classList.add('done')}
 else{sessionStorage.setItem('booted','1');(function type(){if(li<lines.length){term.innerHTML+=lines[li++]+'<br>';setTimeout(type,110)}else setTimeout(()=>document.getElementById('boot').classList.add('done'),250)})()}
