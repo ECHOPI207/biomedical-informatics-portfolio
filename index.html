@@ -74,6 +74,11 @@ h2 em{font-family:'Fraunces',serif;font-weight:400;font-style:italic;text-transf
 .cardlink{display:block;cursor:pointer}.tlink{color:inherit;text-decoration:none}.tlink:hover{color:var(--vio2);text-decoration:underline}.cardlink:hover img{transform:scale(1.05)}
 .btn{display:inline-block;margin-top:16px;color:#fff;text-decoration:none;background:rgba(94,23,235,.22);border:1px solid var(--vio2);padding:9px 17px;border-radius:999px;font-weight:600}
 .btn:hover{background:var(--vio)}
+.trybanner{margin-top:28px;background:linear-gradient(140deg,rgba(94,23,235,.28),rgba(45,212,191,.08) 55%,rgba(16,12,36,.75));border:1px solid var(--vio2);border-radius:20px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;box-shadow:0 24px 50px rgba(94,23,235,.18)}
+.trybanner h3{font-family:'Space Grotesk',sans-serif;font-size:26px;margin:8px 0}
+.trybanner p{color:#d9d2f7;line-height:1.65;max-width:680px}
+.trybanner .cta{text-align:center}
+@media(max-width:640px){.trybanner{padding:22px}.trybanner .cta{width:100%}}
 .research{background:radial-gradient(800px 420px at 15% 0%,rgba(94,23,235,.22),transparent 60%),var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .bio3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:26px 0}
 .bio{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
@@ -206,7 +211,11 @@ dressed as real.</p></div><div class="filmwrap"><button class="farrow" id="fprev
 <div class="cbody"><div class="meta"><span class="pid2">12</span><span class="lay2">Research</span></div><h3><a class="tlink" href="assets/pdf/P12_case_study.pdf">TBI Biomarker Structural Reanalysis</a></h3><p class="tag">A published study, reproduced in code</p>
 <p class="obj"><span>Objective</span>Recompute the GFAP / S100B / UCHL-1 structural study from coordinates and audit every claim.</p>
 <p class="obj"><span>Outcome</span></p><ul><li>447 thesis-era models rescored against AlphaFold v6</li><li>44 claims audited: domains, triad & conservation reproduce exactly</li><li>GFAP burial inference reframed (0.23% vs 63.89%); ESMFold TM 0.974 / 0.955 / 0.481</li></ul>
-<p class="skills">Python · PyMOL · TM-align · InterPro</p><a class="btn" href="assets/pdf/P12_case_study.pdf">Case study ↗</a> <a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis">Code ↗</a></div></article></div></section>
+<p class="skills">Python · PyMOL · TM-align · InterPro</p><a class="btn" href="https://protein-pipeline-explorer.streamlit.app/">Live app ↗</a> <a class="btn" href="assets/pdf/P12_case_study.pdf">Case study ↗</a> <a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis">Code ↗</a></div></article></div>
+<div class="trybanner reveal"><div><div class="pubtag">INTERACTIVE · LIVE APP</div>
+<h3>Run the pipeline yourself</h3>
+<p>Enter any protein sequence or UniProt accession and get domains, PTM sites, structural classification, a 3D model and computed structure analysis — the same workflow behind Project 12.</p></div>
+<a class="cta" href="https://protein-pipeline-explorer.streamlit.app/">Open the Protein Structure Pipeline Explorer ↗</a></div></section>
 <section class="research" id="research"><div class="shead"><div class="sno">02 — RESEARCH · PUBLISHED PAPER</div>
 <h2>Proteomics × bioinformatics<br><em>for brain-injury biomarkers</em></h2>
 <p class="ssub"><b style="color:var(--ink)">Integration of Proteomics and Bioinformatics in Traumatic Brain Injury
