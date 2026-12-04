@@ -163,27 +163,71 @@ nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #burger{display:block;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:19px;padding:5px 12px;cursor:pointer}}
 @media(max-width:640px){.hstats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}section{padding:70px 5vw}.trybanner{padding:22px}.trybanner .cta{width:100%;text-align:center}.farrow{display:none}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#boot{display:none}}
+
+/* ---- hero refresh: same elements, re-laid out ---- */
+.hero{min-height:auto;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:stretch;column-gap:56px;row-gap:40px;padding:132px 6vw 72px}
+.hero-main{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.hero h1{font-size:clamp(46px,6.1vw,88px);line-height:.92;letter-spacing:-.025em}
+.hero h1{font-size:clamp(38px,4.3vw,64px)}
+.hero h1 .thin{font-size:.62em;line-height:1.15;margin-top:16px;letter-spacing:-.005em}
+.hero .kicker{margin-bottom:22px}
+.idline{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.idline .chip{padding:8px 15px;border-radius:999px;border:1px solid rgba(139,92,246,.5);background:rgba(94,23,235,.16);color:#ece8ff}
+.idline .chip:nth-child(1){border-color:rgba(45,212,191,.5);background:rgba(45,212,191,.09)}
+.idline .chip:nth-child(5){border-color:rgba(232,193,90,.5);background:rgba(232,193,90,.08)}
+.idline .sep{display:none}
+.hero p.lead{font-size:16.5px;line-height:1.75;max-width:60ch;margin:22px 0 0}
+.hero-main>div:last-child{margin-top:26px}
+.hero-main .cta.ghost{margin-left:10px}
+#helixwrap,.hero.compact #helixwrap{height:auto;min-height:460px;align-self:stretch;border-radius:28px;background:radial-gradient(420px 320px at 50% 40%,rgba(94,23,235,.28),transparent 70%),linear-gradient(165deg,rgba(26,18,60,.85),rgba(10,7,24,.9));border:1px solid rgba(139,92,246,.32);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.07)}
+#helix{position:absolute;inset:0}
+.helixcap{z-index:3;backdrop-filter:blur(6px);top:18px;left:22px;padding:6px 12px;border-radius:999px;background:rgba(7,5,16,.55);border:1px solid var(--line);font-size:10.5px}
+.dimbtn{bottom:22px;padding:11px 20px;font-size:14px;animation-duration:3.2s;box-shadow:0 10px 28px rgba(94,23,235,.45)}
+.hero-foot{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:24px 56px;align-items:stretch}
+.hero-foot.solo{grid-template-columns:1fr}
+.hero-foot .pathways{max-width:none;margin:0}
+.pathcard{display:flex;flex-direction:column;height:100%;padding:22px 22px 20px}
+.pathcard .go{margin-top:auto;padding-top:14px}
+.hero .hstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;border:1px solid var(--line);border-radius:20px;background:linear-gradient(160deg,rgba(26,18,60,.7),rgba(12,9,32,.7));overflow:hidden}
+.hero-foot.solo .hstats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hero .hstat{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.hero .hstat:nth-child(2n){border-right:0}.hero .hstat:nth-child(n+3){border-bottom:0}
+.hero-foot.solo .hstat{border-bottom:0;border-right:1px solid var(--line)}.hero-foot.solo .hstat:last-child{border-right:0}
+.hero .hstat .n{font-size:34px;line-height:1;letter-spacing:-.01em;background:linear-gradient(120deg,#fff 30%,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .hstat .l{font-size:11px;letter-spacing:.1em;margin-top:8px;max-width:none}
+.hero .hstat .l.sub{font-size:10.5px;letter-spacing:0;line-height:1.45;margin-top:6px;opacity:.75;text-transform:none}
+@media(max-width:920px){.hero{grid-template-columns:1fr;padding:112px 5vw 56px;row-gap:32px}
+ #helixwrap,.hero.compact #helixwrap{min-height:340px}
+ .hero-foot,.hero-foot.solo{grid-template-columns:1fr}
+ .hero-foot.solo .hstats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero-foot.solo .hstat{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+ .hero-foot.solo .hstat:nth-child(2n){border-right:0}.hero-foot.solo .hstat:nth-child(n+3){border-bottom:0}}
+@media(max-width:640px){.hero-foot .pathways{grid-template-columns:1fr}
+ .hero .hstat{padding:16px}.hero .hstat .n{font-size:28px}
+ .hero-main .cta{display:block;text-align:center}.hero-main .cta.ghost{margin:10px 0 0}}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}#boot{display:none}</style></noscript>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <div id="boot"><div class="term" id="term"></div></div>
-<nav><div class="logo"><a href="index.html">M. MOSTAFA<span>.</span></a></div><button id="burger" type="button" aria-label="Menu">☰</button><div class="links" id="navlinks"><a href="index.html">Home</a><a href="#about">About Me</a><a href="health-informatics.html">Health Informatics</a><a href="bioinformatics.html" class="active" aria-current="page">Bioinformatics</a><a href="#research">Research &amp; Publications</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#education">Education &amp; Experience</a><a href="#contact">Contact</a></div></nav><main id="main"><header class="hero compact"><div>
+<nav><div class="logo"><a href="index.html">M. MOSTAFA<span>.</span></a></div><button id="burger" type="button" aria-label="Menu">☰</button><div class="links" id="navlinks"><a href="index.html">Home</a><a href="#about">About Me</a><a href="health-informatics.html">Health Informatics</a><a href="bioinformatics.html" class="active" aria-current="page">Bioinformatics</a><a href="#research">Research &amp; Publications</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#education">Education &amp; Experience</a><a href="#contact">Contact</a></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
 <div class="kicker">Mohamed Mostafa · Health Informatics | Bioinformatics | Biomedical Data Science</div>
 <h1>Bioinformatics &amp;<br>Computational Biology<span class="thin">research first, limits attached</span></h1>
 <p class="lead">Proteomics and structural bioinformatics for traumatic-brain-injury biomarkers — a published
 study reproduced in code, a blood-proteomics panel evaluated against its detection limits — with reproducible
 genomics pipelines beside them. Research leads this profile; projects follow.</p>
 <div><a class="cta" href="#research">Read the research ↓</a><a class="cta ghost" href="assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf" style="margin-left:10px">Bioinformatics CV (PDF) ↗</a></div>
+</div>
+<div id="helixwrap"><div class="helixcap">DNA · live render</div><canvas id="helix"></canvas>
+<button class="dimbtn" id="dimbtn" type="button">🧬 Explore the data dimension →</button></div>
+<div class="hero-foot solo">
 <div class="hstats">
 <div class="hstat"><div class="n" data-n="12">12</div><div class="l">Executed projects</div></div>
 <div class="hstat"><div class="n" data-n="241">241</div><div class="l">Automated tests passing</div></div>
 <div class="hstat"><div class="n" data-n="1">1</div><div class="l">Peer-reviewed paper · BioTechnologia 2025</div></div>
 <div class="hstat" title="451,941 records processed = 299,255 coded observations (Project 04) + 99,340 diabetes encounters (Projects 02/03) + 53,346 EHR encounters (Project 04). Sum of records processed across datasets, not unique patients: the observations belong to the same Synthea export as the 53,346 encounters, and the 99,340 UCI encounters serve two projects but are counted once."><div class="n">450K+</div><div class="l">Records processed across datasets</div><div class="l sub">299,255 coded observations (Project 04) + 99,340 diabetes encounters (Projects 02/03) + 53,346 EHR encounters (Project 04)</div></div>
 </div>
-</div>
-<div id="helixwrap"><div class="helixcap">DNA · live render</div><canvas id="helix"></canvas>
-<button class="dimbtn" id="dimbtn" type="button">🧬 Explore the data dimension →</button></div></header>
+</div></header>
 <div class="marquee"><div id="mq"></div></div>
 <section class="research" id="research"><div class="shead"><div class="sno">01 — RESEARCH &amp; PUBLICATIONS</div>
 <h2>Research with<br><em>its limits attached</em></h2>
