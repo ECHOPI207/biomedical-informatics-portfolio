@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="62" font-size="30" font-weight="bold" fill="#17122b" letter-spacing="1">EMPLOYEE TURNOVER — ATTRITION DRIVERS</text>
+<text x="48" y="96" font-size="18" fill="#6b6494">1,470 employees · overall attrition 16.12% (237 leavers)</text>
+<text x="48" y="134" font-size="16" font-weight="bold" fill="#17122b">OVERTIME</text>
+<text x="248" y="158" font-size="15" fill="#6b6494" text-anchor="end">Overtime</text>
+<rect x="260" y="144" width="381" height="19" rx="5" fill="#ff5c39"/>
+<text x="651" y="158" font-size="15" font-weight="bold" fill="#17122b">30.5%</text>
+<text x="248" y="185" font-size="15" fill="#6b6494" text-anchor="end">No overtime</text>
+<rect x="260" y="171" width="130" height="19" rx="5" fill="#2dd4bf"/>
+<text x="400" y="185" font-size="15" font-weight="bold" fill="#17122b">10.4%</text>
+<text x="48" y="218" font-size="16" font-weight="bold" fill="#17122b">DEPARTMENT</text>
+<text x="248" y="242" font-size="15" fill="#6b6494" text-anchor="end">Sales</text>
+<rect x="260" y="228" width="258" height="19" rx="5" fill="#ff5c39"/>
+<text x="528" y="242" font-size="15" font-weight="bold" fill="#17122b">20.6%</text>
+<text x="248" y="269" font-size="15" fill="#6b6494" text-anchor="end">Human Resources</text>
+<rect x="260" y="255" width="238" height="19" rx="5" fill="#e8c15a"/>
+<text x="508" y="269" font-size="15" font-weight="bold" fill="#17122b">19.0%</text>
+<text x="248" y="296" font-size="15" fill="#6b6494" text-anchor="end">Technology</text>
+<rect x="260" y="282" width="172" height="19" rx="5" fill="#2dd4bf"/>
+<text x="442" y="296" font-size="15" font-weight="bold" fill="#17122b">13.8%</text>
+<text x="48" y="329" font-size="16" font-weight="bold" fill="#17122b">BUSINESS TRAVEL</text>
+<text x="248" y="353" font-size="15" fill="#6b6494" text-anchor="end">Frequent traveller</text>
+<rect x="260" y="339" width="311" height="19" rx="5" fill="#ff5c39"/>
+<text x="581" y="353" font-size="15" font-weight="bold" fill="#17122b">24.9%</text>
+<text x="248" y="380" font-size="15" fill="#6b6494" text-anchor="end">Some travel</text>
+<rect x="260" y="366" width="188" height="19" rx="5" fill="#e8c15a"/>
+<text x="458" y="380" font-size="15" font-weight="bold" fill="#17122b">15.0%</text>
+<text x="248" y="407" font-size="15" fill="#6b6494" text-anchor="end">No travel</text>
+<rect x="260" y="393" width="100" height="19" rx="5" fill="#2dd4bf"/>
+<text x="370" y="407" font-size="15" font-weight="bold" fill="#17122b">8.0%</text>
+<text x="48" y="424" font-size="15" fill="#6b6494">Attrition rate by group, computed from the project's CSV report outputs (DEPI HR analytics project)</text>
+</svg>
