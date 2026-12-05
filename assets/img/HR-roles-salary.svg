@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 394" role="img" aria-label="Highest-paid job roles (mean salary)">
+<rect width="720" height="394" fill="#ffffff"/>
+<text x="24" y="33" font-size="18.5" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Highest-paid job roles (mean salary)</text>
+<text x="24" y="55" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">HR attrition project (report 07) · USD</text>
+<text x="230" y="100" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">HR Manager</text>
+<rect x="240" y="87" width="335.2" height="17" rx="4" fill="#0f7a6d"/>
+<text x="583.2" y="100" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">449.3k</text>
+<text x="230" y="132" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Analytics Manager</text>
+<rect x="240" y="119" width="258.5" height="17" rx="4" fill="#9fc4bd"/>
+<text x="506.5" y="132" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">346.5k</text>
+<text x="230" y="164" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Manager</text>
+<rect x="240" y="151" width="236.9" height="17" rx="4" fill="#9fc4bd"/>
+<text x="484.9" y="164" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">317.5k</text>
+<text x="230" y="196" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">HR Business Partner</text>
+<rect x="240" y="183" width="234.3" height="17" rx="4" fill="#9fc4bd"/>
+<text x="482.3" y="196" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">314k</text>
+<text x="230" y="228" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Engineering Manager</text>
+<rect x="240" y="215" width="213.6" height="17" rx="4" fill="#9fc4bd"/>
+<text x="461.6" y="228" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">286.3k</text>
+<text x="230" y="260" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Machine Learning Engineer</text>
+<rect x="240" y="247" width="97.1" height="17" rx="4" fill="#9fc4bd"/>
+<text x="345.1" y="260" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">130.2k</text>
+<text x="230" y="292" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Senior Software Engineer</text>
+<rect x="240" y="279" width="94.2" height="17" rx="4" fill="#9fc4bd"/>
+<text x="342.2" y="292" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">126.2k</text>
+<text x="230" y="324" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Sales Executive</text>
+<rect x="240" y="311" width="87.4" height="17" rx="4" fill="#9fc4bd"/>
+<text x="335.4" y="324" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">117.2k</text>
+<text x="24" y="381" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Pay concentrates in management roles; attrition risk sits in the broad employee base below them.</text></svg>

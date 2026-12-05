@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 202" role="img" aria-label="Monthly revenue at risk">
+<rect width="720" height="202" fill="#ffffff"/>
+<text x="24" y="33" font-size="18.5" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Monthly revenue at risk</text>
+<text x="24" y="55" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">IBM Telco Customer Churn · sum of monthly charges</text>
+<text x="230" y="100" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Retained customers</text>
+<rect x="240" y="87" width="331.9" height="17" rx="4" fill="#0f7a6d"/>
+<text x="579.9" y="100" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">316530</text>
+<text x="230" y="132" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Churned customers</text>
+<rect x="240" y="119" width="145.9" height="17" rx="4" fill="#9fc4bd"/>
+<text x="393.9" y="132" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">139131</text>
+<text x="24" y="189" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Churned customers hold 30.5% of monthly revenue — they are worth more per head than retained customers.</text></svg>

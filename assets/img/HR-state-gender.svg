@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Attrition by state and gender">
+<rect width="720" height="330" fill="#ffffff"/>
+<text x="24" y="33" font-size="18.5" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Attrition by state and gender</text>
+<text x="24" y="55" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">HR attrition project (reports 02, 01)</text>
+<text x="230" y="100" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">California</text>
+<rect x="240" y="87" width="323.3" height="17" rx="4" fill="#0f7a6d"/>
+<text x="571.3" y="100" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">17.5%</text>
+<text x="230" y="132" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Male</text>
+<rect x="240" y="119" width="323.3" height="17" rx="4" fill="#e8a33d"/>
+<text x="571.3" y="132" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">17.5%</text>
+<text x="230" y="164" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Female</text>
+<rect x="240" y="151" width="284.5" height="17" rx="4" fill="#9fc4bd"/>
+<text x="532.5" y="164" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">15.4%</text>
+<text x="230" y="196" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Non-Binary</text>
+<rect x="240" y="183" width="282.7" height="17" rx="4" fill="#9fc4bd"/>
+<text x="530.7" y="196" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">15.3%</text>
+<text x="230" y="228" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Illinois</text>
+<rect x="240" y="215" width="273.4" height="17" rx="4" fill="#9fc4bd"/>
+<text x="521.4" y="228" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">14.8%</text>
+<text x="230" y="260" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">New York</text>
+<rect x="240" y="247" width="255.0" height="17" rx="4" fill="#9fc4bd"/>
+<text x="503.0" y="260" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">13.8%</text>
+<text x="24" y="317" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Site and gender differences are small next to overtime (30.5%) — context, not primary levers.</text></svg>

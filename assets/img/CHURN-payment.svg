@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 266" role="img" aria-label="Churn by payment method">
+<rect width="720" height="266" fill="#ffffff"/>
+<text x="24" y="33" font-size="18.5" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Churn by payment method</text>
+<text x="24" y="55" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">IBM Telco Customer Churn · 7,032 customers</text>
+<text x="230" y="100" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Electronic check</text>
+<rect x="240" y="87" width="319.6" height="17" rx="4" fill="#0f7a6d"/>
+<text x="567.6" y="100" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">45.3%</text>
+<text x="230" y="132" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Mailed check</text>
+<rect x="240" y="119" width="135.4" height="17" rx="4" fill="#9fc4bd"/>
+<text x="383.4" y="132" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">19.2%</text>
+<text x="230" y="164" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Bank transfer (automatic)</text>
+<rect x="240" y="151" width="117.8" height="17" rx="4" fill="#9fc4bd"/>
+<text x="365.8" y="164" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">16.7%</text>
+<text x="230" y="196" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Credit card (automatic)</text>
+<rect x="240" y="183" width="107.9" height="17" rx="4" fill="#9fc4bd"/>
+<text x="355.9" y="196" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">15.3%</text>
+<text x="24" y="253" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Manual payment is a churn marker: electronic-check payers leave at 3× the rate of automatic card payers.</text></svg>

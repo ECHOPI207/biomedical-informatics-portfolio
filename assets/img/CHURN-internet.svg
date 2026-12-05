@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 234" role="img" aria-label="Churn by internet service">
+<rect width="720" height="234" fill="#ffffff"/>
+<text x="24" y="33" font-size="18.5" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Churn by internet service</text>
+<text x="24" y="55" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">IBM Telco Customer Churn · 7,032 customers</text>
+<text x="230" y="100" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Fiber optic</text>
+<rect x="240" y="87" width="325.1" height="17" rx="4" fill="#0f7a6d"/>
+<text x="573.1" y="100" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">41.9%</text>
+<text x="230" y="132" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">DSL</text>
+<rect x="240" y="119" width="147.4" height="17" rx="4" fill="#9fc4bd"/>
+<text x="395.4" y="132" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">19%</text>
+<text x="230" y="164" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">No internet service</text>
+<rect x="240" y="151" width="57.4" height="17" rx="4" fill="#9fc4bd"/>
+<text x="305.4" y="164" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">7.4%</text>
+<text x="24" y="221" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Premium fiber without premium support is the risk combination (see services chart).</text></svg>

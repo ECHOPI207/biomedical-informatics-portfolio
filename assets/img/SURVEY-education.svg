@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 298" role="img" aria-label="Average salary by education">
+<rect width="720" height="298" fill="#ffffff"/>
+<text x="24" y="33" font-size="18.5" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Average salary by education</text>
+<text x="24" y="55" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Data Professional Survey · USD thousands (band midpoints)</text>
+<text x="230" y="100" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">PhD (n=5*)</text>
+<rect x="240" y="87" width="342.0" height="17" rx="4" fill="#0f7a6d"/>
+<text x="590.0" y="100" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">132.2k</text>
+<text x="230" y="132" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Masters (n=192)</text>
+<rect x="240" y="119" width="158.3" height="17" rx="4" fill="#9fc4bd"/>
+<text x="406.3" y="132" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">61.2k</text>
+<text x="230" y="164" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Bachelors (n=329)</text>
+<rect x="240" y="151" width="128.3" height="17" rx="4" fill="#9fc4bd"/>
+<text x="376.3" y="164" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">49.6k</text>
+<text x="230" y="196" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">High School (n=36)</text>
+<rect x="240" y="183" width="123.4" height="17" rx="4" fill="#9fc4bd"/>
+<text x="371.4" y="196" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">47.7k</text>
+<text x="230" y="228" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Associates (n=16)</text>
+<rect x="240" y="215" width="111.2" height="17" rx="4" fill="#9fc4bd"/>
+<text x="359.2" y="228" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">43k</text>
+<text x="24" y="285" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">The Masters–Bachelors step (+$11.6k) is the large, well-populated jump. *PhD cell is indicative only.</text></svg>

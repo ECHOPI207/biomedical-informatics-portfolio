@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 362" role="img" aria-label="Churn by household and billing profile">
+<rect width="720" height="362" fill="#ffffff"/>
+<text x="24" y="33" font-size="18.5" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Churn by household and billing profile</text>
+<text x="24" y="55" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">IBM Telco Customer Churn · segment churn rates</text>
+<text x="230" y="100" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Senior citizen</text>
+<rect x="240" y="87" width="323.6" height="17" rx="4" fill="#0f7a6d"/>
+<text x="571.6" y="100" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">41.7%</text>
+<text x="230" y="132" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Paperless billing</text>
+<rect x="240" y="119" width="260.7" height="17" rx="4" fill="#9fc4bd"/>
+<text x="508.7" y="132" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">33.6%</text>
+<text x="230" y="164" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">No partner</text>
+<rect x="240" y="151" width="256.1" height="17" rx="4" fill="#9fc4bd"/>
+<text x="504.1" y="164" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">33%</text>
+<text x="230" y="196" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">No dependents</text>
+<rect x="240" y="183" width="242.9" height="17" rx="4" fill="#9fc4bd"/>
+<text x="490.9" y="196" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">31.3%</text>
+<text x="230" y="228" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Non-senior</text>
+<rect x="240" y="215" width="183.9" height="17" rx="4" fill="#9fc4bd"/>
+<text x="431.9" y="228" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">23.7%</text>
+<text x="230" y="260" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">With partner</text>
+<rect x="240" y="247" width="152.9" height="17" rx="4" fill="#9fc4bd"/>
+<text x="400.9" y="260" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">19.7%</text>
+<text x="230" y="292" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">With dependents</text>
+<rect x="240" y="279" width="120.3" height="17" rx="4" fill="#9fc4bd"/>
+<text x="368.3" y="292" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">15.5%</text>
+<text x="24" y="349" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Household stability protects; senior citizens need a dedicated service path. Gender is a null (27.0% vs 26.2%).</text></svg>

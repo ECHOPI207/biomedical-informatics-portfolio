@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 426" role="img" aria-label="Churn by number of subscribed services">
+<rect width="720" height="426" fill="#ffffff"/>
+<text x="24" y="33" font-size="18.5" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Churn by number of subscribed services</text>
+<text x="24" y="55" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">IBM Telco Customer Churn · 0–8 services (phone, security, support, streaming…)</text>
+<text x="230" y="100" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">0 services</text>
+<rect x="240" y="87" width="326.8" height="17" rx="4" fill="#0f7a6d"/>
+<text x="574.8" y="100" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">43.8%</text>
+<text x="230" y="132" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">3 services</text>
+<rect x="240" y="119" width="272.3" height="17" rx="4" fill="#9fc4bd"/>
+<text x="520.3" y="132" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">36.5%</text>
+<text x="230" y="164" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">2 services</text>
+<rect x="240" y="151" width="245.5" height="17" rx="4" fill="#9fc4bd"/>
+<text x="493.5" y="164" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">32.9%</text>
+<text x="230" y="196" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">4 services</text>
+<rect x="240" y="183" width="234.3" height="17" rx="4" fill="#9fc4bd"/>
+<text x="482.3" y="196" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">31.4%</text>
+<text x="230" y="228" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">5 services</text>
+<rect x="240" y="215" width="191.0" height="17" rx="4" fill="#9fc4bd"/>
+<text x="439.0" y="228" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">25.6%</text>
+<text x="230" y="260" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">6 services</text>
+<rect x="240" y="247" width="168.6" height="17" rx="4" fill="#9fc4bd"/>
+<text x="416.6" y="260" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">22.6%</text>
+<text x="230" y="292" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">1 service</text>
+<rect x="240" y="279" width="158.2" height="17" rx="4" fill="#9fc4bd"/>
+<text x="406.2" y="292" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">21.2%</text>
+<text x="230" y="324" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">7 services</text>
+<rect x="240" y="311" width="92.5" height="17" rx="4" fill="#9fc4bd"/>
+<text x="340.5" y="324" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">12.4%</text>
+<text x="230" y="356" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">8 services</text>
+<rect x="240" y="343" width="39.5" height="17" rx="4" fill="#9fc4bd"/>
+<text x="287.5" y="356" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">5.3%</text>
+<text x="24" y="413" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Bundling protects: 8-service customers churn at 5.3%. The 1-service dip is the no-internet group (7.4%).</text></svg>
