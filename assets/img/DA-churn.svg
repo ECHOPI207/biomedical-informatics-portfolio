@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="86" font-size="34" font-weight="bold" fill="#17122b" letter-spacing="1">CUSTOMER CHURN</text>
+<text x="48" y="122" font-size="19" fill="#6b6494">Retention analysis · Excel · Power BI</text>
+<polyline points="110,170 125,183 140,195 155,206 170,216 185,225 200,233 215,241 230,248 245,254 260,260 275,265 290,270 305,274 320,278 335,282 350,285 365,288 380,291 395,293 410,296 425,298 440,300 455,301 470,303 485,305 500,306 515,307 530,308 545,309 560,310 575,311 590,312 605,313 620,313 635,314 650,314 665,315 680,315 695,316 710,316" fill="none" stroke="#5e17eb" stroke-width="5" stroke-linecap="round"/>
+<circle cx="110" cy="170" r="8" fill="#ff5c39"/>
+<circle cx="230" cy="248" r="8" fill="#ff5c39"/>
+<circle cx="350" cy="285" r="8" fill="#ff5c39"/>
+<circle cx="470" cy="303" r="8" fill="#ff5c39"/>
+<circle cx="590" cy="312" r="8" fill="#ff5c39"/>
+<circle cx="710" cy="316" r="8" fill="#ff5c39"/>
+<line x1="80" y1="345" x2="730" y2="345" stroke="#d9d2f7" stroke-width="3"/>
+<text x="560" y="205" font-size="19" fill="#6b6494">retention focus →</text>
+<text x="48" y="412" font-size="16" fill="#6b6494">Applied project · 2024</text>
+</svg>

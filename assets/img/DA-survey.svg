@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="86" font-size="34" font-weight="bold" fill="#17122b" letter-spacing="1">DATA PROFESSIONAL SURVEY</text>
+<text x="48" y="122" font-size="19" fill="#6b6494">Survey analytics · Power BI · Python</text>
+<text x="60" y="300" font-size="120" font-weight="bold" fill="#5e17eb">630</text>
+<text x="66" y="342" font-size="24" fill="#6b6494">respondents</text>
+<circle cx="430" cy="190" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="462" cy="190" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="494" cy="190" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="526" cy="190" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="558" cy="190" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="590" cy="190" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="622" cy="190" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="654" cy="190" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="686" cy="190" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="718" cy="190" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="430" cy="222" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="462" cy="222" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="494" cy="222" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="526" cy="222" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="558" cy="222" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="590" cy="222" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="622" cy="222" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="654" cy="222" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="686" cy="222" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="718" cy="222" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="430" cy="254" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="462" cy="254" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="494" cy="254" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="526" cy="254" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="558" cy="254" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="590" cy="254" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="622" cy="254" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="654" cy="254" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="686" cy="254" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="718" cy="254" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="430" cy="286" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="462" cy="286" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="494" cy="286" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="526" cy="286" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="558" cy="286" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="590" cy="286" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="622" cy="286" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="654" cy="286" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="686" cy="286" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="718" cy="286" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="430" cy="318" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="462" cy="318" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="494" cy="318" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="526" cy="318" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="558" cy="318" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="590" cy="318" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="622" cy="318" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="654" cy="318" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="686" cy="318" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="718" cy="318" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="430" cy="350" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="462" cy="350" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="494" cy="350" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="526" cy="350" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="558" cy="350" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="590" cy="350" r="9" fill="#e8c15a" opacity="0.85"/>
+<circle cx="622" cy="350" r="9" fill="#8b5cf6" opacity="0.85"/>
+<circle cx="654" cy="350" r="9" fill="#5e17eb" opacity="0.85"/>
+<circle cx="686" cy="350" r="9" fill="#2dd4bf" opacity="0.85"/>
+<circle cx="718" cy="350" r="9" fill="#e8c15a" opacity="0.85"/>
+<text x="48" y="412" font-size="16" fill="#6b6494">Applied project · 2024</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="86" font-size="34" font-weight="bold" fill="#17122b" letter-spacing="1">SALES PERFORMANCE</text>
+<text x="48" y="122" font-size="19" fill="#6b6494">Report &amp; Dashboard · Power BI · SQL · DAX</text>
+<rect x="110" y="260" width="58" height="70" rx="7" fill="#5e17eb" opacity="0.55"/>
+<rect x="210" y="225" width="58" height="105" rx="7" fill="#5e17eb" opacity="0.63"/>
+<rect x="310" y="238" width="58" height="92" rx="7" fill="#5e17eb" opacity="0.71"/>
+<rect x="410" y="190" width="58" height="140" rx="7" fill="#5e17eb" opacity="0.79"/>
+<rect x="510" y="162" width="58" height="168" rx="7" fill="#2dd4bf" opacity="0.87"/>
+<rect x="610" y="125" width="58" height="205" rx="7" fill="#2dd4bf" opacity="0.95"/>
+<polyline points="139,248 239,213 339,226 439,178 539,150 639,113" fill="none" stroke="#e8c15a" stroke-width="5" stroke-linecap="round"/>
+<line x1="80" y1="330" x2="730" y2="330" stroke="#d9d2f7" stroke-width="3"/>
+<text x="48" y="412" font-size="16" fill="#6b6494">Applied project · 2024</text>
+</svg>

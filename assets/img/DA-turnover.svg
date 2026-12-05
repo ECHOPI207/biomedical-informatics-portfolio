@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="86" font-size="34" font-weight="bold" fill="#17122b" letter-spacing="1">EMPLOYEE TURNOVER</text>
+<text x="48" y="122" font-size="19" fill="#6b6494">Retention dashboard · Power BI · DAX</text>
+<circle cx="250" cy="258" r="92" fill="none" stroke="#2dd4bf" stroke-width="44"/>
+<circle cx="250" cy="258" r="92" fill="none" stroke="#ff5c39" stroke-width="44"
+        stroke-dasharray="93.2 484.9" transform="rotate(-90 250 258)"/>
+<text x="250" y="252" font-size="40" font-weight="bold" fill="#17122b" text-anchor="middle">16.12%</text>
+<text x="250" y="284" font-size="17" fill="#6b6494" text-anchor="middle">attrition</text>
+<rect x="430" y="205" width="22" height="22" rx="5" fill="#ff5c39"/>
+<text x="466" y="223" font-size="21" fill="#17122b">Left — 16.12%</text>
+<rect x="430" y="252" width="22" height="22" rx="5" fill="#2dd4bf"/>
+<text x="466" y="270" font-size="21" fill="#17122b">Retained — 83.88%</text>
+<text x="430" y="318" font-size="19" fill="#6b6494">1,470 employees analysed</text>
+<text x="48" y="412" font-size="16" fill="#6b6494">Applied project · 2024</text>
+</svg>
