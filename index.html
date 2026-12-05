@@ -79,6 +79,8 @@ h2 em{font-family:'Fraunces',serif;font-weight:400;font-style:italic;text-transf
 .filters button{margin:0 8px 20px 0;padding:9px 18px;border-radius:999px;border:1px solid var(--vio2);background:transparent;color:var(--vio2);cursor:pointer;font-family:inherit;font-weight:600}
 .filters button.on{background:var(--vio);color:#fff;border-color:var(--vio)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.pathcard.wide{grid-column:1/-1}
 .card{background:linear-gradient(180deg,#120d2b,#0c0920);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-6px);border-color:var(--vio2);box-shadow:0 24px 50px rgba(94,23,235,.28)}
 .thumb{position:relative;overflow:hidden}.thumb img{width:100%;height:215px;object-fit:contain;background:#fff;display:block;padding:10px;transition:transform .5s}
@@ -157,7 +159,7 @@ footer{border-top:1px solid var(--line);padding:26px 6vw;color:var(--mut);displa
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
 #burger{display:none}
-@media(max-width:920px){.hero{grid-template-columns:1fr}.hero.compact #helixwrap,#helixwrap{height:420px}.about{grid-template-columns:1fr}.tl{grid-template-columns:80px 20px 1fr}.skills2{grid-template-columns:1fr}.pathways{grid-template-columns:1fr}.jgrid{grid-template-columns:1fr}
+@media(max-width:920px){.hero{grid-template-columns:1fr}.hero.compact #helixwrap,#helixwrap{height:420px}.about{grid-template-columns:1fr}.tl{grid-template-columns:80px 20px 1fr}.skills2{grid-template-columns:1fr}.pathways{grid-template-columns:1fr}.jgrid{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr}
 nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(7,5,16,.97);padding:14px 30px 20px;border-bottom:1px solid rgba(139,92,246,.25)}
 nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #burger{display:block;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:19px;padding:5px 12px;cursor:pointer}}
@@ -179,7 +181,7 @@ detection limits reported, null findings kept. Twelve executed projects, each wi
 <div class="pathways">
 <a class="pathcard" href="health-informatics.html"><span class="pk">Profile 01 · Hospitals &amp; HIS</span><h2>Health Administration &amp; Informatics</h2><p>KPI systems, readmission analytics, FHIR/HL7/OMOP interoperability, clinical NLP and operations quality — led by Projects 01–08.</p><span class="go">Explore Health Informatics Profile →</span></a>
 <a class="pathcard" href="bioinformatics.html"><span class="pk">Profile 02 · Research &amp; omics</span><h2>Bioinformatics &amp; Computational Biology</h2><p>Peer-reviewed TBI biomarker research, structural reanalysis, proteomics panel evaluation, RNA-seq and multi-omics — research first.</p><span class="go">Explore Bioinformatics Profile →</span></a>
-<a class="pathcard" href="data-analyst.html"><span class="pk">Profile 03 · Business &amp; operations analytics</span><h2>Data Analyst</h2><p>Sales, customer churn, HR turnover and survey analytics in Excel, SQL and Power BI — backed by audited KPI systems with defined measures.</p><span class="go">Explore Data Analyst Profile →</span></a>
+<a class="pathcard wide" href="data-analyst.html"><span class="pk">Profile 03 · Business &amp; operations analytics</span><h2>Data Analyst</h2><p>Sales, customer churn, HR turnover and survey analytics in Excel, SQL and Power BI — backed by audited KPI systems with defined measures.</p><span class="go">Explore Data Analyst Profile →</span></a>
 </div>
 <div class="hstats">
 <div class="hstat"><div class="n" data-n="12">12</div><div class="l">Executed projects</div></div>
