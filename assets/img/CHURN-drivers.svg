@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 448" role="img" aria-label="Churn rate by contract and tenure">
+<rect width="720" height="448" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Churn rate by contract and tenure</text>
+<text x="24" y="56" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">IBM Telco Customer Churn · 7,032 customers analysed · overall churn 26.6%</text>
+<text x="200" y="103" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Tenure 0–6 months</text>
+<rect x="210" y="89" width="364.5" height="18" rx="4" fill="#0f7a6d"/>
+<text x="582.5" y="103" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">53.3%</text>
+<text x="200" y="137" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Electronic check</text>
+<rect x="210" y="123" width="309.8" height="18" rx="4" fill="#9fc4bd"/>
+<text x="527.8" y="137" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">45.3%</text>
+<text x="200" y="171" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Month-to-month contract</text>
+<rect x="210" y="157" width="292.0" height="18" rx="4" fill="#9fc4bd"/>
+<text x="510.0" y="171" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">42.7%</text>
+<text x="200" y="205" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Fiber optic internet</text>
+<rect x="210" y="191" width="286.5" height="18" rx="4" fill="#9fc4bd"/>
+<text x="504.5" y="205" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">41.9%</text>
+<text x="200" y="239" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">No online security</text>
+<rect x="210" y="225" width="285.9" height="18" rx="4" fill="#9fc4bd"/>
+<text x="503.9" y="239" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">41.8%</text>
+<text x="200" y="273" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Senior citizen</text>
+<rect x="210" y="259" width="285.2" height="18" rx="4" fill="#9fc4bd"/>
+<text x="503.2" y="273" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">41.7%</text>
+<text x="200" y="307" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">No tech support</text>
+<rect x="210" y="293" width="284.5" height="18" rx="4" fill="#9fc4bd"/>
+<text x="502.5" y="307" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">41.6%</text>
+<text x="200" y="341" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Tenure 49+ months</text>
+<rect x="210" y="327" width="65.0" height="18" rx="4" fill="#9fc4bd"/>
+<text x="283.0" y="341" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">9.5%</text>
+<text x="200" y="375" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Two-year contract</text>
+<rect x="210" y="361" width="19.1" height="18" rx="4" fill="#9fc4bd"/>
+<text x="237.1" y="375" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">2.8%</text>
+<text x="24" y="434" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Public IBM dataset. Contract type and early tenure dominate churn risk; two-year contracts churn at 2.8%.</text></svg>
