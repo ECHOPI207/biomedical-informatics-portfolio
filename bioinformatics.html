@@ -165,27 +165,84 @@ nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #burger{display:block;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:19px;padding:5px 12px;cursor:pointer}}
 @media(max-width:640px){.hstats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}section{padding:70px 5vw}.trybanner{padding:22px}.trybanner .cta{width:100%;text-align:center}.farrow{display:none}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#boot{display:none}}
+
+/* ---- hero refresh: same elements, re-laid out ---- */
+.hero{min-height:auto;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:stretch;column-gap:56px;row-gap:40px;padding:132px 6vw 72px}
+.hero-main{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.hero h1{font-size:clamp(46px,6.1vw,88px);line-height:.92;letter-spacing:-.025em}
+.hero h1{font-size:clamp(38px,4.3vw,64px)}
+.hero h1 .thin{font-size:.62em;line-height:1.15;margin-top:16px;letter-spacing:-.005em}
+.hero .kicker{margin-bottom:22px}
+.idline{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.idline .chip{padding:8px 15px;border-radius:999px;border:1px solid rgba(139,92,246,.45);background:rgba(94,23,235,.14);color:#ece8ff}
+.idline .chip:nth-child(2){border-color:rgba(45,212,191,.45);background:rgba(45,212,191,.08)}
+.idline .chip:nth-child(3){border-color:rgba(232,193,90,.45);background:rgba(232,193,90,.07)}
+.idline .sep{display:none}
+.hero p.lead{font-size:16.5px;line-height:1.75;max-width:60ch;margin:22px 0 0}
+.hero-main>div:last-child{margin-top:26px}
+.hero-main .cta.ghost{margin-left:10px}
+#helixwrap,.hero.compact #helixwrap{height:auto;min-height:460px;align-self:stretch;border-radius:28px;background:radial-gradient(420px 320px at 50% 40%,rgba(94,23,235,.28),transparent 70%),linear-gradient(165deg,rgba(26,18,60,.85),rgba(10,7,24,.9));border:1px solid rgba(139,92,246,.32);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.07)}
+#helix{position:absolute;inset:0}
+.helixcap{top:18px;left:22px;padding:6px 12px;border-radius:999px;background:rgba(7,5,16,.55);border:1px solid var(--line);font-size:10.5px}
+.dimbtn{bottom:22px;padding:11px 20px;font-size:14px;animation-duration:3.2s;box-shadow:0 10px 28px rgba(94,23,235,.45)}
+.hero-foot{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:24px 56px;align-items:stretch}
+.hero-foot.solo{grid-template-columns:1fr}
+.hero-foot .pathways{max-width:none;margin:0}
+.pathcard{display:flex;flex-direction:column;height:100%;padding:22px 22px 20px}
+.pathcard .go{margin-top:auto;padding-top:14px}
+.hero .hstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;border:1px solid var(--line);border-radius:20px;background:linear-gradient(160deg,rgba(26,18,60,.7),rgba(12,9,32,.7));overflow:hidden}
+.hero-foot.solo .hstats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hero .hstat{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.hero .hstat:nth-child(2n){border-right:0}.hero .hstat:nth-child(n+3){border-bottom:0}
+.hero-foot.solo .hstat{border-bottom:0;border-right:1px solid var(--line)}.hero-foot.solo .hstat:last-child{border-right:0}
+.hero .hstat .n{font-size:34px;line-height:1;letter-spacing:-.01em;background:linear-gradient(120deg,#fff 30%,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .hstat .l{font-size:11px;letter-spacing:.1em;margin-top:8px;max-width:none}
+.hero .hstat .l.sub{font-size:10.5px;letter-spacing:0;line-height:1.45;margin-top:6px;opacity:.75;text-transform:none}
+@media(max-width:920px){.hero{grid-template-columns:1fr;padding:112px 5vw 56px;row-gap:32px}
+ #helixwrap,.hero.compact #helixwrap{min-height:440px}
+ .hero-foot,.hero-foot.solo{grid-template-columns:1fr}
+ .hero-foot.solo .hstats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero-foot.solo .hstat{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+ .hero-foot.solo .hstat:nth-child(2n){border-right:0}.hero-foot.solo .hstat:nth-child(n+3){border-bottom:0}}
+@media(max-width:640px){.hero-foot .pathways{grid-template-columns:1fr}
+ .hero .hstat{padding:16px}.hero .hstat .n{font-size:28px}
+ .hero-main .cta{display:block;text-align:center}.hero-main .cta.ghost{margin:10px 0 0}}
+
+/* ---- specialty animation panel ---- */
+#helix{transition:opacity .26s ease}
+#helixwrap[data-cur=hi]{border-color:rgba(45,212,191,.38)}
+#helixwrap[data-cur=da]{border-color:rgba(232,193,90,.34)}
+.vtabs{position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:4;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(7,5,16,.62);border:1px solid var(--line);backdrop-filter:blur(6px);white-space:nowrap}
+.vtabs button{font:600 11.5px 'Space Grotesk',sans-serif;letter-spacing:.04em;color:var(--mut);background:none;border:0;border-radius:999px;padding:7px 13px;cursor:pointer}
+.vtabs button:hover{color:var(--ink)}
+.vtabs button[aria-selected=true]{color:#fff;background:linear-gradient(135deg,var(--vio),var(--vio2))}
+#helixwrap[data-cur=hi] .vtabs button[aria-selected=true]{background:linear-gradient(135deg,#0f9e8c,var(--teal));color:#04201c}
+#helixwrap[data-cur=da] .vtabs button[aria-selected=true]{background:linear-gradient(135deg,#b8902c,var(--gold));color:#241a02}
+.vtabs+.helixcap{top:62px}
+@media(max-width:480px){.vtabs button{padding:6px 9px;font-size:10.5px}.vtabs{top:12px}.vtabs+.helixcap{top:54px}}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}#boot{display:none}</style></noscript>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <div id="boot"><div class="term" id="term"></div></div>
-<nav><div class="logo"><a href="index.html">M. MOSTAFA<span>.</span></a></div><button id="burger" type="button" aria-label="Menu">☰</button><div class="links" id="navlinks"><a href="index.html">Home</a><a href="#about">About Me</a><a href="health-informatics.html">Health Informatics</a><a href="bioinformatics.html" class="active" aria-current="page">Bioinformatics</a><a href="data-analyst.html">Data Analyst</a><a href="#research">Research &amp; Publications</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#education">Education &amp; Experience</a><a href="#contact">Contact</a></div></nav><main id="main"><header class="hero compact"><div>
+<nav><div class="logo"><a href="index.html">M. MOSTAFA<span>.</span></a></div><button id="burger" type="button" aria-label="Menu">☰</button><div class="links" id="navlinks"><a href="index.html">Home</a><a href="#about">About Me</a><a href="health-informatics.html">Health Informatics</a><a href="bioinformatics.html" class="active" aria-current="page">Bioinformatics</a><a href="data-analyst.html">Data Analyst</a><a href="#research">Research &amp; Publications</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#education">Education &amp; Experience</a><a href="#contact">Contact</a></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
 <div class="kicker">Mohamed Mostafa · Health Informatics | Bioinformatics | Biomedical Data Science</div>
 <h1>Bioinformatics &amp;<br>Computational Biology<span class="thin">research first, limits attached</span></h1>
 <p class="lead">Proteomics and structural bioinformatics for traumatic-brain-injury biomarkers — a published
 study reproduced in code, a blood-proteomics panel evaluated against its detection limits — with reproducible
 genomics pipelines beside them. Research leads this profile; projects follow.</p>
 <div><a class="cta" href="#research">Read the research ↓</a><a class="cta ghost" href="assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf" style="margin-left:10px">Bioinformatics CV (PDF) ↗</a></div>
+</div>
+<div id="helixwrap" data-viz="bio"><div class="helixcap">DNA · live render</div><canvas id="helix"></canvas>
+<button class="dimbtn" id="dimbtn" type="button">🧬 Explore the data dimension →</button></div>
+<div class="hero-foot solo">
 <div class="hstats">
 <div class="hstat"><div class="n" data-n="12">12</div><div class="l">Executed projects</div></div>
 <div class="hstat"><div class="n" data-n="241">241</div><div class="l">Automated tests passing</div></div>
 <div class="hstat"><div class="n" data-n="1">1</div><div class="l">Peer-reviewed paper · BioTechnologia 2025</div></div>
 <div class="hstat" title="451,941 records processed = 299,255 coded observations (Project 04) + 99,340 diabetes encounters (Projects 02/03) + 53,346 EHR encounters (Project 04). Sum of records processed across datasets, not unique patients: the observations belong to the same Synthea export as the 53,346 encounters, and the 99,340 UCI encounters serve two projects but are counted once."><div class="n">450K+</div><div class="l">Records processed across datasets</div><div class="l sub">299,255 coded observations (Project 04) + 99,340 diabetes encounters (Projects 02/03) + 53,346 EHR encounters (Project 04)</div></div>
 </div>
-</div>
-<div id="helixwrap"><div class="helixcap">DNA · live render</div><canvas id="helix"></canvas>
-<button class="dimbtn" id="dimbtn" type="button">🧬 Explore the data dimension →</button></div></header>
+</div></header>
 <div class="marquee"><div id="mq"></div></div>
 <section class="research" id="research"><div class="shead"><div class="sno">01 — RESEARCH &amp; PUBLICATIONS</div>
 <h2>Research with<br><em>its limits attached</em></h2>
@@ -373,28 +430,5 @@ film.addEventListener('mouseenter',()=>fpause=true);film.addEventListener('mouse
 document.getElementById('fprev').onclick=()=>film.scrollBy({left:-380,behavior:'smooth'});
 document.getElementById('fnext').onclick=()=>film.scrollBy({left:380,behavior:'smooth'});
 setInterval(()=>{if(docVis&&filmVis&&!RM&&!fpause&&!fdown){film.scrollLeft+=1.1;if(film.scrollLeft+film.clientWidth>=film.scrollWidth-4)film.scrollLeft=0}},28);}
-const cv=document.getElementById('helix');
-if(cv){const ctx=cv.getContext('2d');let W,H,mode=0,mx=0,t=0,helixVis=true;
-function size(){W=cv.width=cv.offsetWidth*devicePixelRatio;H=cv.height=cv.offsetHeight*devicePixelRatio}size();addEventListener('resize',size);
-new IntersectionObserver(es=>es.forEach(e=>helixVis=e.isIntersecting),{threshold:.05}).observe(cv);
-cv.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5});
-document.getElementById('dimbtn').onclick=()=>{mode=1-mode;document.getElementById('dimbtn').innerHTML=mode?'← See the human behind the data':'🧬 Explore the data dimension →'};
-const bases='ACGT';const cols=['#8b5cf6','#2dd4bf','#e8c15a','#ff5c39'];
-const N=110;
-function draw(){requestAnimationFrame(draw);if(!docVis||!helixVis||RM)return;t+=.006;ctx.clearRect(0,0,W,H);
-const cx=W/2+mx*W*.05,amp=W*.17,top=H*.05,bot=H*.95;const pts=[];
-for(let i=0;i<N;i++){const u=i/(N-1),y=top+u*(bot-top),ph=u*9.5+t*2.2;
-for(let s=0;s<2;s++){const a=ph+s*Math.PI,z=Math.cos(a),x=cx+Math.sin(a)*amp*(1+z*.12);pts.push({x,y,z,s,i});}}
-pts.sort((a,b)=>a.z-b.z);
-for(let i=0;i<N;i+=2){const u=i/(N-1),y=top+u*(bot-top),ph=u*9.5+t*2.2;
-const x1=cx+Math.sin(ph)*amp*(1+Math.cos(ph)*.12),x2=cx+Math.sin(ph+Math.PI)*amp*(1-Math.cos(ph)*.12);
-const g=ctx.createLinearGradient(x1,y,x2,y);g.addColorStop(0,'rgba(139,92,246,.5)');g.addColorStop(1,'rgba(45,212,191,.5)');
-ctx.strokeStyle=g;ctx.lineWidth=1.1*devicePixelRatio;ctx.globalAlpha=.5;ctx.beginPath();ctx.moveTo(x1,y);ctx.lineTo(x2,y);ctx.stroke();}
-for(const p of pts){const depth=(p.z+1)/2,r=(1.1+depth*3.4)*devicePixelRatio,col=cols[(p.i+p.s)%4];
-ctx.globalAlpha=.25+depth*.75;
-if(mode){ctx.font=`600 ${(8+depth*7)*devicePixelRatio}px ui-monospace`;ctx.fillStyle=col;ctx.shadowColor=col;ctx.shadowBlur=depth*10*devicePixelRatio;ctx.fillText(bases[(p.i+p.s)%4],p.x-r,p.y+r);}
-else{const g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,r*3.2);g.addColorStop(0,col);g.addColorStop(.35,col);g.addColorStop(1,'rgba(0,0,0,0)');
-ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,r*3.2,0,7);ctx.fill();
-ctx.fillStyle='#fff';ctx.globalAlpha=.35+depth*.6;ctx.beginPath();ctx.arc(p.x,p.y,r*.55,0,7);ctx.fill();}}
-ctx.shadowBlur=0;ctx.globalAlpha=1;}draw();}
-</script></body></html>
+</script><script src="assets/js/hero-viz.js" defer></script>
+</body></html>
