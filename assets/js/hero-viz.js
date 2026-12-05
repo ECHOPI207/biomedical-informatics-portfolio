@@ -3,7 +3,8 @@
    hi  = simulated bedside monitor  ↔ HL7 v2 → FHIR R4 → OMOP data flow
    bio = DNA double helix           ↔ sequence (base-letter) view
    da  = illustrative KPI dashboard ↔ k-means customer segmentation
-   all = cycles hi → bio → da with clickable tabs (home page)
+   bridge = home page: one line through molecule → patient → decision
+   all = cycles hi → bio → da with clickable tabs (not used at present)
    All data drawn here is simulated / illustrative and is labelled as such. */
 (() => {
   const wrap = document.getElementById('helixwrap');
@@ -256,8 +257,92 @@
     }
   };
 
+  /* ---------------- Home: one line from molecule → patient → decision ---------------- */
+  const hex2rgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+  const mix = (a, b, u) => { const A_ = hex2rgb(a), B_ = hex2rgb(b); return `rgb(${A_.map((v, i) => Math.round(v + (B_[i] - v) * u)).join(',')})`; };
+  const STREAM = ['ACGTTGCAGGATCCAT', 'OBX|8867-4|HR|72|bpm|PID|ADT^A01|', '12.4%·0.669·38%·+150·99.2%·'];
+  const bridge = {
+    cap: ['Molecule → patient → decision', 'Data dimension · sequence → message → metric'],
+    btn: ['🧬 Explore the data dimension →', '← See the human behind the data'],
+    path(A, t, flat) { // sampled snake path through three bands; each point tagged with band & colour
+      const bh = (A.y1 - A.y0) / 3, R = bh / 2, y0 = A.y0 + bh * .5, y1 = y0 + 2 * R, y2 = y1 + 2 * R;
+      const rx = Math.min(R * .55, 30 * D), xa = A.x0 + rx + 4 * D, xb = A.x1 - rx - 4 * D, st = 3 * D, P = [];
+      const push = (x, y, band, col) => P.push({ x, y, band, col });
+      for (let x = xa; x <= xb; x += st) push(x, y0, 0, C.vio);
+      for (let a = 0; a <= Math.PI; a += .08) push(xb + rx * Math.sin(a), y0 + R * (1 - Math.cos(a)), -1, mix(C.vio, C.teal, a / Math.PI));
+      const per = Math.max(70 * D, (xb - xa) / 3.2);
+      for (let x = xb; x >= xa; x -= st) push(x, y1 - (flat ? 0 : R * .72) * ecg(((xb - x) / per) * T - t * .9), 1, C.teal);
+      for (let a = 0; a <= Math.PI; a += .08) push(xa - rx * Math.sin(a), y1 + R * (1 - Math.cos(a)), -2, mix(C.teal, C.gold, a / Math.PI));
+      for (let x = xa; x <= xb; x += st) { const u = (x - xa) / (xb - xa); push(x, y2 - u * R * .72 + R * .14 * Math.sin(u * 11 + t * .8) * Math.min(1, u * 4), 2, C.gold); }
+      let L = 0; P.forEach((p, i) => { if (i) L += Math.hypot(p.x - P[i - 1].x, p.y - P[i - 1].y); p.s = L; });
+      return { P, L, ys: [y0, y1, y2], R, xa, xb };
+    },
+    at(G, s) { // point at arc length s
+      const P = G.P; let lo = 0, hi_ = P.length - 1;
+      while (hi_ - lo > 1) { const m = (lo + hi_) >> 1; P[m].s < s ? lo = m : hi_ = m; }
+      return P[lo];
+    },
+    draw(t, m) {
+      const A = area(), G = this.path(A, t, m === 1), { P, L, ys, R, xa, xb } = G;
+      // band labels
+      const labs = [['01 · MOLECULE', 'Bioinformatics', C.vio], ['02 · PATIENT', 'Health Informatics', C.teal], ['03 · DECISION', 'Data Analysis', C.gold]];
+      labs.forEach(([a, b, col], k) => {
+        const y = ys[k] - R * .86 + 4 * D; ctx.font = `600 ${10 * D}px ${MONO}`; ctx.fillStyle = col; ctx.fillText(a, xa + 4 * D, y);
+        const wA = ctx.measureText(a).width; ctx.fillStyle = C.mut; ctx.font = `500 ${10 * D}px ${MONO}`; ctx.fillText('  ' + b, xa + 4 * D + wA, y);
+      });
+      // faint guide of the whole path
+      ctx.strokeStyle = 'rgba(242,239,255,.08)'; ctx.lineWidth = 1.2 * D; ctx.setLineDash([3 * D, 5 * D]);
+      ctx.beginPath(); P.forEach((p, i) => i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y)); ctx.stroke(); ctx.setLineDash([]);
+      const head = (t * .11 % 1) * L;
+      if (!m) {
+        // band 1: double helix around the path
+        const k = 2 * Math.PI / Math.max(60 * D, (xb - xa) / 4.5), amp = R * .4;
+        for (let x = xa; x <= xb; x += 9 * D) {
+          const a = x * k + t * 1.8, ya = ys[0] + Math.sin(a) * amp, yb = ys[0] - Math.sin(a) * amp, z = Math.cos(a);
+          ctx.strokeStyle = 'rgba(139,92,246,.28)'; ctx.lineWidth = 1 * D; ctx.beginPath(); ctx.moveTo(x, ya); ctx.lineTo(x, yb); ctx.stroke();
+          for (const [y, col, zz] of [[ya, C.vio, z], [yb, C.teal, -z]]) {
+            ctx.globalAlpha = .35 + .65 * (zz + 1) / 2; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, (1.6 + 1.6 * (zz + 1) / 2) * D, 0, 7); ctx.fill();
+          }
+        }
+        ctx.globalAlpha = 1;
+        // band 3: bars under the trend line
+        const nb = 9, bw = (xb - xa) / nb;
+        for (let i = 0; i < nb; i++) {
+          const cx = xa + bw * (i + .5), top = G.P.find(p => p.band === 2 && p.x >= cx) || P[P.length - 1], base = ys[2] + R * .8;
+          const near = Math.max(0, 1 - Math.abs(head - top.s) / (60 * D));
+          const g = ctx.createLinearGradient(0, top.y, 0, base); g.addColorStop(0, rgba(C.gold, .3 + .5 * near)); g.addColorStop(1, rgba(C.gold, .03));
+          rr(cx - bw * .3, top.y + 8 * D, bw * .6, Math.max(0, base - top.y - 8 * D), 4 * D); ctx.fillStyle = g; ctx.fill();
+        }
+        // bands 2 & 3: the signal itself
+        for (const [band, col] of [[1, '#34e3a4'], [2, C.gold]]) {
+          ctx.strokeStyle = col; ctx.lineWidth = 2 * D; ctx.shadowColor = col; ctx.shadowBlur = 8 * D; ctx.lineJoin = 'round'; ctx.beginPath(); let first = true;
+          P.forEach(p => { if (p.band === band) { first ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y); first = false; } }); ctx.stroke(); ctx.shadowBlur = 0;
+        }
+        // travelling pulse with a fading trail
+        const trail = Math.min(L * .16, 220 * D);
+        for (let d = trail; d >= 0; d -= 4 * D) {
+          const s = head - d; if (s < 0) continue; const p = this.at(G, s), u = 1 - d / trail;
+          ctx.globalAlpha = u * .9; ctx.fillStyle = p.col; ctx.beginPath(); ctx.arc(p.x, p.y, (1 + 2.6 * u) * D, 0, 7); ctx.fill();
+        }
+        const p = this.at(G, head); ctx.globalAlpha = 1; ctx.shadowColor = p.col; ctx.shadowBlur = 22 * D; ctx.fillStyle = '#fff';
+        ctx.beginPath(); ctx.arc(p.x, p.y, 4.4 * D, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
+      } else {
+        // data dimension: characters stream along the same path
+        const gapc = 13 * D, n = Math.floor(L / gapc), off = (t * 38 * D) % gapc;
+        ctx.font = `600 ${11 * D}px ${MONO}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        for (let i = 0; i < n; i++) {
+          const s = i * gapc + off, p = this.at(G, s), band = p.band < 0 ? null : p.band;
+          const str = band === null ? '·' : STREAM[band], ch = band === null ? '·' : str[(i + Math.floor(t * 2.5)) % str.length];
+          const near = Math.max(0, 1 - Math.abs(((head - s) % L + L) % L) / (90 * D));
+          ctx.globalAlpha = .45 + .55 * near; ctx.fillStyle = p.col; ctx.shadowColor = p.col; ctx.shadowBlur = near * 12 * D; ctx.fillText(ch, p.x, p.y);
+        }
+        ctx.shadowBlur = 0; ctx.globalAlpha = 1; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+      }
+    }
+  };
+
   /* ---------------- controller ---------------- */
-  const VIZ = { hi, bio, da }, ORDER = ['hi', 'bio', 'da'], NAMES = { hi: 'Health Informatics', bio: 'Bioinformatics', da: 'Data Analysis' };
+  const VIZ = { hi, bio, da, bridge }, ORDER = ['hi', 'bio', 'da'], NAMES = { hi: 'Health Informatics', bio: 'Bioinformatics', da: 'Data Analysis' };
   const kind = wrap.dataset.viz || 'bio', cycle = kind === 'all';
   let cur = cycle ? 'hi' : (VIZ[kind] ? kind : 'bio'), userPicked = false, lastSwitch = performance.now();
   let tabs = null;
