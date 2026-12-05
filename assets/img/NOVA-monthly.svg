@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="62" font-size="28" font-weight="bold" fill="#17122b" letter-spacing="1">MONTHLY ROAS TREND</text>
+<text x="48" y="96" font-size="17" fill="#6b6494">By campaign start month · overall ROAS 2.60</text>
+<circle cx="80" cy="293" r="6" fill="#5e17eb"/>
+<text x="80" y="281" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.45</text>
+<text x="80" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Oct 22</text>
+<circle cx="142" cy="247" r="6" fill="#5e17eb"/>
+<text x="142" y="235" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.57</text>
+<text x="142" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Nov 22</text>
+<circle cx="204" cy="244" r="6" fill="#5e17eb"/>
+<text x="204" y="232" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.58</text>
+<text x="204" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Dec 22</text>
+<circle cx="266" cy="247" r="6" fill="#5e17eb"/>
+<text x="266" y="235" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.57</text>
+<text x="266" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Jan 23</text>
+<circle cx="328" cy="194" r="6" fill="#5e17eb"/>
+<text x="328" y="182" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.71</text>
+<text x="328" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Feb 23</text>
+<circle cx="390" cy="202" r="6" fill="#5e17eb"/>
+<text x="390" y="190" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.69</text>
+<text x="390" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Mar 23</text>
+<circle cx="452" cy="263" r="6" fill="#5e17eb"/>
+<text x="452" y="251" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.53</text>
+<text x="452" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Apr 23</text>
+<circle cx="514" cy="263" r="6" fill="#5e17eb"/>
+<text x="514" y="251" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.53</text>
+<text x="514" y="372" font-size="12" fill="#6b6494" text-anchor="middle">May 23</text>
+<circle cx="576" cy="217" r="6" fill="#5e17eb"/>
+<text x="576" y="205" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.65</text>
+<text x="576" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Jun 23</text>
+<circle cx="638" cy="198" r="6" fill="#5e17eb"/>
+<text x="638" y="186" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.70</text>
+<text x="638" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Jul 23</text>
+<circle cx="700" cy="266" r="6" fill="#5e17eb"/>
+<text x="700" y="254" font-size="12" font-weight="bold" fill="#17122b" text-anchor="middle">2.52</text>
+<text x="700" y="372" font-size="12" fill="#6b6494" text-anchor="middle">Aug 23</text>
+<polyline points="80,293 142,247 204,244 266,247 328,194 390,202 452,263 514,263 576,217 638,198 700,266" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<line x1="60" y1="350" x2="760" y2="350" stroke="#d9d2f7" stroke-width="3"/>
+<text x="48" y="392" font-size="15" fill="#6b6494">ROAS stays in a narrow 2.45–2.71 band — no strong seasonal peak in this dataset.</text>
+<text x="48" y="424" font-size="14" fill="#6b6494">Source: Nova Commerce Marketing dataset (recovered Google Sheet)</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="62" font-size="28" font-weight="bold" fill="#17122b" letter-spacing="1">ATTRITION BY YEARS SINCE LAST PROMOTION</text>
+<text x="48" y="96" font-size="17" fill="#6b6494">Attrition rate (%) within each group · 1,470 employees</text>
+<rect x="90" y="152" width="42" height="208" rx="5" fill="#ff5c39"/>
+<text x="111" y="144" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">37.9</text>
+<text x="111" y="382" font-size="14" fill="#6b6494" text-anchor="middle">0</text>
+<rect x="152" y="225" width="42" height="135" rx="5" fill="#5e17eb"/>
+<text x="173" y="217" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">24.6</text>
+<text x="173" y="382" font-size="14" fill="#6b6494" text-anchor="middle">1</text>
+<rect x="214" y="305" width="42" height="55" rx="5" fill="#2dd4bf"/>
+<text x="235" y="297" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">10.0</text>
+<text x="235" y="382" font-size="14" fill="#6b6494" text-anchor="middle">2</text>
+<rect x="276" y="294" width="42" height="66" rx="5" fill="#2dd4bf"/>
+<text x="297" y="286" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">12.0</text>
+<text x="297" y="382" font-size="14" fill="#6b6494" text-anchor="middle">3</text>
+<rect x="338" y="319" width="42" height="41" rx="5" fill="#2dd4bf"/>
+<text x="359" y="311" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">7.5</text>
+<text x="359" y="382" font-size="14" fill="#6b6494" text-anchor="middle">4</text>
+<rect x="400" y="308" width="42" height="52" rx="5" fill="#2dd4bf"/>
+<text x="421" y="300" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">9.5</text>
+<text x="421" y="382" font-size="14" fill="#6b6494" text-anchor="middle">5</text>
+<rect x="462" y="335" width="42" height="25" rx="5" fill="#2dd4bf"/>
+<text x="483" y="327" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">4.6</text>
+<text x="483" y="382" font-size="14" fill="#6b6494" text-anchor="middle">6</text>
+<rect x="524" y="335" width="42" height="25" rx="5" fill="#2dd4bf"/>
+<text x="545" y="327" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">4.5</text>
+<text x="545" y="382" font-size="14" fill="#6b6494" text-anchor="middle">7</text>
+<rect x="586" y="344" width="42" height="16" rx="5" fill="#2dd4bf"/>
+<text x="607" y="336" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">2.9</text>
+<text x="607" y="382" font-size="14" fill="#6b6494" text-anchor="middle">8</text>
+<rect x="648" y="339" width="42" height="21" rx="5" fill="#2dd4bf"/>
+<text x="669" y="331" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">3.9</text>
+<text x="669" y="382" font-size="14" fill="#6b6494" text-anchor="middle">9</text>
+<rect x="710" y="360" width="42" height="0" rx="5" fill="#2dd4bf"/>
+<text x="731" y="352" font-size="13" font-weight="bold" fill="#17122b" text-anchor="middle">0.0</text>
+<text x="731" y="382" font-size="14" fill="#6b6494" text-anchor="middle">10</text>
+<line x1="70" y1="360" x2="760" y2="360" stroke="#d9d2f7" stroke-width="3"/>
+<text x="415" y="408" font-size="15" fill="#6b6494" text-anchor="middle">Years since last promotion</text>
+<text x="48" y="424" font-size="14" fill="#6b6494">Source: 11. Attrition_By_YearsSinceLastPromotion.csv (DEPI HR analytics project outputs)</text>
+</svg>

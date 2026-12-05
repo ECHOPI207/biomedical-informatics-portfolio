@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="62" font-size="28" font-weight="bold" fill="#17122b" letter-spacing="1">SALARY CONTEXT</text>
+<text x="48" y="96" font-size="17" fill="#6b6494">Mean salary by education level · median salary by department</text>
+<text x="48" y="142" font-size="16" font-weight="bold" fill="#17122b">MEAN SALARY BY EDUCATION</text>
+<text x="300" y="170" font-size="14" fill="#6b6494" text-anchor="end">No formal qualifications</text>
+<rect x="312" y="156" width="214" height="19" rx="5" fill="#5e17eb"/>
+<text x="536" y="170" font-size="14" font-weight="bold" fill="#17122b">94,983</text>
+<text x="300" y="196" font-size="14" fill="#6b6494" text-anchor="end">High school</text>
+<rect x="312" y="182" width="237" height="19" rx="5" fill="#5e17eb"/>
+<text x="559" y="196" font-size="14" font-weight="bold" fill="#17122b">105,181</text>
+<text x="300" y="222" font-size="14" fill="#6b6494" text-anchor="end">Bachelors</text>
+<rect x="312" y="208" width="260" height="19" rx="5" fill="#5e17eb"/>
+<text x="582" y="222" font-size="14" font-weight="bold" fill="#17122b">115,405</text>
+<text x="300" y="248" font-size="14" fill="#6b6494" text-anchor="end">Masters</text>
+<rect x="312" y="234" width="265" height="19" rx="5" fill="#5e17eb"/>
+<text x="587" y="248" font-size="14" font-weight="bold" fill="#17122b">117,641</text>
+<text x="300" y="274" font-size="14" fill="#6b6494" text-anchor="end">Doctorate</text>
+<rect x="312" y="260" width="347" height="19" rx="5" fill="#5e17eb"/>
+<text x="669" y="274" font-size="14" font-weight="bold" fill="#17122b">154,269</text>
+<text x="48" y="308" font-size="16" font-weight="bold" fill="#17122b">MEDIAN SALARY BY DEPARTMENT</text>
+<text x="300" y="336" font-size="14" fill="#6b6494" text-anchor="end">Human Resources (n=63)</text>
+<rect x="312" y="322" width="158" height="19" rx="5" fill="#2dd4bf"/>
+<text x="480" y="336" font-size="14" font-weight="bold" fill="#17122b">70,395</text>
+<text x="300" y="362" font-size="14" fill="#6b6494" text-anchor="end">Sales (n=446)</text>
+<rect x="312" y="348" width="198" height="19" rx="5" fill="#2dd4bf"/>
+<text x="520" y="362" font-size="14" font-weight="bold" fill="#17122b">88,006</text>
+<text x="300" y="388" font-size="14" fill="#6b6494" text-anchor="end">Technology (n=961)</text>
+<rect x="312" y="374" width="146" height="19" rx="5" fill="#2dd4bf"/>
+<text x="468" y="388" font-size="14" font-weight="bold" fill="#17122b">64,887</text>
+<text x="48" y="424" font-size="14" fill="#6b6494">Sources: 22. Salary_By_Education.csv · 06. Salary_By_Department.csv · currency as recorded in dataset</text>
+</svg>

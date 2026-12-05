@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 278" role="img" aria-label="Favourite programming language">
+<rect width="720" height="278" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Favourite programming language</text>
+<text x="24" y="56" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Data Professional Survey · 630 respondents</text>
+<text x="220" y="103" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Python</text>
+<rect x="230" y="89" width="350.8" height="18" rx="4" fill="#0f7a6d"/>
+<text x="588.8" y="103" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">421</text>
+<text x="220" y="137" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">R</text>
+<rect x="230" y="123" width="167.5" height="18" rx="4" fill="#9fc4bd"/>
+<text x="405.5" y="137" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">201</text>
+<text x="220" y="171" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">C/C++</text>
+<rect x="230" y="157" width="5.8" height="18" rx="4" fill="#9fc4bd"/>
+<text x="243.8" y="171" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">7</text>
+<text x="220" y="205" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Java</text>
+<rect x="230" y="191" width="0.8" height="18" rx="4" fill="#9fc4bd"/>
+<text x="238.8" y="205" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">1</text>
+<text x="24" y="264" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Python leads in every role (Data Scientists 78.6%, Data Engineers 76.3%, Data Analysts 66.8%).</text></svg>

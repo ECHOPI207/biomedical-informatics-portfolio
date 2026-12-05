@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" role="img" aria-label="Average salary by country">
+<rect width="720" height="312" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Average salary by country</text>
+<text x="24" y="56" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Data Professional Survey · USD thousands (band midpoints)</text>
+<text x="220" y="103" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">United States (n=261)</text>
+<rect x="230" y="89" width="343.9" height="18" rx="4" fill="#0f7a6d"/>
+<text x="581.9" y="103" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">79.1k</text>
+<text x="220" y="137" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Canada (n=32)</text>
+<rect x="230" y="123" width="294.8" height="18" rx="4" fill="#9fc4bd"/>
+<text x="532.8" y="137" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">67.8k</text>
+<text x="220" y="171" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">United Kingdom (n=40)</text>
+<rect x="230" y="157" width="201.7" height="18" rx="4" fill="#9fc4bd"/>
+<text x="439.7" y="171" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">46.4k</text>
+<text x="220" y="205" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Other (n=224)</text>
+<rect x="230" y="191" width="139.1" height="18" rx="4" fill="#9fc4bd"/>
+<text x="377.1" y="205" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">32k</text>
+<text x="220" y="239" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">India (n=73)</text>
+<rect x="230" y="225" width="130.0" height="18" rx="4" fill="#9fc4bd"/>
+<text x="368.0" y="239" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">29.9k</text>
+<text x="24" y="298" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Geography prices the same skills differently: US average is 2.6× India's.</text></svg>

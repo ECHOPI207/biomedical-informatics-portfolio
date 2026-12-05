@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 244" role="img" aria-label="Overtime load by department">
+<rect width="720" height="244" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Overtime load by department</text>
+<text x="24" y="56" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Share of employees working overtime · HR attrition project (n=1,470)</text>
+<text x="220" y="103" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Sales (128 of 446)</text>
+<rect x="230" y="89" width="328.0" height="18" rx="4" fill="#0f7a6d"/>
+<text x="566.0" y="103" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">28.7%</text>
+<text x="220" y="137" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Technology (271 of 961)</text>
+<rect x="230" y="123" width="322.3" height="18" rx="4" fill="#9fc4bd"/>
+<text x="560.3" y="137" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">28.2%</text>
+<text x="220" y="171" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Human Resources (17 of 63)</text>
+<rect x="230" y="157" width="308.6" height="18" rx="4" fill="#9fc4bd"/>
+<text x="546.6" y="171" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">27%</text>
+<text x="24" y="230" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Overtime load is uniform across departments, yet Sales attrition (20.6%) far exceeds Technology (13.8%) — load alone does not explain the department gap.</text></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 244" role="img" aria-label="Churn by contract type">
+<rect width="720" height="244" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Churn by contract type</text>
+<text x="24" y="56" font-size="12.5" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">IBM Telco Customer Churn · 7,032 customers</text>
+<text x="220" y="103" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Month-to-month (n=3,875)</text>
+<rect x="230" y="89" width="341.6" height="18" rx="4" fill="#0f7a6d"/>
+<text x="579.6" y="103" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">42.7%</text>
+<text x="220" y="137" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">One year (n=1,472)</text>
+<rect x="230" y="123" width="90.4" height="18" rx="4" fill="#9fc4bd"/>
+<text x="328.4" y="137" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">11.3%</text>
+<text x="220" y="171" font-size="12.5" text-anchor="end" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">Two year (n=1,685)</text>
+<rect x="230" y="157" width="22.4" height="18" rx="4" fill="#9fc4bd"/>
+<text x="260.4" y="171" font-size="12.5" font-weight="600" fill="#12262b" font-family="'Segoe UI', Arial, sans-serif">2.8%</text>
+<text x="24" y="230" font-size="11" fill="#5d737a" font-family="'Segoe UI', Arial, sans-serif">Contract commitment is the strongest single retention lever in the data (15× spread).</text></svg>

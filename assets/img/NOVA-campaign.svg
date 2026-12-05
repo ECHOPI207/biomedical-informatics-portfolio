@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="62" font-size="28" font-weight="bold" fill="#17122b" letter-spacing="1">CAMPAIGN PERFORMANCE</text>
+<text x="48" y="96" font-size="17" fill="#6b6494">ROAS by campaign · revenue in millions (currency as recorded)</text>
+<text x="340" y="164" font-size="14" fill="#6b6494" text-anchor="end">Shop Smart</text>
+<rect x="352" y="150" width="319" height="20" rx="5" fill="#2dd4bf"/>
+<text x="681" y="164" font-size="14" font-weight="bold" fill="#17122b">2.71 · 6.11M</text>
+<text x="340" y="198" font-size="14" fill="#6b6494" text-anchor="end">Exclusive Access</text>
+<rect x="352" y="184" width="309" height="20" rx="5" fill="#2dd4bf"/>
+<text x="671" y="198" font-size="14" font-weight="bold" fill="#17122b">2.70 · 7.10M</text>
+<text x="340" y="232" font-size="14" fill="#6b6494" text-anchor="end">Fresh Finds</text>
+<rect x="352" y="218" width="185" height="20" rx="5" fill="#5e17eb"/>
+<text x="547" y="232" font-size="14" font-weight="bold" fill="#17122b">2.58 · 6.92M</text>
+<text x="340" y="266" font-size="14" fill="#6b6494" text-anchor="end">Trending Now</text>
+<rect x="352" y="252" width="175" height="20" rx="5" fill="#5e17eb"/>
+<text x="537" y="266" font-size="14" font-weight="bold" fill="#17122b">2.57 · 6.53M</text>
+<text x="340" y="300" font-size="14" fill="#6b6494" text-anchor="end">Customer Appreciation Week</text>
+<rect x="352" y="286" width="134" height="20" rx="5" fill="#e8c15a"/>
+<text x="496" y="300" font-size="14" font-weight="bold" fill="#17122b">2.53 · 5.90M</text>
+<text x="340" y="334" font-size="14" fill="#6b6494" text-anchor="end">Bundle Bonanza</text>
+<rect x="352" y="320" width="123" height="20" rx="5" fill="#e8c15a"/>
+<text x="485" y="334" font-size="14" font-weight="bold" fill="#17122b">2.52 · 5.90M</text>
+<text x="48" y="370" font-size="15" fill="#6b6494">Shop Smart converts best (53.9%); Exclusive Access earns most revenue (7.10M).</text>
+<text x="48" y="424" font-size="14" fill="#6b6494">Source: Nova Commerce Marketing dataset (recovered Google Sheet) · ROAS axis truncated at 2.40</text>
+</svg>
