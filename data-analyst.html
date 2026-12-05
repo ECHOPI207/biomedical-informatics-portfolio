@@ -426,5 +426,5 @@ film.addEventListener('mouseenter',()=>fpause=true);film.addEventListener('mouse
 document.getElementById('fprev').onclick=()=>film.scrollBy({left:-380,behavior:'smooth'});
 document.getElementById('fnext').onclick=()=>film.scrollBy({left:380,behavior:'smooth'});
 setInterval(()=>{if(docVis&&filmVis&&!RM&&!fpause&&!fdown){film.scrollLeft+=1.1;if(film.scrollLeft+film.clientWidth>=film.scrollWidth-4)film.scrollLeft=0}},28);}
-</script><script src="assets/js/hero-viz.js" defer></script>
+</script><script src="assets/js/hero-viz.js?v=3" defer></script>
 </body></html>
