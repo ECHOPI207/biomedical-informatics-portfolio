@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="10" fill="#5e17eb"/>
+<text x="48" y="62" font-size="28" font-weight="bold" fill="#17122b" letter-spacing="1">CHANNEL PERFORMANCE — NOVA COMMERCE</text>
+<text x="48" y="96" font-size="17" fill="#6b6494">2,000 campaign records · ROAS (revenue per unit spend) and CPA (cost per conversion)</text>
+<text x="48" y="142" font-size="16" font-weight="bold" fill="#17122b">ROAS BY CHANNEL</text>
+<text x="300" y="170" font-size="15" fill="#6b6494" text-anchor="end">Email</text>
+<rect x="312" y="156" width="308" height="19" rx="5" fill="#5e17eb"/>
+<text x="630" y="170" font-size="15" font-weight="bold" fill="#17122b">2.62</text>
+<text x="300" y="197" font-size="15" fill="#6b6494" text-anchor="end">Influencer Marketing</text>
+<rect x="312" y="183" width="294" height="19" rx="5" fill="#5e17eb"/>
+<text x="616" y="197" font-size="15" font-weight="bold" fill="#17122b">2.61</text>
+<text x="300" y="224" font-size="15" fill="#6b6494" text-anchor="end">Paid Ads</text>
+<rect x="312" y="210" width="294" height="19" rx="5" fill="#5e17eb"/>
+<text x="616" y="224" font-size="15" font-weight="bold" fill="#17122b">2.61</text>
+<text x="300" y="251" font-size="15" fill="#6b6494" text-anchor="end">Social Media</text>
+<rect x="312" y="237" width="224" height="19" rx="5" fill="#5e17eb"/>
+<text x="546" y="251" font-size="15" font-weight="bold" fill="#17122b">2.56</text>
+<text x="48" y="286" font-size="16" font-weight="bold" fill="#17122b">COST PER CONVERSION (CPA)</text>
+<text x="300" y="314" font-size="15" fill="#6b6494" text-anchor="end">Paid Ads</text>
+<rect x="312" y="300" width="319" height="19" rx="5" fill="#2dd4bf"/>
+<text x="641" y="314" font-size="15" font-weight="bold" fill="#17122b">0.38</text>
+<text x="300" y="341" font-size="15" fill="#6b6494" text-anchor="end">Influencer Marketing</text>
+<rect x="312" y="327" width="336" height="19" rx="5" fill="#2dd4bf"/>
+<text x="658" y="341" font-size="15" font-weight="bold" fill="#17122b">0.40</text>
+<text x="300" y="368" font-size="15" fill="#6b6494" text-anchor="end">Social Media</text>
+<rect x="312" y="354" width="336" height="19" rx="5" fill="#2dd4bf"/>
+<text x="658" y="368" font-size="15" font-weight="bold" fill="#17122b">0.40</text>
+<text x="300" y="395" font-size="15" fill="#6b6494" text-anchor="end">Email</text>
+<rect x="312" y="381" width="378" height="19" rx="5" fill="#ff5c39"/>
+<text x="700" y="395" font-size="15" font-weight="bold" fill="#17122b">0.45</text>
+<text x="48" y="424" font-size="14" fill="#6b6494">Source: Nova Commerce Marketing dataset (recovered Google Sheet) · ROAS axis truncated at 2.40</text>
+</svg>
