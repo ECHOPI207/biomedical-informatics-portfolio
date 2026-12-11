@@ -450,14 +450,14 @@ navlinks.querySelectorAll('a').forEach(a=>a.onclick=()=>navlinks.classList.remov
 const items='FHIR R4 ✦ HL7 V2 ✦ OMOP CDM ✦ NEXTFLOW ✦ ALPHAFOLD ✦ PROTEOMICS ✦ KPI ANALYTICS ✦ STAR SCHEMAS ✦ DESEQ2 ✦ VEP ✦ ';
 document.getElementById('mq').textContent=items.repeat(4);
 let docVis=!document.hidden;document.addEventListener('visibilitychange',()=>docVis=!document.hidden);
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
-if(e.target.classList.contains('hstat')&&!RM){const el=e.target.querySelector('.n');if(el&&el.dataset.n&&!el.dataset.done){el.dataset.done='1';const t=+el.dataset.n;let c=0;el.textContent='0';const iv=setInterval(()=>{c+=Math.ceil(t/36);if(c>=t){c=t;clearInterval(iv)}el.textContent=c},26)}}}}),{threshold:.18});
-document.querySelectorAll('.reveal,.hstat').forEach(el=>io.observe(el));
+const markIn=el=>{el.classList.add('in');
+if(el.classList.contains('hstat')&&!RM){const n=el.querySelector('.n');if(n&&n.dataset.n&&!n.dataset.done){n.dataset.done='1';const t=+n.dataset.n;let c=0;n.textContent='0';const iv=setInterval(()=>{c+=Math.ceil(t/36);if(c>=t){c=t;clearInterval(iv)}n.textContent=c},26)}}};const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){markIn(e.target);io.unobserve(e.target)}}),{threshold:.18});
+document.querySelectorAll('.reveal,.hstat').forEach(el=>io.observe(el));const revealAboveFold=()=>{const lim=window.innerHeight+80;document.querySelectorAll('.reveal:not(.in),.hstat:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if((r.width||r.height)&&r.top<lim){markIn(el);io.unobserve(el)}})};revealAboveFold();window.addEventListener('load',revealAboveFold);window.addEventListener('scroll',revealAboveFold,{passive:true});window.addEventListener('hashchange',()=>setTimeout(revealAboveFold,60));
 const filtersEl=document.getElementById('filters');
 if(filtersEl){const defs=[['all','All projects'],['A','Health Informatics'],['B','Bioinformatics']];
 defs.forEach(([key,label],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;if(!i)b.className='on';
 b.onclick=()=>{filtersEl.querySelectorAll('button').forEach(x=>x.className='');b.className='on';
-document.querySelectorAll('.card[data-pathway]').forEach(c=>{const pw=c.dataset.pathway;c.style.display=(key=='all'||pw==key||pw=='bridge')?'':'none'})};filtersEl.appendChild(b)})}
+document.querySelectorAll('.card[data-pathway]').forEach(c=>{const pw=c.dataset.pathway,show=(key=='all'||pw==key||pw=='bridge');c.style.display=show?'':'none';if(show){markIn(c);io.unobserve(c)}});revealAboveFold()};filtersEl.appendChild(b)})}
 const film=document.getElementById('film');
 if(film){let fdown=false,fx=0,fs=0,fpause=false,filmVis=false;
 new IntersectionObserver(es=>es.forEach(e=>filmVis=e.isIntersecting),{threshold:.15}).observe(film);
