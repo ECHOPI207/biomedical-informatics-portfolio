@@ -1,5 +1,6 @@
 # Mohamed Mostafa — Biomedical Informatics Portfolio
 
+[![CI](https://github.com/ECHOPI207/biomedical-informatics-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ECHOPI207/biomedical-informatics-portfolio/actions/workflows/ci.yml)
 Live site: https://echopi207.github.io/biomedical-informatics-portfolio/
 
 A three-page dual-pathway portfolio:
