@@ -160,7 +160,7 @@ footer{border-top:1px solid var(--line);padding:26px 6vw;color:var(--mut);displa
 .reveal.in{opacity:1;transform:none}
 #burger{display:none}
 @media(max-width:920px){.hero{grid-template-columns:1fr}.hero.compact #helixwrap,#helixwrap{height:420px}.about{grid-template-columns:1fr}.tl{grid-template-columns:80px 20px 1fr}.skills2{grid-template-columns:1fr}.pathways{grid-template-columns:1fr}.jgrid{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr}
-nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(7,5,16,.97);padding:14px 30px 20px;border-bottom:1px solid rgba(139,92,246,.25)}
+nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#070510;padding:14px 30px 20px;border-bottom:1px solid rgba(139,92,246,.25)}
 nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #burger{display:block;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:19px;padding:5px 12px;cursor:pointer}}
 @media(max-width:640px){.hstats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}section{padding:70px 5vw}.trybanner{padding:22px}.trybanner .cta{width:100%;text-align:center}.farrow{display:none}}
@@ -220,12 +220,65 @@ nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #helixwrap[data-cur=da] .vtabs button[aria-selected=true]{background:linear-gradient(135deg,#b8902c,var(--gold));color:#241a02}
 .vtabs+.helixcap{top:62px}
 @media(max-width:480px){.vtabs button{padding:6px 9px;font-size:10.5px}.vtabs{top:12px}.vtabs+.helixcap{top:54px}}
+
+/* ---- Phase 1/2 additions ---- */
+.thumb{background:#0D1017}.thumb img,.frame img{background:transparent;padding:0;cursor:zoom-in}
+.frame{background:#0D1017}
+.badge.data{background:rgba(45,212,191,.10);color:var(--teal);border:1px solid rgba(45,212,191,.55)}
+.card,.pathcard,.flag-card{position:relative}
+.card::after,.pathcard::after,.flag-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--x,50%) var(--y,50%),rgba(139,92,246,.16),transparent 65%)}
+.card:hover::after,.pathcard:hover::after,.flag-card:hover::after{opacity:1}
+.cvdrop{position:relative;display:inline-block}
+.cvdrop-btn{cursor:pointer;font:inherit}
+nav .links .cvdrop-btn{background:none;border:1px solid rgba(139,92,246,.55);color:var(--ink);margin-left:15px;font-size:11px;letter-spacing:.11em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.cvmenu{position:absolute;top:calc(100% + 10px);right:0;min-width:240px;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;box-shadow:0 24px 60px rgba(0,0,0,.55);z-index:80}
+.cvmenu[hidden]{display:none}
+.cvmenu a{display:block;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:9px;font-size:14px;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.cvmenu a:hover,.cvmenu a:focus-visible{background:rgba(94,23,235,.25);color:#fff}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.hero-ctas .cta.ghost{margin-left:0}
+.iconlinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.iconlinks a{display:inline-flex;align-items:center;gap:7px;color:var(--mut);text-decoration:none;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600}
+.iconlinks a:hover{color:#fff;border-color:var(--teal)}
+.iconlinks svg{width:15px;height:15px;fill:currentColor;flex:none}
+.flag-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.flag-card{background:#0D1017;border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
+.flag-card:hover{transform:translateY(-5px);border-color:rgba(139,92,246,.65)}
+.flag-card .thumb img{height:230px}
+.flag-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.flag-no{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--vio2);font-size:12px;letter-spacing:.24em}
+.flag-card h3{font-size:22px;line-height:1.3;margin:8px 0 4px}
+.flag-result{color:#e6e0ff;line-height:1.65;margin-top:10px;font-size:15px}
+.flag-motif{height:230px;display:flex;align-items:center;justify-content:center;background:radial-gradient(420px 220px at 50% 45%,rgba(94,23,235,.28),transparent 70%),#0D1017;border-bottom:1px solid rgba(255,255,255,.08)}
+.flag-motif svg{width:86%;max-width:430px;height:auto}
+.idx-filters button{margin:0 8px 18px 0;padding:9px 18px;border-radius:999px;border:1px solid var(--vio2);background:transparent;color:var(--vio2);cursor:pointer;font-family:inherit;font-weight:600}
+.idx-filters button.on{background:var(--vio);color:#fff;border-color:var(--vio)}
+.idx-table td a{color:var(--teal);white-space:nowrap}
+details.allcards{margin-top:30px;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:6px 18px 18px;background:rgba(13,16,23,.55)}
+details.allcards>summary{cursor:pointer;font-weight:700;font-size:17px;padding:16px 2px;color:#fff}
+.rtimeline{margin-top:44px;border-top:1px solid var(--line);padding-top:30px}
+.rt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+.rt-item{background:#0D1017;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px;position:relative}
+.rt-item::before{content:"";position:absolute;top:-1px;left:20px;width:34px;height:3px;background:linear-gradient(90deg,var(--vio2),var(--teal));border-radius:99px}
+.rt-yr{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--teal);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.rt-item h3{font-size:17px;line-height:1.35;margin:9px 0 7px}
+.rt-item p{color:var(--mut);font-size:14px;line-height:1.6}
+.lightbox{position:fixed;inset:0;z-index:120;background:rgba(4,3,10,.92);display:flex;align-items:center;justify-content:center;padding:28px}
+.lightbox[hidden]{display:none}
+.lightbox figure{max-width:min(1100px,96vw);max-height:92vh;text-align:center}
+.lightbox img{max-width:100%;max-height:84vh;object-fit:contain;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px}
+.lightbox figcaption{color:var(--mut);margin-top:12px;font-size:14px}
+.lb-close{position:absolute;top:18px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:#0D1017;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:920px){.flag-grid{grid-template-columns:1fr}.rt-grid{grid-template-columns:1fr 1fr}
+nav .links .cvdrop{margin:9px 0}nav .links .cvdrop-btn{margin-left:0;font-size:13px}
+.cvmenu{position:static;box-shadow:none;margin-top:8px}}
+@media(max-width:560px){.rt-grid{grid-template-columns:1fr}.hero-ctas .cta{width:100%;text-align:center}.hero-ctas .cvdrop{width:100%}.hero-ctas .cvdrop-btn{width:100%}}
+@media (prefers-reduced-motion: reduce){.card::after,.pathcard::after,.flag-card::after{display:none}}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}#boot{display:none}</style></noscript>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
-<div id="boot"><div class="term" id="term"></div></div>
-<nav><div class="logo"><a href="index.html">M. MOSTAFA<span>.</span></a></div><button id="burger" type="button" aria-label="Menu">☰</button><div class="links" id="navlinks"><a href="index.html">Home</a><a href="#about">About Me</a><a href="health-informatics.html">Health Informatics</a><a href="bioinformatics.html" class="active" aria-current="page">Bioinformatics</a><a href="data-analyst.html">Data Analyst</a><a href="#research">Research &amp; Publications</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#education">Education &amp; Experience</a><a href="#contact">Contact</a></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
+<nav><div class="logo"><a href="index.html">M. MOSTAFA<span>.</span></a></div><button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button><div class="links" id="navlinks"><a href="index.html">Home</a><a href="#about">About Me</a><a href="health-informatics.html">Health Informatics</a><a href="bioinformatics.html" class="active" aria-current="page">Bioinformatics</a><a href="#research">Research &amp; Publications</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#education">Education &amp; Experience</a><a href="#contact">Contact</a></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
 <div class="kicker">Mohamed Mostafa · Health Informatics | Bioinformatics | Biomedical Data Science</div>
 <h1>Bioinformatics &amp;<br>Computational Biology<span class="thin">research first, limits attached</span></h1>
 <p class="lead">Proteomics and structural bioinformatics for traumatic-brain-injury biomarkers — a published
@@ -243,14 +296,13 @@ genomics pipelines beside them. Research leads this profile; projects follow.</p
 <div class="hstat"><div class="n">6,848</div><div class="l">Differentially expressed genes</div><div class="l sub">TCGA-BRCA · 195 tumours vs 50 normals</div></div>
 </div>
 </div></header>
-<div class="marquee"><div id="mq"></div></div>
 <section class="research" id="research"><div class="shead"><div class="sno">01 — RESEARCH &amp; PUBLICATIONS</div>
 <h2>Research with<br><em>its limits attached</em></h2>
 <p class="ssub">Published work, completed analyses and research in progress are labelled as what they are.
 Exploratory analyses are never presented as published findings, and negative or underpowered results ship
 beside the headlines.</p></div>
 <article class="rescard reveal" id="research-r1">
-<div class="pubtag">Published · Peer-reviewed · Completed Research</div>
+<div class="pubtag">Published · Peer-reviewed · Completed Research</div><div class="badges"><span class="badge data">Peer-Reviewed · Published Research</span></div>
 <h3>TBI Biomarker Discovery — Published Paper</h3>
 <p class="pubcite">Mohamed MM, El-Absawy EA, Ahmed HM, Hasan ME. Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery. BioTechnologia 2025;106(2):123–150.</p>
 <p class="pubmeta">5 June 2025; indexed in PubMed Central · PMCID: PMC12281496 · M.Sc. thesis, Genetic Engineering and Biotechnology Research Institute, University of Sadat City</p>
@@ -267,7 +319,7 @@ beside the headlines.</p></div>
 <p class="small"><b style="color:var(--ink)">Limitations.</b> Sequence-based predictions and server models without experimental structures; the original evaluation workbook was hand-transcribed with untraceable columns (closed by the Project 12 reanalysis); the burial-based persistence inference does not reproduce geometrically (Project 12).</p>
 <div class="btnrow"><a class="btn" href="https://doi.org/10.5114/bta/202470">Read the paper (DOI) ↗</a><a class="btn" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12281496/">PubMed Central ↗</a><a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-structural-bioinformatics">Data &amp; analysis repo ↗</a></div>
 </article><article class="rescard reveal" id="research-p12">
-<div class="pubtag">Completed Research · Research activity · Project 12</div>
+<div class="pubtag">Completed Research · Research activity · Project 12</div><div class="badges"><span class="badge data">Secondary Analysis · Public Models</span></div>
 <h3>TBI Biomarker Structural Reanalysis — Research Activity</h3>
 <p>The published study reproduced end-to-end in code: 447 thesis-era models rescored against AlphaFold v6 and ESMFold, and a 44-row audit (38 thesis claims + 6 extension analyses) grading every published number.</p>
 <p><b style="color:var(--ink)">Methodology.</b> Recomputation of secondary structure, solvent accessibility (Shrake–Rupley rSASA), stereochemistry, conservation entropy, domains, motifs and STRING network from primary data; TM-align rescoring of all thesis-era PDBs against the current AlphaFold DB; evidence-graded PTM analysis (UniProt ECO codes vs pattern hits); CATH-Gene3D/SUPERFAMILY classification check; ESMFold independent fold comparison.</p>
@@ -278,7 +330,7 @@ beside the headlines.</p></div>
 <p class="small"><b style="color:var(--ink)">Limitations.</b> Predicted monomer structures only — burial is assembly-state dependent; DSSP-lite strand percentages are lower bounds; thesis model coverage is GFAP-heavy (UCHL-1: 11 models); NetPhos-class predictors were graded by evidence, not reimplemented.</p>
 <div class="btnrow"><a class="btn live" href="https://protein-pipeline-explorer.streamlit.app/">Open the live app ↗</a><a class="btn" href="assets/pdf/P12_case_study.pdf">Case study PDF ↗</a><a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis">Code ↗</a></div>
 </article><article class="rescard reveal" id="research-r2">
-<div class="pubtag">Completed analysis · Unpublished · Completed Research</div>
+<div class="pubtag">Completed analysis · Unpublished · Completed Research</div><div class="badges"><span class="badge data">Secondary Analysis · Public Data</span></div>
 <h3>Blood Proteomics Panel Evaluation (PXD079127)</h3>
 <p class="pubmeta">Analysis complete, unpublished · 26 automated tests in the published repository</p>
 <p><b style="color:var(--ink)">Honest framing.</b> Untargeted blood DIA-MS cannot evaluate the GFAP/UCHL1 panel in this cohort — GFAP and UCHL1 have zero identifications in both fractions. That is a measurement-depth limit, not evidence against targeted GFAP/UCHL-1 immunoassays, which operate orders of magnitude below DIA-MS detection for these analytes. S100B, measurable only in the EV fraction, behaves as a general trauma marker rather than a TBI-specific one.</p>
@@ -291,7 +343,7 @@ beside the headlines.</p></div>
 <p class="small"><b style="color:var(--ink)">Limitations.</b> Severe-trauma polytrauma cohort at a single centre; plasma, not CSF; small n with wide intervals; no per-patient sex/age deposited, so subgroup performance is unknown; DIA-MS missingness is abundance-dependent; reanalysis starts from deposited DIA-NN reports. Research only — not for clinical diagnosis or triage.</p>
 <div class="btnrow"><a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-proteomics-panel">Code &amp; model card ↗</a></div>
 </article><article class="rescard reveal" id="research-r3">
-<div class="pubtag">Research in Progress</div>
+<div class="pubtag">Research in Progress</div><div class="badges"><span class="badge data">Secondary Analysis · Public Data</span></div>
 <h3>CSF Panel Test (PXD035289)</h3>
 <p><b style="color:var(--ink)">Dataset.</b> PRIDE PXD035289 (Shultz et al. 2022, J Neuroinflammation 2022;19:291) — 91 CSF samples (16 severe-TBI patients, days 0–10; 11 controls), TMT-11plex</p>
 <p><b style="color:var(--ink)">Prepared.</b> Processed archive yields 1,414 proteins over 110 channels; all three panel proteins are quantified (GFAP 108/110 channels, S100B 103, UCHL1 107). Analysis code is implemented: differential abundance, panel classifier under patient-grouped CV, and the day 0–10 persistence test.</p>
@@ -308,7 +360,7 @@ structural reanalysis — is presented in full in the Research section above and
 <a class="cardlink" href="assets/pdf/P5_case_study.pdf" aria-label="TCGA-BRCA Multi-omics Analysis case study"><div class="thumb"><img src="assets/img/P5.webp" alt="TCGA-BRCA Multi-omics Analysis" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 10</span><span class="lay2">Bioinformatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P5_case_study.pdf">TCGA-BRCA Multi-omics Analysis</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Public dataset</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Secondary Analysis · Public Data</span></div>
 <p class="obj"><span>Objective</span>Characterize differential expression and driver mutation frequencies in a PAM50-stratified TCGA-BRCA cohort, and evaluate survival association with honest power assessment.</p>
 <p class="obj"><span>Problem</span>Multi-omics analysis is easy to over-claim: thousands of DE genes and a survival curve can make any cohort look prognostic.</p>
 <p class="obj"><span>Dataset &amp; origin</span>GDC open-access TCGA-BRCA: 195 tumours + 50 normals sampled with PAM50 stratification (manifest recorded).</p>
@@ -321,7 +373,7 @@ structural reanalysis — is presented in full in the Research section above and
 <a class="cardlink" href="assets/pdf/P4_case_study.pdf" aria-label="Reproducible RNA-seq Analysis Pipeline case study"><div class="thumb"><img src="assets/img/P4.webp" alt="Reproducible RNA-seq Analysis Pipeline" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 11</span><span class="lay2">Bioinformatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P4_case_study.pdf">Reproducible RNA-seq Analysis Pipeline</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Public dataset</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Secondary Analysis · Public Data</span></div>
 <p class="obj"><span>Objective</span>Build a reproducible, resumable Nextflow RNA-seq pipeline and validate it by recovering the known PHO regulon response from raw reads.</p>
 <p class="obj"><span>Problem</span>RNA-seq pipelines are infrastructure: they must run unattended, resume after failure, and produce numbers a biologist can defend.</p>
 <p class="obj"><span>Dataset &amp; origin</span>ENA study PRJNA386616 (S. cerevisiae, standard vs low-phosphate): 3 + 3 replicates at 0.76–1.39M read pairs each, full depth with no downsampling.</p>
@@ -334,7 +386,7 @@ structural reanalysis — is presented in full in the Research section above and
 <a class="cardlink" href="assets/pdf/P1_case_study.pdf" aria-label="Clinical Genomics FHIR Pipeline case study"><div class="thumb"><img src="assets/img/P1.webp" alt="Clinical Genomics FHIR Pipeline" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 09</span><span class="lay2">Bridge · both pathways</span></div>
 <h3><a class="tlink" href="assets/pdf/P1_case_study.pdf">Clinical Genomics FHIR Pipeline</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Public dataset</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Real Public Variants + Demo Patient</span></div>
 <p class="obj"><span>Objective</span>Convert a VCF of real ClinVar variants into a validated FHIR Genomics bundle and a clinician-ready report with illustrative decision-support alerts for a demonstration patient.</p>
 <p class="obj"><span>Problem</span>Genomic results fail patients when they arrive as raw variant tables; between the VCF and the clinician sit annotation, significance classification and decision support — the last mile most pipelines skip.</p>
 <p class="obj"><span>Dataset &amp; origin</span>Demo-patient VCF built from 21 real ClinVar variants (dated snapshot 2026-12-02) spanning consequence classes from frameshift to 3′ UTR.</p>
@@ -350,8 +402,8 @@ structural reanalysis — is presented in full in the Research section above and
 <a class="cta" href="https://protein-pipeline-explorer.streamlit.app/">Open the Protein Structure Pipeline Explorer ↗</a></div>
 <h3 class="subh">Research in progress</h3>
 <p class="ssub" style="margin-top:0">Presented as text only while the work is in progress. No results are claimed for either line yet.</p>
-<div class="grid" style="margin-top:18px"><article class="textcard reveal"><div class="badges"><span class="badge rip">Research in Progress</span></div>
-<h3>Antimicrobial Peptide Discovery via Reinforcement Learning (AMP-RL)</h3><p>PhD research in progress: reinforcement-learning approaches to antimicrobial peptide discovery.</p></article><article class="textcard reveal"><div class="badges"><span class="badge rip">Research in Progress</span></div>
+<div class="grid" style="margin-top:18px"><article class="textcard reveal"><div class="badges"><span class="badge rip">Research in Progress</span><span class="badge data">Research in Progress · No Results Claimed</span></div>
+<h3>Antimicrobial Peptide Discovery via Reinforcement Learning (AMP-RL)</h3><p>PhD research in progress: reinforcement-learning approaches to antimicrobial peptide discovery.</p></article><article class="textcard reveal"><div class="badges"><span class="badge rip">Research in Progress</span><span class="badge data">Research in Progress · No Results Claimed</span></div>
 <h3>VT-CARE-AP — ICU Ventricular-Tachycardia Alarm Prioritization</h3><p>Registered second-M.Sc. thesis: context-aware prioritization of ICU ventricular-tachycardia alarms using multimodal physiological signals (PhysioNet VTaC) with FHIR R4-compatible reporting. Retrospective evaluation in progress.</p></article></div>
 </section>
 <section id="skills"><div class="shead"><div class="sno">03 — TECHNICAL SKILLS</div>
@@ -402,23 +454,17 @@ record across both pathways.</p>
 <p style="margin-top:18px"><a href="assets/pdf/one_pager.pdf" style="color:var(--teal)">Download the portfolio one-pager (PDF)</a></p></section></main><footer><span>© 2026 Mohamed Mostafa Mohamed — Health Informatics | Bioinformatics | Biomedical Data Science · 12 projects + research record, executed &amp; verified</span>
 <span>Data: GDC · UCI · ClinVar · ENA · HAPI FHIR · PRIDE · UniProt/NCBI</span></footer><script>
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const lines=['<b>mohamed@portfolio</b> ~ zsh','$ portfolio start','<span class="ok">✔</span> health informatics ......... 01 · 02 · 03 · 04 · 05 · 06 · 07 · 08','<span class="ok">✔</span> bioinformatics ............. 12 · 11 · 10','<span class="ok">✔</span> bridge project ............. 09 clinical genomics FHIR','<span class="ok">✔</span> research ................... 1 paper · PXD079127 · PXD035289 in progress','<span class="ok">➜</span> 241 automated tests passing — ready'];
-const term=document.getElementById('term');let li=0;
-if(sessionStorage.getItem('booted')||RM){document.getElementById('boot').classList.add('done')}
-else{sessionStorage.setItem('booted','1');(function type(){if(li<lines.length){term.innerHTML+=lines[li++]+'<br>';setTimeout(type,110)}else setTimeout(()=>document.getElementById('boot').classList.add('done'),250)})()}
 const burger=document.getElementById('burger'),navlinks=document.getElementById('navlinks');
-burger.onclick=()=>navlinks.classList.toggle('open');
-navlinks.querySelectorAll('a').forEach(a=>a.onclick=()=>navlinks.classList.remove('open'));
-const items='FHIR R4 ✦ HL7 V2 ✦ OMOP CDM ✦ NEXTFLOW ✦ ALPHAFOLD ✦ PROTEOMICS ✦ KPI ANALYTICS ✦ STAR SCHEMAS ✦ DESEQ2 ✦ VEP ✦ ';
-document.getElementById('mq').textContent=items.repeat(4);
+burger.onclick=()=>{const open=navlinks.classList.toggle('open');burger.setAttribute('aria-expanded',open)};
+navlinks.querySelectorAll('a').forEach(a=>a.onclick=()=>{navlinks.classList.remove('open');burger.setAttribute('aria-expanded','false')});
 let docVis=!document.hidden;document.addEventListener('visibilitychange',()=>docVis=!document.hidden);
 const markIn=el=>{el.classList.add('in');
 if(el.classList.contains('hstat')&&!RM){const n=el.querySelector('.n');if(n&&n.dataset.n&&!n.dataset.done){n.dataset.done='1';const t=+n.dataset.n;let c=0;n.textContent='0';const iv=setInterval(()=>{c+=Math.ceil(t/36);if(c>=t){c=t;clearInterval(iv)}n.textContent=c},26)}}};const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){markIn(e.target);io.unobserve(e.target)}}),{threshold:.18});
 document.querySelectorAll('.reveal,.hstat').forEach(el=>io.observe(el));const revealAboveFold=()=>{const lim=window.innerHeight+80;document.querySelectorAll('.reveal:not(.in),.hstat:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if((r.width||r.height)&&r.top<lim){markIn(el);io.unobserve(el)}})};revealAboveFold();window.addEventListener('load',revealAboveFold);window.addEventListener('scroll',revealAboveFold,{passive:true});window.addEventListener('hashchange',()=>setTimeout(revealAboveFold,60));
 const filtersEl=document.getElementById('filters');
 if(filtersEl){const defs=[['all','All projects'],['A','Health Informatics'],['B','Bioinformatics']];
-defs.forEach(([key,label],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;if(!i)b.className='on';
-b.onclick=()=>{filtersEl.querySelectorAll('button').forEach(x=>x.className='');b.className='on';
+defs.forEach(([key,label],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',!i?'true':'false');if(!i)b.className='on';
+b.onclick=()=>{filtersEl.querySelectorAll('button').forEach(x=>{x.className='';x.setAttribute('aria-pressed','false')});b.className='on';b.setAttribute('aria-pressed','true');
 document.querySelectorAll('.card[data-pathway]').forEach(c=>{const pw=c.dataset.pathway,show=(key=='all'||pw==key||pw=='bridge');c.style.display=show?'':'none';if(show){markIn(c);io.unobserve(c)}});revealAboveFold()};filtersEl.appendChild(b)})}
 const film=document.getElementById('film');
 if(film){let fdown=false,fx=0,fs=0,fpause=false,filmVis=false;
@@ -430,5 +476,5 @@ film.addEventListener('mouseenter',()=>fpause=true);film.addEventListener('mouse
 document.getElementById('fprev').onclick=()=>film.scrollBy({left:-380,behavior:'smooth'});
 document.getElementById('fnext').onclick=()=>film.scrollBy({left:380,behavior:'smooth'});
 setInterval(()=>{if(docVis&&filmVis&&!RM&&!fpause&&!fdown){film.scrollLeft+=1.1;if(film.scrollLeft+film.clientWidth>=film.scrollWidth-4)film.scrollLeft=0}},28);}
-</script><script src="assets/js/hero-viz.js?v=3" defer></script>
+</script><script src="assets/js/site.js" defer></script><script src="assets/js/hero-viz.js?v=3" defer></script>
 </body></html>
