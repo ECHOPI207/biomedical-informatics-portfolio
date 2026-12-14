@@ -2,6 +2,26 @@
 (() => {
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* Mobile burger: toggle menu, ☰/×, Esc + outside click close */
+  const burger = document.getElementById('burger'), navlinks = document.getElementById('navlinks');
+  if (burger && navlinks) {
+    const setMenu = open => {
+      navlinks.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', String(open));
+      burger.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+      burger.textContent = open ? '×' : '☰';
+    };
+    burger.addEventListener('click', e => { e.stopPropagation(); setMenu(!navlinks.classList.contains('open')); });
+    navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('click', e => {
+      if (navlinks.classList.contains('open') && !e.target.closest('nav')) setMenu(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && navlinks.classList.contains('open')) { setMenu(false); burger.focus(); }
+    });
+    matchMedia('(min-width: 1081px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+  }
+
   /* Dropdowns (Tracks + CV in nav, CV in hero share behaviour):
      aria-expanded, Esc to close/refocus, outside click to close,
      opening one closes the others. */
@@ -19,8 +39,16 @@
       if (open) { const first = menu.querySelector('a'); if (first) first.focus(); }
     });
     drop.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && !menu.hidden) { close(); btn.focus(); }
+      if (e.key === 'Escape' && !menu.hidden) { e.stopPropagation(); close(); btn.focus(); }
       if (e.key === 'ArrowDown' && document.activeElement === btn) { e.preventDefault(); btn.click(); }
+      if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !menu.hidden && menu.contains(document.activeElement)) {
+        e.preventDefault();
+        const items = [...menu.querySelectorAll('a')];
+        const i = items.indexOf(document.activeElement);
+        items[(i + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length].focus();
+      }
+      if (e.key === 'Home' && !menu.hidden && menu.contains(document.activeElement)) { e.preventDefault(); menu.querySelector('a').focus(); }
+      if (e.key === 'End' && !menu.hidden && menu.contains(document.activeElement)) { e.preventDefault(); const items = menu.querySelectorAll('a'); items[items.length - 1].focus(); }
     });
     menu.addEventListener('click', close);
     document.addEventListener('click', e => { if (!drop.contains(e.target)) close(); });
@@ -49,18 +77,22 @@
   lbClose.addEventListener('click', closeLb);
   lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
+  const openLb = (src, alt, trigger) => {
+    lastFocus = trigger; lbImg.src = src; lbImg.alt = alt || '';
+    lbCap.textContent = alt || ''; lb.hidden = false;
+    document.body.style.overflow = 'hidden'; lbClose.focus();
+  };
   document.querySelectorAll('.thumb img,.frame img').forEach(img => {
     img.setAttribute('tabindex', '0');
     img.setAttribute('role', 'button');
     img.setAttribute('aria-label', 'Enlarge chart: ' + (img.alt || 'project chart'));
-    const open = e => {
-      e.preventDefault(); e.stopPropagation();
-      lastFocus = img; lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt || '';
-      lbCap.textContent = img.alt || ''; lb.hidden = false;
-      document.body.style.overflow = 'hidden'; lbClose.focus();
-    };
+    const open = e => { e.preventDefault(); e.stopPropagation(); openLb(img.currentSrc || img.src, img.alt || '', img); };
     img.addEventListener('click', open);
     img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') open(e); });
+  });
+  /* Project-index Chart buttons open the same lightbox */
+  document.querySelectorAll('.chart-btn').forEach(btn => {
+    btn.addEventListener('click', () => openLb(btn.dataset.chart, btn.dataset.chartTitle || 'Project chart', btn));
   });
 
   /* Project index track filters */
@@ -93,4 +125,34 @@
     det.addEventListener('toggle', () => {
       if (det.open) det.querySelectorAll('.reveal').forEach(c => c.classList.add('in'));
     }));
+  /* Copy Email buttons (contact sections): clipboard API + fallback */
+  document.querySelectorAll('.copy-email').forEach(btn => {
+    const status = btn.parentElement.querySelector('.copy-status');
+    const original = btn.textContent;
+    let timer = null;
+    const feedback = ok => {
+      btn.textContent = ok ? 'Copied ✓' : 'Copy failed';
+      if (status) status.textContent = ok ? 'Email address copied: ' + btn.dataset.email
+                                           : 'Copy failed. Email address: ' + btn.dataset.email;
+      clearTimeout(timer);
+      timer = setTimeout(() => { btn.textContent = original; if (status) status.textContent = ''; }, 2200);
+    };
+    btn.addEventListener('click', async () => {
+      const email = btn.dataset.email;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(email);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = email; ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          const ok = document.execCommand('copy');
+          ta.remove();
+          if (!ok) throw new Error('copy command failed');
+        }
+        feedback(true);
+      } catch (err) { feedback(false); }
+    });
+  });
 })();

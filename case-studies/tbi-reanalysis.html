@@ -10,13 +10,7 @@
 <link rel="stylesheet" href="assets/case.css">
 </head>
 <body>
-<nav>
-  <a class="brand" href="../index.html">Mohamed Mostafa</a>
-  <a href="../index.html#work">Work</a>
-  <a href="../index.html#research">Research</a>
-  <a href="../index.html#about">About</a>
-  <a href="../index.html#contact">Contact</a>
-</nav>
+<nav class="gnav" aria-label="Primary"><div class="logo"><a href="../index.html" aria-label="Mohamed Mostafa — home">M. MOSTAFA<span>.</span></a></div><div class="links" id="navlinks"><a href="../index.html#work">Work</a><a href="../index.html#research" class="active" aria-current="page">Research</a><span class="navdrop"><button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="tracks-menu">Tracks ▾</button><span class="navmenu" id="tracks-menu" role="menu" hidden><a role="menuitem" href="../health-informatics.html">Health Informatics</a><a role="menuitem" href="../bioinformatics.html">Bioinformatics</a></span></span><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></div><div class="nav-actions"><span class="cvdrop"><button type="button" class="cvdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="cv-menu">CV ▾</button><span class="cvmenu" id="cv-menu" role="menu" hidden><a role="menuitem" href="../assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF)</a><a role="menuitem" href="../assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf">Bioinformatics CV (PDF)</a></span></span><button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div></nav>
 <main>
 <p class="kicker">Case study · Project 12 · Research reproducibility</p>
 <h1>Reproducing a published structural study in code</h1>
@@ -52,7 +46,7 @@
   <button class="btn prot" data-p="UCHL1" aria-pressed="false">UCHL-1 · P09936</button>
   <button class="btn" id="highlight" aria-pressed="false">Highlight annotated regions</button>
 </div>
-<div id="viewer" aria-label="3D protein structure viewer"><div class="fallback" id="viewer-fallback">Loading 3D viewer… if this message stays, your browser could not load the 3Dmol.js library or WebGL is unavailable — the static figure above shows the same three models.</div></div>
+<div class="viewerwrap"><div id="viewer" aria-label="3D protein structure viewer"><div class="fallback" id="viewer-fallback">Loading 3D viewer… if this message stays, your browser could not load the 3Dmol.js library or WebGL is unavailable — the static figure above shows the same three models.</div></div><div class="plddt-legend" aria-label="pLDDT confidence legend"><div class="t">pLDDT</div><div class="row"><span class="sw" style="background:#0053d6"></span>&gt; 90 · very high</div><div class="row"><span class="sw" style="background:#65cbf3"></span>70–90 · confident</div><div class="row"><span class="sw" style="background:#ffdb13"></span>50–70 · low</div><div class="row"><span class="sw" style="background:#ff7d45"></span>&lt; 50 · very low</div></div></div>
 <div class="legend">
   <span><span class="sw" style="background:#0053d6"></span>pLDDT ≥ 90 (very high)</span>
   <span><span class="sw" style="background:#65cbf3"></span>70–90 (confident)</span>
@@ -112,7 +106,7 @@ var PROTEINS={
  UCHL1:{file:"assets/AF-P09936-F1-model_v6.pdb",label:"UCHL-1 (P09936, 223 aa) — AlphaFold DB v6 monomer. Highlight: catalytic triad Cys90/His161 (UniProt active sites) + Asp176 (paper).",
    ranges:[],sticks:[90,161,176]}
 };
-var current="GFAP",highlightOn=false,viewer=null,cache={};
+var current="GFAP",highlightOn=false,viewer=null,cache={},loadAbort=null,loadSeq=0;
 function plddtColor(atom){var b=atom.b;return b>=90?"#0053d6":b>=70?"#65cbf3":b>=50?"#ffdb13":"#ff7d45";}
 function style(){
   if(!viewer)return;
@@ -129,14 +123,22 @@ function style(){
 }
 function load(key){
   current=key;
+  var seq=++loadSeq;
+  if(loadAbort){loadAbort.abort();loadAbort=null;}
   document.querySelectorAll(".prot").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.p===key?"true":"false");});
   document.getElementById("viewer-note").textContent=PROTEINS[key].label;
   if(!viewer)return;
-  function show(pdb){viewer.removeAllModels();viewer.addModel(pdb,"pdb");viewer.zoomTo();style();}
+  function show(pdb){viewer.removeAllModels();viewer.addModel(pdb,"pdb");viewer.zoomTo();viewer.zoom(1.35);style();}
   if(cache[key]){show(cache[key]);return;}
-  fetch(PROTEINS[key].file).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();})
-    .then(function(t){cache[key]=t;show(t);})
-    .catch(function(){document.getElementById("viewer-note").textContent="Could not load the local PDB file ("+PROTEINS[key].file+"). Serve this page over HTTP rather than file:// — browsers block local file fetches.";});
+  var controller=("AbortController" in window)?new AbortController():null;
+  loadAbort=controller;
+  fetch(PROTEINS[key].file,controller?{signal:controller.signal}:undefined)
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.text();})
+    .then(function(t){if(seq!==loadSeq)return;cache[key]=t;show(t);})
+    .catch(function(e){
+      if((e&&e.name==="AbortError")||seq!==loadSeq)return;
+      document.getElementById("viewer-note").textContent="Could not load the local PDB file ("+PROTEINS[key].file+"). Serve this page over HTTP rather than file:// — browsers block local file fetches.";
+    });
 }
 try{
   if(typeof $3Dmol==="undefined")throw new Error("3Dmol missing");
@@ -152,5 +154,6 @@ document.getElementById("highlight").addEventListener("click",function(){
 load("GFAP");
 })();
 </script>
+<script src="../assets/js/site.js" defer></script>
 </body>
 </html>

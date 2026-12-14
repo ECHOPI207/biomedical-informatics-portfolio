@@ -10,13 +10,7 @@
 <link rel="stylesheet" href="assets/case.css">
 </head>
 <body>
-<nav>
-  <a class="brand" href="../index.html">Mohamed Mostafa</a>
-  <a href="../index.html#work">Work</a>
-  <a href="../index.html#research">Research</a>
-  <a href="../index.html#about">About</a>
-  <a href="../index.html#contact">Contact</a>
-</nav>
+<nav class="gnav" aria-label="Primary"><div class="logo"><a href="../index.html" aria-label="Mohamed Mostafa — home">M. MOSTAFA<span>.</span></a></div><div class="links" id="navlinks"><a href="../index.html#work" class="active" aria-current="page">Work</a><a href="../index.html#research">Research</a><span class="navdrop"><button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="tracks-menu">Tracks ▾</button><span class="navmenu" id="tracks-menu" role="menu" hidden><a role="menuitem" href="../health-informatics.html">Health Informatics</a><a role="menuitem" href="../bioinformatics.html">Bioinformatics</a></span></span><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></div><div class="nav-actions"><span class="cvdrop"><button type="button" class="cvdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="cv-menu">CV ▾</button><span class="cvmenu" id="cv-menu" role="menu" hidden><a role="menuitem" href="../assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF)</a><a role="menuitem" href="../assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf">Bioinformatics CV (PDF)</a></span></span><button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div></nav>
 <main>
 <p class="kicker">Case study · Project 03 · Health informatics interoperability</p>
 <h1>HL7 v2 → FHIR R4 → OMOP CDM, with exact accounting</h1>
@@ -142,5 +136,6 @@ function highlight(r){
 document.querySelectorAll(".ex").forEach(function(b){b.addEventListener("click",function(){render(b.dataset.ex);});});
 render("clean");
 </script>
+<script src="../assets/js/site.js" defer></script>
 </body>
 </html>
