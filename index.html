@@ -333,6 +333,16 @@ nav.gnav .cvmenu a{height:48px;display:flex;align-items:center;font-size:15.5px}
 .tvwrap{overflow-x:auto}.tvtable{width:100%;border-collapse:collapse;font-size:13px}
 .tvtable th,.tvtable td{text-align:left;padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.08)}
 .tvtable a{color:var(--teal)}.tvtotal td{font-weight:700;color:var(--ink)}
+
+/* Tracks active state + very small screens */
+nav.gnav .navdrop-btn.active{opacity:1;color:var(--teal);background:rgba(45,212,191,.13)}
+@media(max-width:480px){
+nav.gnav{padding:10px 12px;column-gap:10px}
+nav.gnav .logo{font-size:15px;white-space:nowrap}
+nav.gnav .nav-actions{gap:8px}
+nav.gnav .cvdrop-btn{height:40px;padding:0 14px;font-size:12.5px}
+nav.gnav #burger{width:40px;height:40px;font-size:18px}
+}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}#boot{display:none}</style></noscript>
 </head><body>

@@ -74,3 +74,13 @@ nav.gnav .navmenu a,nav.gnav .cvmenu a{height:48px;display:flex;align-items:cent
 .plddt-legend .row{display:flex;align-items:center;gap:.5rem;line-height:1.75;white-space:nowrap}
 .plddt-legend .sw{margin:0}
 @media(max-width:560px){.plddt-legend{top:10px;right:10px;padding:8px 10px;font-size:.76rem}}
+
+/* Tracks active state + very small screens */
+nav.gnav .navdrop-btn.active{opacity:1;color:var(--teal);background:rgba(45,212,191,.13)}
+@media(max-width:480px){
+nav.gnav{padding:10px 12px;column-gap:10px}
+nav.gnav .logo{font-size:15px;white-space:nowrap}
+nav.gnav .nav-actions{gap:8px}
+nav.gnav .cvdrop-btn{height:40px;padding:0 14px;font-size:12.5px}
+nav.gnav #burger{width:40px;height:40px;font-size:18px}
+}
