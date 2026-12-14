@@ -46,7 +46,7 @@ nav.gnav .cvdrop-btn:hover{filter:brightness(1.14)}
 .navmenu,.cvmenu{position:absolute;top:calc(100% + 10px);min-width:240px;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;box-shadow:0 24px 60px rgba(0,0,0,.55);z-index:80}
 .navmenu{left:50%;transform:translateX(-50%)}
 .cvmenu{right:0}
-.navmenu[hidden],.cvmenu[hidden]{display:none}
+.navmenu[hidden],.cvmenu[hidden]{display:none!important}
 .navmenu a,.cvmenu a{display:block;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:9px;font-size:14px}
 .navmenu a:hover,.cvmenu a:hover,.navmenu a:focus-visible,.cvmenu a:focus-visible{background:rgba(94,23,235,.25);color:#fff}
 nav.gnav #burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:1px solid rgba(139,92,246,.5);border-radius:12px;color:var(--ink);font-size:20px;cursor:pointer}
