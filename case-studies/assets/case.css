@@ -47,7 +47,7 @@ nav.gnav .cvdrop-btn:hover{filter:brightness(1.14)}
 .navmenu{left:50%;transform:translateX(-50%)}
 .cvmenu{right:0}
 .navmenu[hidden],.cvmenu[hidden]{display:none!important}
-.navmenu a,.cvmenu a{display:block;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:9px;font-size:14px}
+.navmenu a,.cvmenu a{display:block;color:var(--ink);text-decoration:none;padding:12px 14px;border-radius:9px;font-size:16.5px}
 .navmenu a:hover,.cvmenu a:hover,.navmenu a:focus-visible,.cvmenu a:focus-visible{background:rgba(94,23,235,.25);color:#fff}
 nav.gnav #burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:1px solid rgba(139,92,246,.5);border-radius:12px;color:var(--ink);font-size:20px;cursor:pointer}
 a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
