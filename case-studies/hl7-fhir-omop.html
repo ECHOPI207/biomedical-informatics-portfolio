@@ -6,7 +6,7 @@
 <title>HL7 v2 → FHIR R4 → OMOP CDM Engine — Case Study · Mohamed Mostafa</title>
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/favicon.png">
-<meta name="description" content="An interoperability engine that turns a raw 773-message HL7 v2 feed into validated FHIR R4 resources and OMOP CDM tables with exact reconciliation — with an interactive field-level sandbox using real feed messages.">
+<meta name="description" content="An interoperability engine that turns a raw 773-message HL7 v2 feed into FHIR R4 resources (0 errors in the official HL7 FHIR Validator) and OMOP CDM tables with exact reconciliation, loaded into PostgreSQL with the real OHDSI Athena vocabulary — with an interactive field-level sandbox using real feed messages.">
 <link rel="stylesheet" href="assets/case.css">
 </head>
 <body>
@@ -18,16 +18,17 @@
 <img class="heroimg" src="../assets/img/P3.webp" alt="HL7 to FHIR to OMOP interoperability engine overview">
 <div class="grid">
   <div class="card stat"><div class="n">773</div><div class="l">HL7 messages exactly accounted for (763 + 8 + 2)</div></div>
-  <div class="card stat"><div class="n">203 / 200</div><div class="l">Persons / visits in both FHIR and OMOP</div></div>
-  <div class="card stat"><div class="n">926</div><div class="l">Measurements, 99.24% concept coverage</div></div>
+  <div class="card stat"><div class="n">203 → 201</div><div class="l">FHIR patients → OMOP persons (2 without a birth year excluded and counted)</div></div>
+  <div class="card stat"><div class="n">926 → 916</div><div class="l">FHIR observations → OMOP measurements, 99.24% concept coverage</div></div>
   <div class="card stat"><div class="n">11/11</div><div class="l">OMOP data-quality checks within thresholds</div></div>
+  <div class="card stat"><div class="n">2,331 / 2,340</div><div class="l">OHDSI DQD checks pass with the real Athena vocabulary (99.62%)</div></div>
 </div>
 <p class="small">Data label: constructed 773-message HL7 test corpus (seed 42, synthetic — not a live hospital interface, no real patient data). Names below are generated test identities from that feed.</p>
 
 <h2>1 · Architecture</h2>
 <div class="card">
-<p><strong>Feed</strong> (ADT^A01 admissions, ADT^A03 discharges, ORU^R01 lab results for 200 generated patients, with deliberate edge cases) → <strong>transparent manual HL7 parser</strong> (MSH/EVN/PID/PV1/DG1/OBR/OBX, no black-box library) → <strong>canonical model</strong> with dedupe by MSH-10 control ID, rejection and repair logging → <strong>FHIR R4</strong> Patient / Encounter / Observation (LOINC) / Condition (ICD-10) bundles with structural validation → <strong>OMOP CDM v5.4</strong> (person, visit_occurrence, measurement, condition_occurrence, observation_period) as CSV + SQLite → <strong>Achilles-inspired DQ checks</strong> and cohort SQL.</p>
-<p>Vocabulary mapping lives in <code>mapping/concept_map.csv</code> with a stated basis per row (verified against public OMOP references, standard vocabulary to re-verify in Athena, or unmapped → concept_id 0 with the source value preserved). No concept ID is asserted without a stated basis.</p>
+<p><strong>Feed</strong> (ADT^A01 admissions, ADT^A03 discharges, ORU^R01 lab results for 200 generated patients, with deliberate edge cases) → <strong>MLLP receiver</strong> that answers every message with an HL7 ACK (AA / AE / AR) and an idempotent ledger with a dead-letter queue → <strong>HL7 v2 parser written in the repo</strong> (separators from MSH-1/MSH-2, escape sequences, repetitions and subcomponents; ADT^A01/A03/A08/A40 and ORU^R01 with corrected results and NTE notes; no black-box library) → <strong>canonical model</strong> with dedupe by MSH-10 control ID, rejection and repair logging → <strong>FHIR R4</strong> Patient / Encounter / Observation (LOINC) / Condition (ICD-10) bundles, checked by the official HL7 FHIR Validator in CI → <strong>OMOP CDM v5.4</strong> (person, visit_occurrence, measurement, condition_occurrence, observation_period) as CSV and typed SQLite tables, and loaded into <strong>PostgreSQL</strong> with OHDSI's own DDL, keys and all 178 foreign keys → <strong>data-quality checks</strong>, <strong>OHDSI DQD</strong> and cohort SQL. An optional de-identification step (keyed pseudonyms, per-person date shift, birth year only) runs before OMOP.</p>
+<p>Vocabulary mapping lives in <code>mapping/concept_map.csv</code> with a stated basis per row (verified against public OMOP references, standard vocabulary to re-verify in Athena, or unmapped → concept_id 0 with the source value preserved). No concept ID is asserted without a stated basis. With an OHDSI Athena download, source codes are looked up as their own concepts and followed through “Maps to” instead.</p>
 </div>
 
 <h2>2 · Interactive sandbox: three real feed messages</h2>
@@ -53,21 +54,24 @@
 <tr><td>Processed</td><td>763</td><td>Canonical model → FHIR → OMOP</td></tr>
 <tr><td>Duplicates skipped</td><td>8</td><td>Same MSH-10 control ID seen twice; second copy logged, never double-counted</td></tr>
 <tr><td>Rejected</td><td>2</td><td>ADT^A01 with no PID segment (MSG000761, MSG000762) — rejected and logged, not repaired by guessing a patient</td></tr>
-<tr><td>Canonical = FHIR = OMOP</td><td>203 / 200 / 926 / 200</td><td>Patients/persons, encounters/visits, observations/measurements, conditions — identical at every stage; FHIR structural validation: 0 problems</td></tr>
+<tr><td>Canonical = FHIR</td><td>203 / 200 / 926 / 200</td><td>Patients, encounters, observations, conditions — identical at both stages; official HL7 FHIR Validator on the 5 sample bundles: 0 errors, 77 warnings</td></tr>
+<tr><td>OMOP</td><td>201 / 198 / 916 / 198</td><td>Persons, visits, measurements, conditions. 2 persons have no birth year, which CDM v5.4 requires, so they are excluded with their 2 visits, 10 measurements and 2 conditions, and every excluded row is counted</td></tr>
 <tr><td>Out-of-order results</td><td>102</td><td>ORU arrived before its admission — held and linked when the ADT arrived</td></tr>
 <tr><td>Repairs</td><td>3</td><td>Discharges timestamped before admission — visit end repaired to admit time and flagged</td></tr>
 <tr><td>Stub patients</td><td>3</td><td>Lab-only patients with no ADT retained and flagged; their results preserved (203 = 200 + 3)</td></tr>
-<tr><td>Concept coverage</td><td>99.24% / 76.0%</td><td>Measurements: only local code XYZ-999 (7 results) unmapped. Conditions: N18 and K35 deliberately left at concept_id 0 rather than asserted without Athena verification</td></tr>
+<tr><td>Concept coverage</td><td>99.24% / 76.3%</td><td>With the curated mapping file. Measurements: only local code XYZ-999 (7 results) unmapped. Conditions: N18 and K35 deliberately left at concept_id 0 rather than asserted without Athena verification</td></tr>
+<tr><td>Real Athena vocabulary</td><td>198 / 198</td><td>PostgreSQL 16 load with Athena v5.0 29-AUG-26 (10.2 million concepts): all OHDSI primary and foreign keys applied, 12/12 concept checks pass, every condition maps to a standard SNOMED concept, 909 of 916 measurements map</td></tr>
+<tr><td>OHDSI DQD v2.9.1</td><td>2,331 / 2,340</td><td>0 conformance and 0 plausibility failures; the 9 completeness failures are tables the feed has no data for (4), fields not mapped yet (3), units sent as 10^9/L or missing, and the local code XYZ-999</td></tr>
 <tr><td>DQ checks</td><td>11/11</td><td>Zero FK orphans, zero visits ending before they start (after logged repairs), zero measurements outside the observation period, zero implausible HbA1c; unmapped/missing rates reported, not hidden. 236 error-log entries in total</td></tr>
 <tr><td>Cohort proof</td><td>50 / 23 / 11</td><td>Diabetics (concept 201826) / of those HbA1c &gt; 8% / creatinine &gt; 1.5 mg/dL — SQL over the OMOP output</td></tr>
 </tbody></table></div></div>
 
 <h2>4 · Known semantic gaps</h2>
 <ul>
-<li><strong>No arithmetic unit conversion.</strong> Units are vocabulary-normalized (mg/dL → UCUM concept 8840, mmol/L → 8753) and the numeric value is preserved as sent. A feed mixing mg/dL and mmol/L glucose would need a conversion layer this engine deliberately does not fake; a missing unit (3 cases) propagates as an explicit unknown, and <code>10^9/L</code> has no asserted unit concept (0, source preserved).</li>
-<li><strong>Condition coverage is 76%, on purpose.</strong> N18 (chronic kidney disease) and K35 (acute appendicitis) stay at concept_id 0 until verified in a licensed Athena vocabulary release; several other concept IDs are marked “re-verify in Athena” in the mapping file.</li>
-<li><strong>Discharge linkage is feed-order sensitive.</strong> In the sample bundle for MRN000001 the Encounter period end is null even though an A03 exists in the feed — encounter state depends on message arrival order, a known gap a production engine must close with visit-level reconciliation.</li>
-<li><strong>Synthetic feed.</strong> Real interface engines add ACK/NAK handling, MLLP transport, Z-segments and site-specific code systems; none of that is claimed here. Not for clinical use.</li>
+<li><strong>No arithmetic unit conversion.</strong> Units are vocabulary-normalized (mg/dL → UCUM concept 8840, mmol/L → 8753) and the numeric value is preserved as sent. A feed mixing mg/dL and mmol/L glucose would need a conversion layer this engine deliberately does not fake; a missing unit (3 cases) propagates as an explicit unknown. <code>10^9/L</code> has no unit concept in the curated mapping (0, source preserved); with an Athena download it is now looked up as the UCUM code <code>10*9/L</code>.</li>
+<li><strong>Condition coverage is 76% with the curated file, on purpose.</strong> N18 (chronic kidney disease) and K35 (acute appendicitis) stay at concept_id 0 there rather than being asserted; with the real Athena vocabulary every condition maps to a standard SNOMED concept. Admit source, discharge disposition and condition status are not mapped yet.</li>
+<li><strong>Discharge linkage is feed-order sensitive.</strong> In the sample bundle for MRN000001 the Encounter period has no end even though an A03 exists in the feed — encounter state depends on message arrival order, a known gap a production engine must close with visit-level reconciliation.</li>
+<li><strong>Synthetic feed.</strong> MLLP transport with HL7 ACKs and the idempotent ledger are implemented and were run locally on the 773-message feed (771 AA, 2 AE, one loopback connection), but Z-segments and site-specific code systems are not covered and nothing here has run against a live hospital interface. Not for clinical use.</li>
 </ul>
 
 <h2>5 · Code</h2>
@@ -75,10 +79,10 @@
   <a class="btn" href="https://github.com/ECHOPI207/hl7-fhir-omop-engine">Code ↗</a>
   <a class="btn" href="../assets/pdf/P3_case_study.pdf">Case study PDF ↗</a>
 </div>
-<p class="small">Reproduce: <code>python3 hl7_feed/generate_feed.py &amp;&amp; python3 run_pipeline.py</code>, then <code>python3 test_project.py</code> (21 tests in the published repository). Field-level mapping: <code>DATA_DICTIONARY.md</code> in the repo.</p>
+<p class="small">Reproduce: <code>python3 hl7_feed/generate_feed.py &amp;&amp; python3 run_pipeline.py</code>, then <code>python -m pytest tests/ -q</code> (70 tests in the published repository). <code>omop_postgres.py</code> and <code>docker-compose.omop.yml</code> run the PostgreSQL load and OHDSI DQD. Field-level mapping: <code>DATA_DICTIONARY.md</code> in the repo.</p>
 </main>
 <footer>
-<p><strong>Sources.</strong> All numbers from the project's <code>summary.json</code>, <code>REPORT.md</code> and <code>error_log.csv</code> (236 entries). Sandbox examples verbatim from <code>hl7_feed/feed.hl7</code> (MSG000001, MSG000003, MSG000036, MSG000093 ×2, MSG000761); FHIR values from <code>fhir_bundles/bundle_MRN000001.json</code> and the mapping rules in <code>to_fhir.py</code>/<code>DATA_DICTIONARY.md</code> where no sample bundle was exported; OMOP values from <code>omop/person.csv</code>, <code>visit_occurrence.csv</code>, <code>measurement.csv</code>, <code>condition_occurrence.csv</code>; concept IDs and bases from <code>mapping/concept_map.csv</code>. The feed is synthetic (seed 42); identities are generated test data.</p>
+<p><strong>Sources.</strong> All numbers from the project's <code>summary.json</code>, <code>README.md</code>, <code>docs/results/athena_2026-12-20/</code> and <code>error_log.csv</code> (236 entries). Sandbox examples verbatim from <code>hl7_feed/feed.hl7</code> (MSG000001, MSG000003, MSG000036, MSG000093 ×2, MSG000761); FHIR values from <code>fhir_bundles/bundle_MRN000001.json</code> and the mapping rules in <code>to_fhir.py</code>/<code>DATA_DICTIONARY.md</code> where no sample bundle was exported; OMOP values from <code>omop/person.csv</code>, <code>visit_occurrence.csv</code>, <code>measurement.csv</code>, <code>condition_occurrence.csv</code>; concept IDs and bases from <code>mapping/concept_map.csv</code>. The feed is synthetic (seed 42); identities are generated test data.</p>
 <p><a href="../index.html#work">← Back to work</a></p>
 </footer>
 <script>
@@ -92,23 +96,23 @@ clean:{
   {k:"dob",hl7:"PID-7 · 19660405",fhir:"Patient.birthDate 1966-04-05",omop:"year/month/day_of_birth 1966/4/5",note:"NORMALIZE format only: YYYYMMDD → ISO date → split OMOP columns. Two feed patients have no DOB; they propagate as explicit unknowns and are counted by a DQ check."},
   {k:"gender",hl7:"PID-8 · M",fhir:"Patient.gender male",omop:"gender_concept_id 8507 · source 'male'",note:"NORMALIZE vocabulary: M → male → OMOP standard concept 8507 (F → 8532; anything else → unknown / 0, logged)."},
   {k:"visit",hl7:"PV1-19 · V000001 · PV1-44 admit 20250520090000",fhir:"Encounter.id enc-V000001 · class IMP · period.start 2025-05-20T09:00:00Z",omop:"visit_occurrence_id 1 · visit_concept_id 9201 · start 2025-05-20",note:"KEEP: PV1-19 is the visit key that later ORU results link to, including the 102 results that arrived before their admission."},
-  {k:"condition",hl7:"DG1-3 · I50^Heart failure^I10",fhir:"Condition.code I50 (ICD-10-CM) · clinicalStatus active",omop:"condition_occurrence_id 189 · concept_id 316139 · source I50",note:"NORMALIZE vocabulary with stated basis: I50 → SNOMED concept 316139 per mapping/concept_map.csv ('standard OMOP vocabulary; re-verify in Athena before production')."}
+  {k:"condition",hl7:"DG1-3 · I50^Heart failure^I10",fhir:"Condition.code I50 (ICD-10-CM) · clinicalStatus active",omop:"condition_occurrence_id 187 · concept_id 316139 · source I50",note:"NORMALIZE vocabulary with stated basis: I50 → SNOMED concept 316139 per mapping/concept_map.csv ('standard OMOP vocabulary; re-verify in Athena before production')."}
  ]},
 dup:{
  raw:"MSH|^~\\&|EHR|HOSP|ENGINE|HOSP|20250304090000||ADT^A01|MSG000093|P|2.5.1   ← copy 1\nPID|1||MRN000025^^^HOSP^MR||IBRAHIM^HANA||19441023|F\nPV1|1|I|NEUR^161^1||||||||||||||||V000025|||||||||||||||||||||||||20250304090000\nDG1|1||N18^Chronic kidney disease^I10|||A\nMSH|^~\\&|EHR|HOSP|ENGINE|HOSP|20250304090000||ADT^A01|MSG000093|P|2.5.1   ← copy 2 (identical)\n… identical segments …\nMSH|^~\\&|EHR|HOSP|ENGINE|HOSP|20250630080000||ADT^A01|MSG000761|P|2.5.1\nEVN|A01|20250630080000   ← no PID segment at all",
  rows:[
-  {k:"copy1",hl7:"MSG000093 · copy 1 (MRN000025)",fhir:"Patient pat-MRN000025 · Encounter enc-V000025",omop:"person_id 25 · visit_occurrence_id 25",note:"KEEP: first sighting of control ID MSG000093 is processed normally."},
+  {k:"copy1",hl7:"MSG000093 · copy 1 (MRN000025)",fhir:"Patient pat-MRN000025 · Encounter enc-V000025",omop:"person_id 24 · visit_occurrence_id 24",note:"KEEP: first sighting of control ID MSG000093 is processed normally."},
   {k:"copy2",hl7:"MSG000093 · copy 2 (byte-identical)",fhir:"— no second Patient/Encounter created",omop:"— no duplicate person/visit rows",note:"REJECT as duplicate: dedupe is by MSH-10 control ID, logged as 'duplicate control ID skipped' in error_log.csv. 8 such duplicates are part of the 773 accounting, not silently vanished."},
-  {k:"n18",hl7:"DG1-3 · N18^Chronic kidney disease^I10",fhir:"Condition.code N18 (ICD-10-CM, source preserved)",omop:"condition_occurrence_id 87 · concept_id 0 · source N18",note:"KEEP but DO NOT ASSERT: N18 is deliberately left at concept_id 0 'rather than asserted without Athena verification' (mapping/concept_map.csv). This is why condition coverage is 76%, reported openly."},
+  {k:"n18",hl7:"DG1-3 · N18^Chronic kidney disease^I10",fhir:"Condition.code N18 (ICD-10-CM, source preserved)",omop:"condition_occurrence_id 86 · concept_id 0 · source N18",note:"KEEP but DO NOT ASSERT: N18 is deliberately left at concept_id 0 'rather than asserted without Athena verification' (mapping/concept_map.csv). This is why condition coverage is 76% with the curated file, reported openly; the real Athena vocabulary maps N18 to a standard SNOMED concept."},
   {k:"nopid",hl7:"MSG000761 · ADT^A01 with no PID",fhir:"— no resource created",omop:"— no row created",note:"REJECT: 'ADT^A01 rejected: PID segment missing' (error_log.csv). The engine refuses to invent a patient identity; MSG000761 and MSG000762 are the 2 rejected messages in the reconciliation."}
  ]},
 unit:{
  raw:"MSH|^~\\&|EHR|HOSP|ENGINE|HOSP|20250521110000||ORU^R01|MSG000003|P|2.5.1\nPID|1||MRN000001^^^HOSP^MR||ALI^JOHN||19660405|M\nOBX|1|NM|2160-0^Creatinine^LN||0.6|mg/dL|0.6-1.3|N|||F|||20250521110000\nOBX|2|NM|2093-3^Cholesterol total^LN||254|mg/dL|100-199|N|||F|||20250521110000\nOBX|3|NM|2951-2^Sodium^LN||143|mmol/L|136-145|N|||F|||20250521110000\n— and, from MSG000036 (MRN000009), a missing unit: —\nOBX|1|NM|2951-2^Sodium^LN||146||136-145|N|||F|||20250518170000",
  rows:[
-  {k:"creat",hl7:"OBX 2160-0 Creatinine · 0.6 mg/dL",fhir:"Observation obs-MRN000001-4 · valueQuantity 0.6 mg/dL (UCUM)",omop:"measurement_id 240 · concept 3016723 · value 0.6 · unit_concept 8840",note:"NORMALIZE vocabulary, not arithmetic: LOINC 2160-0 → concept 3016723 and unit mg/dL → UCUM concept 8840; the value 0.6 is preserved exactly as sent."},
-  {k:"chol",hl7:"OBX 2093-3 Cholesterol total · 254 mg/dL",fhir:"Observation obs-MRN000001-5 · valueQuantity 254 mg/dL (UCUM)",omop:"measurement_id 241 · concept 3007070 · value 254.0 · unit_concept 8840",note:"Same unit, same concept: unit normalization is a mapping-table lookup with a stated basis, so identical source units always land on identical OMOP concepts."},
-  {k:"sodium",hl7:"OBX 2951-2 Sodium · 143 mmol/L",fhir:"Observation obs-MRN000001-6 · valueQuantity 143 mmol/L (UCUM)",omop:"measurement_id 242 · concept 3019550 · value 143.0 · unit_concept 8753",note:"mmol/L → UCUM concept 8753. No mg/dL↔mmol/L arithmetic conversion exists anywhere in the pipeline — a stated semantic gap, not a hidden one."},
-  {k:"nounit",hl7:"OBX 2951-2 Sodium · 146 · (OBX-6 empty, MSG000036)",fhir:"Observation valueQuantity 146 · unit null",omop:"measurement_id 909 · concept 3019550 · value 146.0 · unit_concept 0 · unit_source ''",note:"KEEP with explicit unknown: 'OBX-6 unit missing for 2951-2 (MRN000009)' is logged as a warning; the result is retained, the unit is null/0 rather than guessed. 3 such cases in the feed."}
+  {k:"creat",hl7:"OBX 2160-0 Creatinine · 0.6 mg/dL",fhir:"Observation obs-MRN000001-4 · valueQuantity 0.6 mg/dL (UCUM)",omop:"measurement_id 237 · concept 3016723 · value 0.6 · unit_concept 8840",note:"NORMALIZE vocabulary, not arithmetic: LOINC 2160-0 → concept 3016723 and unit mg/dL → UCUM concept 8840; the value 0.6 is preserved exactly as sent."},
+  {k:"chol",hl7:"OBX 2093-3 Cholesterol total · 254 mg/dL",fhir:"Observation obs-MRN000001-5 · valueQuantity 254 mg/dL (UCUM)",omop:"measurement_id 238 · concept 3007070 · value 254.0 · unit_concept 8840",note:"Same unit, same concept: unit normalization is a mapping-table lookup with a stated basis, so identical source units always land on identical OMOP concepts."},
+  {k:"sodium",hl7:"OBX 2951-2 Sodium · 143 mmol/L",fhir:"Observation obs-MRN000001-6 · valueQuantity 143 mmol/L (UCUM)",omop:"measurement_id 239 · concept 3019550 · value 143.0 · unit_concept 8753",note:"mmol/L → UCUM concept 8753. No mg/dL↔mmol/L arithmetic conversion exists anywhere in the pipeline — a stated semantic gap, not a hidden one."},
+  {k:"nounit",hl7:"OBX 2951-2 Sodium · 146 · (OBX-6 empty, MSG000036)",fhir:"Observation valueQuantity 146 · no unit element",omop:"measurement_id 899 · concept 3019550 · value 146.0 · unit_concept 0 · unit_source ''",note:"KEEP with explicit unknown: 'OBX-6 unit missing for 2951-2 (MRN000009)' is logged as a warning; the result is retained, the unit is left out in FHIR and set to 0 in OMOP rather than guessed. 3 such cases in the feed."}
  ]}
 };
 function render(name){
