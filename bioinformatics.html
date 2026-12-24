@@ -338,7 +338,7 @@ genomics pipelines beside them. Research leads this profile; projects follow.</p
 <div class="hstat"><div class="n" data-n="1">1</div><div class="l">Peer-reviewed paper</div><div class="l sub">BioTechnologia 2025 · first author</div></div>
 <div class="hstat"><div class="n" data-n="447">447</div><div class="l">Thesis-era structure models rescored</div><div class="l sub">against AlphaFold DB v6 by TM-score</div></div>
 <div class="hstat"><div class="n" data-n="44">44</div><div class="l">Audit rows, thesis vs recomputed</div><div class="l sub">38 published claims + 6 extensions · 26/26 tests</div></div>
-<div class="hstat"><div class="n">6,848</div><div class="l">Differentially expressed genes</div><div class="l sub">TCGA-BRCA · 195 tumours vs 50 normals</div></div>
+<div class="hstat"><div class="n">4,200</div><div class="l">DE genes that survive every design</div><div class="l sub">of 6,848 at baseline · TCGA-BRCA · 195 tumours vs 50 normals</div></div>
 </div>
 </div></header>
 <section class="research" id="research"><div class="shead"><div class="sno">01 — RESEARCH &amp; PUBLICATIONS</div>
@@ -416,7 +416,7 @@ structural reanalysis — is presented in full in the Research section above and
 <p class="obj"><span>Problem</span>Multi-omics analysis is easy to over-claim: thousands of DE genes and a survival curve can make any cohort look prognostic.</p>
 <p class="obj"><span>Dataset &amp; origin</span>GDC open-access TCGA-BRCA: 195 tumours + 50 normals sampled with PAM50 stratification (manifest recorded).</p>
 <p class="dlabel">Data label: GDC TCGA-BRCA open-access cohort (real research data)</p>
-<p class="obj result"><span>Headline result</span>6,848 DE genes; TP53 mutated in 53.0% and PIK3CA in 28.4% of tumours; survival null and underpowered (26 deaths, log-rank p=0.41) — reported as a power finding, with no prognostic claim.</p>
+<p class="obj result"><span>Headline result</span>6,848 DE genes from the baseline model, of which 4,200 survive refitting: the normals come from 6 TCGA tissue source sites and the tumours from 25, so the contrast is confounded with site. TP53 mutated in 53.0% and PIK3CA in 28.4% of tumours; survival null and underpowered (26 deaths, log-rank p=0.41) — reported as a power finding, with no prognostic claim.</p>
 <p class="obj lim"><span>Limitations</span>Survival is underpowered and supports no prognostic conclusion; open-access data exclude some controlled-access clinical fields; bulk RNA-seq handles subtype composition by stratification, not deconvolution; mutation frequencies describe the sampled cohort.</p>
 
 <div class="tools" aria-label="Tools"><i>Python</i><i>GDC data access</i><i>differential expression (FDR-controlled)</i><i>Kaplan–Meier / log-rank survival analysis</i><i>Cox models</i></div>
