@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TBI Biomarker Structural Reanalysis — Case Study · Mohamed Mostafa</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/favicon.png">
+<meta name="description" content="Reproducing a published structural-bioinformatics study of GFAP, S100B and UCHL-1 in versioned code: 447 thesis-era models rescored, a 44-row audit, and an interactive 3D viewer.">
+<link rel="stylesheet" href="assets/case.css">
+</head>
+<body>
+<nav class="gnav" aria-label="Primary"><div class="logo"><a href="../index.html" aria-label="Mohamed Mostafa — home">M. MOSTAFA<span>.</span></a></div><div class="links" id="navlinks"><a href="../index.html#work">Work</a><a href="../index.html#research" class="active" aria-current="page">Research</a><span class="navdrop"><button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="tracks-menu">Tracks ▾</button><span class="navmenu" id="tracks-menu" role="menu" hidden><a role="menuitem" href="../health-informatics.html">Health Informatics</a><a role="menuitem" href="../bioinformatics.html">Bioinformatics</a></span></span><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></div><div class="nav-actions"><span class="cvdrop"><button type="button" class="cvdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="cv-menu">CV ▾</button><span class="cvmenu" id="cv-menu" role="menu" hidden><a role="menuitem" href="../assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF)</a><a role="menuitem" href="../assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf">Bioinformatics CV (PDF)</a></span></span><button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div></nav>
+<main>
+<p class="kicker">Case study · Project 12 · Research reproducibility</p>
+<h1>Reproducing a published structural study in code</h1>
+<p class="lede">The published study characterised three traumatic-brain-injury biomarkers — GFAP, S100B and UCHL-1 — through roughly forty web servers, with results transcribed by hand and no code preserved. This project rebuilds that analysis in versioned code and grades every published number against recomputation. The verdict is mixed in the most useful way: the domain architecture, catalytic triad and conservation analysis reproduce exactly, while the headline burial inference and half of the model ranking do not.</p>
+<img class="heroimg" src="../assets/img/P12.webp" alt="AlphaFold models of GFAP, S100B and UCHL-1 coloured by per-residue pLDDT confidence">
+<div class="grid">
+  <div class="card stat"><div class="n">447</div><div class="l">Thesis-era PDB models rescored (GFAP 344 · S100B 92 · UCHL-1 11)</div></div>
+  <div class="card stat"><div class="n">44</div><div class="l">Audit rows: 38 thesis claims + 6 extension analyses</div></div>
+  <div class="card stat"><div class="n">36</div><div class="l">Automated tests in the published repository</div></div>
+  <div class="card stat"><div class="n">4/4</div><div class="l">Thesis domains recovered at thesis coordinates</div></div>
+</div>
+
+<h2>1 · The original claim</h2>
+<p>Mohamed MM, El-Absawy EA, Ahmed HM, Hasan ME. <em>Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery.</em> BioTechnologia 2025;106(2):123–150 (DOI <a href="https://doi.org/10.5114/bta/202470">10.5114/bta/202470</a>), from an M.Sc. thesis at the Genetic Engineering and Biotechnology Research Institute, University of Sadat City. Starting from NCBI RefSeq sequences (GFAP NP_002046.1, S100B NP_006263.1, UCHL-1 NP_004172.2), the study reported conserved regions, MEGA11 phylogenetics (42 sequences per protein), NCBI CDD domains, PredictProtein/JPred secondary structure, AlphaFold/I-TASSER/SWISS-MODEL 3D models evaluated by RMSD/TM-score/QMEAN/PROCHECK, and motif/PTM predictions.</p>
+<div class="card"><h3>Published secondary-structure splits (PredictProtein)</h3>
+<div class="twrap"><table>
+<thead><tr><th>Protein</th><th>α-helix</th><th>β-strand</th><th>Coil</th><th>Confidence</th><th>Published domains (NCBI CDD)</th></tr></thead>
+<tbody>
+<tr><td><strong>GFAP</strong> (astroglial · focal injury)</td><td>65%</td><td>6%</td><td>28%</td><td>86%</td><td>pfam00038 intermediate filament (68–376, E 1.12e-127); pfam04732 (4–66, E 2.51e-08)</td></tr>
+<tr><td><strong>S100B</strong> (astrocyte · neuroinflammation)</td><td>67%</td><td>0%</td><td>33%</td><td>87.5%</td><td>cd05027 S100/ICaBP calcium-binding (2–89, E 1.68e-47)</td></tr>
+<tr><td><strong>UCHL-1</strong> (neuronal · diffuse injury)</td><td>41%</td><td>18%</td><td>41%</td><td>80.4%</td><td>cd09616 Peptidase_C12 (5–219, E 3.16e-127); catalytic triad Cys90/His161/Asp176</td></tr>
+</tbody></table></div>
+<p class="small">GFAP's split sums to 99% as published (281 + 25 + 120 = 426 residues) — a rounding artefact in the original table, preserved here rather than silently corrected. The study also ranked AlphaFold and I-TASSER best by RMSD, TM-score and C-score, with AlphaFold TM-scores above 0.99; the evaluation table archived with the data contradicts both halves — AlphaFold sits at TM 0.219–0.240 (GFAP), 0.413–0.419 (S100B) and 0.181–0.183 (UCHL-1), it is top of none of the three blocks, and 0.619 is the highest TM-score anywhere in the table. Table 7 of the paper prints different values again, and that gap is unresolved. No experimental reference structure was used as a TM-score target.</p></div>
+
+<h2>2 · Reanalysis protocol</h2>
+<p>Every quantity was recomputed from primary data, not re-transcribed: RefSeq sequences refetched; secondary structure, solvent accessibility (Shrake–Rupley relative SASA), stereochemistry, conservation entropy, domains, motifs and the STRING network recomputed; all 447 surviving unique thesis-era PDBs rescored by TM-align against the current AlphaFold Database models; PTM claims graded against UniProt feature tables with ECO evidence codes; CATH-Gene3D/SUPERFAMILY classification re-checked; and ESMFold (ESM Atlas) used as an independent fold comparison. Living-database fetches (UniProt, InterPro, STRING, CATH-Gene3D, ESM Atlas) are dated snapshots with recorded URLs, because those databases drift. Each of the 44 audit rows records thesis value vs recomputed value vs verdict.</p>
+
+<h2>3 · Interactive 3D viewer</h2>
+<p>Current AlphaFold Database monomer models, coloured by per-residue pLDDT confidence stored in the PDB B-factor column. Drag to rotate, scroll to zoom. The highlight button marks the functionally annotated regions verified from UniProt feature tables (see footer) — note that UniProt annotates UCHL-1 Cys90 and His161 as active sites; Asp176, the third member of the thesis's catalytic triad, is highlighted from the paper, not from a UniProt active-site annotation.</p>
+<div class="btnrow" role="group" aria-label="Choose protein">
+  <button class="btn prot" data-p="GFAP" aria-pressed="true">GFAP · P14136</button>
+  <button class="btn prot" data-p="S100B" aria-pressed="false">S100B · P04271</button>
+  <button class="btn prot" data-p="UCHL1" aria-pressed="false">UCHL-1 · P09936</button>
+  <button class="btn" id="highlight" aria-pressed="false">Highlight annotated regions</button>
+</div>
+<div class="viewerwrap"><div id="viewer" aria-label="3D protein structure viewer"><div class="fallback" id="viewer-fallback">Loading 3D viewer… if this message stays, your browser could not load the 3Dmol.js library or WebGL is unavailable — the static figure above shows the same three models.</div></div><div class="plddt-legend" aria-label="pLDDT confidence legend"><div class="t">pLDDT</div><div class="row"><span class="sw" style="background:#0053d6"></span>&gt; 90 · very high</div><div class="row"><span class="sw" style="background:#65cbf3"></span>70–90 · confident</div><div class="row"><span class="sw" style="background:#ffdb13"></span>50–70 · low</div><div class="row"><span class="sw" style="background:#ff7d45"></span>&lt; 50 · very low</div></div></div>
+<div class="legend"><span><span class="sw" style="background:#2dd4bf"></span>highlighted annotation</span></div>
+<p class="small" id="viewer-note"></p>
+
+<h2>4 · Agreement vs disagreement</h2>
+<div class="card"><div class="twrap"><table>
+<thead><tr><th>Claim</th><th>Thesis / paper</th><th>Recomputed</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>Domain architecture</td><td>4 CDD domains</td><td>4/4 recovered via InterPro at thesis coordinates</td><td class="ok">Reproduces</td></tr>
+<tr><td>UCHL-1 catalytic triad</td><td>Cys90 / His161 / Asp176</td><td>Same residues; Cys90 + His161 are UniProt-annotated active sites</td><td class="ok">Reproduces</td></tr>
+<tr><td>Conservation (S100B 22–38 entropy)</td><td>0.0199 nats</td><td>0.0198 nats from the thesis's own MEGA alignment — also identifies the unstated natural-log base</td><td class="ok">Reproduces</td></tr>
+<tr><td>Structural classification</td><td>CATH/SUPERFAMILY table</td><td>9/9 current assignments appear in the thesis table</td><td class="ok">Reproduces</td></tr>
+<tr><td>STRING GFAP–S100B score</td><td>0.925 (STRING v11.5)</td><td>0.897 on a fresh query — 0.028 database drift, conclusion unchanged</td><td class="mid">Drift, immaterial</td></tr>
+<tr><td>Model ranking</td><td>AlphaFold + I-TASSER best</td><td>AlphaFold-lineage models rank first on rescoring; I-TASSER sits mid-pack (reference-bias caveat: scoring against an AlphaFold reference favours AlphaFold-lineage models)</td><td class="mid">Half-supported</td></tr>
+<tr><td>GFAP burial / persistence inference</td><td>63.89% buried (PredictProtein classes)</td><td>0.23% buried by coordinate SASA (rSASA &lt; 0.25) on the AlphaFold monomer</td><td class="bad">Does not reproduce</td></tr>
+<tr><td>PTM pattern rows</td><td>12 thesis pattern rows (NetPhos-class counts 2/3/1)</td><td>22 UniProt-curated sites (13 experimental); only 2 of 12 rows supported by curated evidence at the same locus</td><td class="bad">Mostly unsupported</td></tr>
+<tr><td>Independent fold check (extension)</td><td>—</td><td>ESMFold TM 0.974 (UCHL-1) / 0.955 (S100B) / 0.481 (GFAP rod — genuinely uncertain geometry)</td><td class="mid">Extension</td></tr>
+</tbody></table></div>
+<p>The GFAP burial result is reformulated, not just refuted: sequence-prediction burial classes and monomer-coordinate SASA measure different things, and GFAP assembles into filaments — persistence is better explained by burial at filament-assembly interfaces than by monomer burial.</p></div>
+
+<h2>5 · Limitations</h2>
+<ul>
+<li>All coordinate quantities derive from predicted AlphaFold <em>monomers</em>; burial fractions are assembly-state dependent (S100B is a homodimer in vivo; GFAP assembles into filaments).</li>
+<li>Sequence-prediction vs model-geometry method mismatch is inherent and graded as such; DSSP-lite strand percentages are lower bounds.</li>
+<li>Thesis model coverage is GFAP-heavy (UCHL-1: 11 of 447 models), so per-protein ranking confidence differs.</li>
+<li>Scoring against an AlphaFold reference favours AlphaFold-lineage models.</li>
+<li>NetPhos-class PTM predictors were graded by evidence, not reimplemented; living databases drift, so results are dated snapshots.</li>
+</ul>
+
+<h2>6 · Code &amp; citation</h2>
+<div class="btnrow">
+  <a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis">Reanalysis code ↗</a>
+  <a class="btn" href="https://github.com/ECHOPI207/tbi-biomarker-structural-bioinformatics">Paper data &amp; analysis repo ↗</a>
+  <a class="btn" href="https://protein-pipeline-explorer.streamlit.app/">Live app ↗</a>
+  <a class="btn" href="../assets/pdf/P12_case_study.pdf">Case study PDF ↗</a>
+  <a class="btn" href="https://doi.org/10.5114/bta/202470">Paper DOI ↗</a>
+</div>
+<p class="small">Paper data &amp; analysis archive: <a href="https://doi.org/10.5281/zenodo.25212137" aria-label="Zenodo DOI for paper data and analysis archive"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25212137.svg" alt="DOI 10.5281/zenodo.25212137" loading="lazy" style="height:20px;vertical-align:middle"></a> <a href="https://doi.org/10.5281/zenodo.25212137">10.5281/zenodo.25212137</a> (v1.0.0; concept DOI <a href="https://doi.org/10.5281/zenodo.25212136">10.5281/zenodo.25212136</a>). Reanalysis code archive: <a href="https://doi.org/10.5281/zenodo.25213451" aria-label="Zenodo DOI for reanalysis code archive"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25213451.svg" alt="DOI 10.5281/zenodo.25213451" loading="lazy" style="height:20px;vertical-align:middle"></a> <a href="https://doi.org/10.5281/zenodo.25213451">10.5281/zenodo.25213451</a> (v1.0.1; concept DOI <a href="https://doi.org/10.5281/zenodo.25213450">10.5281/zenodo.25213450</a>).</p>
+</main>
+<footer>
+<p><strong>Sources.</strong> Paper: BioTechnologia 2025;106(2):123–150, DOI 10.5114/bta/202470. Reanalysis numbers: Project 12 case-study report and repository (36 tests; the PDF's earlier 26-test figure predates the extension/app test files). Structures: AlphaFold Database v6 monomer models AF-P14136-F1, AF-P04271-F1, AF-P09936-F1 (AlphaFold Monomer v2.0 pipeline, model created 2025-08-01), fetched from alphafold.ebi.ac.uk on 2026-12-14 and served locally from <code>case-studies/assets/</code>; colouring is pLDDT from the PDB B-factor column. Annotations verified 2026-12-14 via the UniProt REST API (rest.uniprot.org): GFAP P14136 Domain 69–377 “IF rod” (Head 1–72, Tail 378–432); S100B P04271 Domain 13–48 “EF-hand 1”, 49–84 “EF-hand 2”; UCHL1 P09936 Domain 2–221 “UCH catalytic”, Active site 90 “Nucleophile”, Active site 161 “Proton donor”. Asp176 is from the paper's catalytic-triad claim; UniProt does not annotate it as an active site. Viewer library: 3Dmol.js (3dmol.org).</p>
+<p><a href="../index.html#research">← Back to research</a></p>
+</footer>
+<script src="https://3dmol.org/build/3Dmol-min.js"></script>
+<script>
+(function(){
+var PROTEINS={
+ GFAP:{file:"assets/AF-P14136-F1-model_v6.pdb",label:"GFAP (P14136, 432 aa) — AlphaFold DB v6 monomer. Highlight: UniProt IF rod domain 69–377.",
+   ranges:[[69,377]],sticks:[]},
+ S100B:{file:"assets/AF-P04271-F1-model_v6.pdb",label:"S100B (P04271, 92 aa) — AlphaFold DB v6 monomer; homodimer in vivo. Highlight: UniProt EF-hand domains 13–48 and 49–84.",
+   ranges:[[13,48],[49,84]],sticks:[]},
+ UCHL1:{file:"assets/AF-P09936-F1-model_v6.pdb",label:"UCHL-1 (P09936, 223 aa) — AlphaFold DB v6 monomer. Highlight: catalytic triad Cys90/His161 (UniProt active sites) + Asp176 (paper).",
+   ranges:[],sticks:[90,161,176]}
+};
+var current="GFAP",highlightOn=false,viewer=null,cache={},loadAbort=null,loadSeq=0;
+function plddtColor(atom){var b=atom.b;return b>=90?"#0053d6":b>=70?"#65cbf3":b>=50?"#ffdb13":"#ff7d45";}
+function style(){
+  if(!viewer)return;
+  viewer.setStyle({},{cartoon:{colorfunc:plddtColor}});
+  if(highlightOn){
+    PROTEINS[current].ranges.forEach(function(r){
+      viewer.setStyle({resi:r[0]+"-"+r[1]},{cartoon:{color:"#2dd4bf"}});
+    });
+    PROTEINS[current].sticks.forEach(function(res){
+      viewer.addStyle({resi:res},{stick:{color:"#fb7185",radius:0.28},sphere:{color:"#fb7185",scale:0.32}});
+    });
+  }
+  viewer.render();
+}
+function load(key){
+  current=key;
+  var seq=++loadSeq;
+  if(loadAbort){loadAbort.abort();loadAbort=null;}
+  document.querySelectorAll(".prot").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.p===key?"true":"false");});
+  document.getElementById("viewer-note").textContent=PROTEINS[key].label;
+  if(!viewer)return;
+  function show(pdb){viewer.removeAllModels();viewer.addModel(pdb,"pdb");viewer.zoomTo();viewer.zoom(1.35);style();}
+  if(cache[key]){show(cache[key]);return;}
+  var controller=("AbortController" in window)?new AbortController():null;
+  loadAbort=controller;
+  fetch(PROTEINS[key].file,controller?{signal:controller.signal}:undefined)
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.text();})
+    .then(function(t){if(seq!==loadSeq)return;cache[key]=t;show(t);})
+    .catch(function(e){
+      if((e&&e.name==="AbortError")||seq!==loadSeq)return;
+      document.getElementById("viewer-note").textContent="Could not load the local PDB file ("+PROTEINS[key].file+"). Serve this page over HTTP rather than file:// — browsers block local file fetches.";
+    });
+}
+try{
+  if(typeof $3Dmol==="undefined")throw new Error("3Dmol missing");
+  viewer=$3Dmol.createViewer(document.getElementById("viewer"),{backgroundColor:"#0a0c12"});
+  var fb=document.getElementById("viewer-fallback");if(fb)fb.remove();
+}catch(e){
+  document.getElementById("viewer-fallback").textContent="3D viewer unavailable: the 3Dmol.js library or WebGL could not start in this browser. The static figure at the top shows the same AlphaFold models; PDB files are in case-studies/assets/.";
+}
+document.querySelectorAll(".prot").forEach(function(b){b.addEventListener("click",function(){load(b.dataset.p);});});
+document.getElementById("highlight").addEventListener("click",function(){
+  highlightOn=!highlightOn;this.setAttribute("aria-pressed",highlightOn?"true":"false");style();
+});
+load("GFAP");
+})();
+</script>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

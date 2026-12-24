@@ -365,8 +365,8 @@
   if (btn) btn.onclick = () => { mode = 1 - mode; userPicked = userPicked || cycle; label(); if (RM) frame(performance.now()); };
   cv.addEventListener('mousemove', e => { const r = cv.getBoundingClientRect(); mx = (e.clientX - r.left) / r.width - .5; });
   let hover = false; wrap.addEventListener('mouseenter', () => hover = true); wrap.addEventListener('mouseleave', () => hover = false);
-  new IntersectionObserver(es => es.forEach(e => visible = e.isIntersecting), { threshold: .05 }).observe(wrap);
-  document.addEventListener('visibilitychange', () => docVis = !document.hidden);
+  new IntersectionObserver(es => es.forEach(e => { visible = e.isIntersecting; syncLoop(); }), { threshold: .05 }).observe(wrap);
+  document.addEventListener('visibilitychange', () => { docVis = !document.hidden; syncLoop(); });
   if (window.ResizeObserver) new ResizeObserver(size).observe(cv); else addEventListener('resize', size);
 
   const t0 = performance.now();
@@ -374,13 +374,20 @@
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, W, H);
     VIZ[cur].draw(RM ? 3.3 : (now - t0) / 1000, mode);
   }
+  let rafId = null;
   function loop(now) {
-    requestAnimationFrame(loop);
-    if (!visible || !docVis) return;
+    rafId = null;
+    if (!visible || !docVis) return; /* truly stopped: syncLoop restarts */
+    rafId = requestAnimationFrame(loop);
     if (cycle && !userPicked && !hover && mode === 0 && now - lastSwitch > 8000) show(ORDER[(ORDER.indexOf(cur) + 1) % 3]);
     frame(now);
   }
+  function syncLoop() {
+    if (RM) return;
+    if (visible && docVis) { if (rafId === null) rafId = requestAnimationFrame(loop); }
+    else if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; }
+  }
   label(); size();
   if (RM) { frame(performance.now()); if (document.fonts) document.fonts.ready.then(() => frame(performance.now())); }
-  else requestAnimationFrame(loop);
+  else syncLoop();
 })();

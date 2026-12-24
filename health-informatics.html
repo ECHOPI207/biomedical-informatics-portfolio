@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Health Administration &amp; Informatics — Mohamed Mostafa</title>
-<meta name="description" content="Health Administration &amp; Informatics profile of Mohamed Mostafa: hospital KPI dashboards with auditable definitions, adjusted readmission analytics, calibrated risk prediction with fairness audits, clinical databases, FHIR/HL7/OMOP interoperability and operations quality intelligence. 241 automated tests across the portfolio; synthetic and modelled data labelled at point of presentation.">
+<meta name="description" content="Health Administration &amp; Informatics profile of Mohamed Mostafa: hospital KPI dashboards with auditable definitions, adjusted readmission analytics, calibrated risk prediction with fairness audits, clinical databases, FHIR/HL7/OMOP interoperability and operations quality intelligence. 386 automated tests across the portfolio; synthetic and modelled data labelled at point of presentation.">
 <link rel="canonical" href="https://echopi207.github.io/biomedical-informatics-portfolio/health-informatics.html">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Health Administration &amp; Informatics — Mohamed Mostafa">
-<meta property="og:description" content="Health Administration &amp; Informatics profile of Mohamed Mostafa: hospital KPI dashboards with auditable definitions, adjusted readmission analytics, calibrated risk prediction with fairness audits, clinical databases, FHIR/HL7/OMOP interoperability and operations quality intelligence. 241 automated tests across the portfolio; synthetic and modelled data labelled at point of presentation.">
+<meta property="og:description" content="Health Administration &amp; Informatics profile of Mohamed Mostafa: hospital KPI dashboards with auditable definitions, adjusted readmission analytics, calibrated risk prediction with fairness audits, clinical databases, FHIR/HL7/OMOP interoperability and operations quality intelligence. 386 automated tests across the portfolio; synthetic and modelled data labelled at point of presentation.">
 <meta property="og:image" content="https://echopi207.github.io/biomedical-informatics-portfolio/assets/img/og-card.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://echopi207.github.io/biomedical-informatics-portfolio/health-informatics.html">
@@ -160,7 +160,7 @@ footer{border-top:1px solid var(--line);padding:26px 6vw;color:var(--mut);displa
 .reveal.in{opacity:1;transform:none}
 #burger{display:none}
 @media(max-width:920px){.hero{grid-template-columns:1fr}.hero.compact #helixwrap,#helixwrap{height:420px}.about{grid-template-columns:1fr}.tl{grid-template-columns:80px 20px 1fr}.skills2{grid-template-columns:1fr}.pathways{grid-template-columns:1fr}.jgrid{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr}
-nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(7,5,16,.97);padding:14px 30px 20px;border-bottom:1px solid rgba(139,92,246,.25)}
+nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#070510;padding:14px 30px 20px;border-bottom:1px solid rgba(139,92,246,.25)}
 nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #burger{display:block;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:19px;padding:5px 12px;cursor:pointer}}
 @media(max-width:640px){.hstats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}section{padding:70px 5vw}.trybanner{padding:22px}.trybanner .cta{width:100%;text-align:center}.farrow{display:none}}
@@ -220,12 +220,110 @@ nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #helixwrap[data-cur=da] .vtabs button[aria-selected=true]{background:linear-gradient(135deg,#b8902c,var(--gold));color:#241a02}
 .vtabs+.helixcap{top:62px}
 @media(max-width:480px){.vtabs button{padding:6px 9px;font-size:10.5px}.vtabs{top:12px}.vtabs+.helixcap{top:54px}}
+
+/* ---- Phase 1/2 additions ---- */
+.thumb{background:#0D1017}.thumb img,.frame img{background:transparent;padding:0;cursor:zoom-in}
+.frame{background:#0D1017}
+.badge.data{background:rgba(45,212,191,.10);color:var(--teal);border:1px solid rgba(45,212,191,.55)}
+.card,.pathcard,.flag-card{position:relative}
+.card::after,.pathcard::after,.flag-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--x,50%) var(--y,50%),rgba(139,92,246,.16),transparent 65%)}
+.card:hover::after,.pathcard:hover::after,.flag-card:hover::after{opacity:1}
+.cvdrop{position:relative;display:inline-block}
+.cvdrop-btn{cursor:pointer;font:inherit}
+nav .links .cvdrop-btn{background:none;border:1px solid rgba(139,92,246,.55);color:var(--ink);margin-left:15px;font-size:11px;letter-spacing:.11em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.cvmenu{position:absolute;top:calc(100% + 10px);right:0;min-width:310px;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;box-shadow:0 24px 60px rgba(0,0,0,.55);z-index:80}
+.cvmenu[hidden]{display:none}
+.cvmenu a{display:block;color:var(--ink);text-decoration:none;padding:12px 14px;border-radius:9px;font-size:16.5px;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.cvmenu a:hover,.cvmenu a:focus-visible{background:rgba(94,23,235,.25);color:#fff}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.hero-ctas .cta.ghost{margin-left:0}
+.iconlinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.iconlinks a{display:inline-flex;align-items:center;gap:7px;color:var(--mut);text-decoration:none;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600}
+.iconlinks a:hover{color:#fff;border-color:var(--teal)}
+.iconlinks svg{width:15px;height:15px;fill:currentColor;flex:none}
+.flag-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.flag-card{background:#0D1017;border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
+.flag-card:hover{transform:translateY(-5px);border-color:rgba(139,92,246,.65)}
+.flag-card .thumb img{height:230px}
+.flag-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.flag-no{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--vio2);font-size:12px;letter-spacing:.24em}
+.flag-card h3{font-size:22px;line-height:1.3;margin:8px 0 4px}
+.flag-result{color:#e6e0ff;line-height:1.65;margin-top:10px;font-size:15px}
+.flag-motif{height:230px;display:flex;align-items:center;justify-content:center;background:radial-gradient(420px 220px at 50% 45%,rgba(94,23,235,.28),transparent 70%),#0D1017;border-bottom:1px solid rgba(255,255,255,.08)}
+.flag-motif svg{width:86%;max-width:430px;height:auto}
+.idx-filters button{margin:0 8px 18px 0;padding:9px 18px;border-radius:999px;border:1px solid var(--vio2);background:transparent;color:var(--vio2);cursor:pointer;font-family:inherit;font-weight:600}
+.idx-filters button.on{background:var(--vio);color:#fff;border-color:var(--vio)}
+.idx-table td a{color:var(--teal);white-space:nowrap}
+details.allcards{margin-top:30px;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:6px 18px 18px;background:rgba(13,16,23,.55)}
+details.allcards>summary{cursor:pointer;font-weight:700;font-size:17px;padding:16px 2px;color:#fff}
+.rtimeline{margin-top:44px;border-top:1px solid var(--line);padding-top:30px}
+.rt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+.rt-item{background:#0D1017;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px;position:relative}
+.rt-item::before{content:"";position:absolute;top:-1px;left:20px;width:34px;height:3px;background:linear-gradient(90deg,var(--vio2),var(--teal));border-radius:99px}
+.rt-yr{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--teal);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.rt-item h3{font-size:17px;line-height:1.35;margin:9px 0 7px}
+.rt-item p{color:var(--mut);font-size:14px;line-height:1.6}
+.lightbox{position:fixed;inset:0;z-index:120;background:rgba(4,3,10,.92);display:flex;align-items:center;justify-content:center;padding:28px}
+.lightbox[hidden]{display:none}
+.lightbox figure{max-width:min(1100px,96vw);max-height:92vh;text-align:center}
+.lightbox img{max-width:100%;max-height:84vh;object-fit:contain;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px}
+.lightbox figcaption{color:var(--mut);margin-top:12px;font-size:14px}
+.lb-close{position:absolute;top:18px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:#0D1017;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:920px){.flag-grid{grid-template-columns:1fr}.rt-grid{grid-template-columns:1fr 1fr}
+nav .links .cvdrop{margin:9px 0}nav .links .cvdrop-btn{margin-left:0;font-size:13px}
+.cvmenu{position:static;box-shadow:none;margin-top:8px}}
+@media(max-width:560px){.rt-grid{grid-template-columns:1fr}.hero-ctas .cta{width:100%;text-align:center}.hero-ctas .cvdrop{width:100%}.hero-ctas .cvdrop-btn{width:100%}}
+@media (prefers-reduced-motion: reduce){.card::after,.pathcard::after,.flag-card::after{display:none}}
+
+/* ---- Phase 2: global navbar (all pages) ---- */
+section[id],article[id]{scroll-margin-top:96px}
+nav.gnav{position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;column-gap:18px;padding:12px 26px;background:rgba(6,7,11,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(139,92,246,.22)}
+nav.gnav .logo{font-size:18px;justify-self:start}
+nav.gnav .links{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:nowrap}
+nav.gnav .links>a,nav.gnav .navdrop-btn{display:inline-flex;align-items:center;height:44px;padding:0 16px;margin:0;border:0;border-radius:999px;background:none;color:var(--ink);font:600 13.5px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;opacity:.88;cursor:pointer;white-space:nowrap;transition:background .2s,opacity .2s,color .2s}
+nav.gnav .links>a:hover,nav.gnav .navdrop-btn:hover,nav.gnav .navdrop-btn[aria-expanded="true"]{opacity:1;color:#fff;background:rgba(139,92,246,.22)}
+nav.gnav .links>a.active{opacity:1;color:var(--teal);background:rgba(45,212,191,.13);border-bottom:0}
+nav.gnav .nav-actions{justify-self:end;display:flex;align-items:center;gap:10px}
+nav.gnav .cvdrop-btn{display:inline-flex;align-items:center;height:44px;padding:0 22px;margin:0;border:1px solid #a78bfa;border-radius:999px;background:linear-gradient(135deg,var(--vio),var(--vio2));color:#fff;font:700 13.5px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 28px rgba(94,23,235,.45);white-space:nowrap}
+nav.gnav .cvdrop-btn:hover{filter:brightness(1.14)}
+nav.gnav .navmenu{left:50%;right:auto;transform:translateX(-50%)}
+nav.gnav .navmenu a.active{color:var(--teal);background:rgba(45,212,191,.12)}
+nav.gnav #burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:1px solid rgba(139,92,246,.5);border-radius:12px;color:var(--ink);font-size:20px;cursor:pointer}
+button.cta{font:inherit;cursor:pointer}
+.copy-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:1080px){
+nav.gnav{grid-template-columns:1fr auto;padding:10px 18px}
+nav.gnav #burger{display:inline-flex}
+nav.gnav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#06070B;padding:12px 18px 18px;border-bottom:1px solid rgba(139,92,246,.3);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+nav.gnav .links.open{display:flex}
+nav.gnav .links>a,nav.gnav .navdrop-btn{height:48px;font-size:15.5px;padding:0 16px;margin:0;width:100%;justify-content:flex-start}
+nav.gnav .navdrop{display:block;width:100%}
+nav.gnav .navmenu{position:static;transform:none;box-shadow:none;margin:4px 0 8px;width:100%}
+nav.gnav .navmenu a{height:48px;display:flex;align-items:center;font-size:15.5px}
+nav.gnav .cvmenu a{height:48px;display:flex;align-items:center;font-size:15.5px}
+}
+
+/* Tracks active state + very small screens */
+nav.gnav .navdrop-btn.active{opacity:1;color:var(--teal);background:rgba(45,212,191,.13)}
+@media(max-width:480px){
+nav.gnav{padding:10px 12px;column-gap:10px}
+nav.gnav .logo{font-size:15px;white-space:nowrap}
+nav.gnav .nav-actions{gap:8px}
+nav.gnav .cvdrop-btn{height:40px;padding:0 14px;font-size:12.5px}
+nav.gnav #burger{width:40px;height:40px;font-size:18px}
+}
+.navdrop{position:relative;display:inline-block}
+.navmenu{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);min-width:240px;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;box-shadow:0 24px 60px rgba(0,0,0,.55);z-index:80}
+.navmenu[hidden]{display:none!important}
+.navmenu a{display:block;color:var(--ink);text-decoration:none;padding:12px 14px;border-radius:9px;font-size:16.5px;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.navmenu a:hover,.navmenu a:focus-visible{background:rgba(94,23,235,.25);color:#fff}
+@media(max-width:1080px){nav.gnav .navmenu{position:static;transform:none;box-shadow:none;margin:4px 0 8px;width:100%}}
+nav.gnav .navmenu a,nav.gnav .cvmenu a{font-size:17.5px!important;padding:13px 15px}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}#boot{display:none}</style></noscript>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
-<div id="boot"><div class="term" id="term"></div></div>
-<nav><div class="logo"><a href="index.html">M. MOSTAFA<span>.</span></a></div><button id="burger" type="button" aria-label="Menu">☰</button><div class="links" id="navlinks"><a href="index.html">Home</a><a href="#about">About Me</a><a href="health-informatics.html" class="active" aria-current="page">Health Informatics</a><a href="bioinformatics.html">Bioinformatics</a><a href="data-analyst.html">Data Analyst</a><a href="#research">Research &amp; Publications</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#education">Education &amp; Experience</a><a href="#contact">Contact</a></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
+<nav class="gnav" aria-label="Primary"><div class="logo"><a href="index.html" aria-label="Mohamed Mostafa — home">M. MOSTAFA<span>.</span></a></div><div class="links" id="navlinks"><a href="#projects">Work</a><a href="#research">Research</a><span class="navdrop"><button type="button" class="navdrop-btn active" aria-expanded="false" aria-haspopup="true" aria-controls="tracks-menu">Tracks ▾</button><span class="navmenu" id="tracks-menu" role="menu" hidden><a role="menuitem" href="health-informatics.html" class="active" aria-current="page">Health Informatics</a><a role="menuitem" href="bioinformatics.html">Bioinformatics</a></span></span><a href="#about">About</a><a href="#contact">Contact</a></div><div class="nav-actions"><span class="cvdrop"><button type="button" class="cvdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="cv-menu">CV ▾</button><span class="cvmenu" id="cv-menu" role="menu" hidden><a role="menuitem" href="assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF)</a><a role="menuitem" href="assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf">Bioinformatics CV (PDF)</a></span></span><button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
 <div class="kicker">Mohamed Mostafa · Health Informatics | Bioinformatics | Biomedical Data Science</div>
 <h1>Health Administration<br>&amp; Informatics<span class="thin">hospital data, made accountable</span></h1>
 <p class="lead">Healthcare information systems and hospital data analytics: KPI dashboards whose every measure
@@ -244,7 +342,6 @@ Synthetic, simulated and modelled inputs are labelled on every card where their 
 <div class="hstat"><div class="n">96.6%</div><div class="l">FHIR R4 Observations valid</div><div class="l sub">2,415 / 2,500; the 85 failures itemised by cause</div></div>
 </div>
 </div></header>
-<div class="marquee"><div id="mq"></div></div>
 <section id="projects"><div class="shead"><div class="sno">01 — PROJECTS · HEALTH INFORMATICS</div>
 <h2>Hospital systems,<br><em>measured honestly</em></h2>
 <p class="ssub">Projects 01–08 lead this profile, followed by the bridge project (09) read through its FHIR
@@ -254,7 +351,7 @@ the same project keeps the same number on every page and in every case study.</p
 <a class="cardlink" href="assets/pdf/P10_case_study.pdf" aria-label="Hospital KPI Dashboard case study"><div class="thumb"><img src="assets/img/P10.webp" alt="Hospital KPI Dashboard" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 01</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P10_case_study.pdf">Hospital KPI Dashboard</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Mixed</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Synthetic + Modelled</span></div>
 <p class="obj"><span>Objective</span>Build a working hospital KPI dashboard in which every KPI has a written, auditable definition enforced by the dimensional model.</p>
 <p class="obj"><span>Problem</span>Most hospital dashboards compute length of stay over all encounters, readmission rates with no index-stay definition, and coverage rates whose denominator nobody can state — precise-looking numbers that mean little.</p>
 <p class="obj"><span>Dataset &amp; origin</span>Synthea synthetic export, 2010–2019 reporting window (29,561 encounters, 1,052 patients, 1,001 organizations); separate 100,000-admission dataset for the capacity layer. No real patients.</p>
@@ -267,7 +364,7 @@ the same project keeps the same number on every page and in every case study.</p
 <a class="cardlink" href="assets/pdf/P9_case_study.pdf" aria-label="Diabetes Readmission Analytics case study"><div class="thumb"><img src="assets/img/P9.webp" alt="Diabetes Readmission Analytics" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 02</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P9_case_study.pdf">Diabetes Readmission Analytics</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Public dataset</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Real Public Data</span></div>
 <p class="obj"><span>Objective</span>Estimate adjusted associations between discharge-time characteristics and 30-day readmission, and convert them into a simple, defensible follow-up rule.</p>
 <p class="obj"><span>Problem</span>Readmission analytics usually ends with a list of significant predictors no ward can act on; the operational question is which two discharge-time fields identify the patients a follow-up team should call first.</p>
 <p class="obj"><span>Dataset &amp; origin</span>UCI diabetes dataset (130 US hospitals, 1999–2008): 101,766 encounters → 99,340 eligible after excluding 2,423 expired/hospice discharges and 3 invalid-gender records.</p>
@@ -276,11 +373,11 @@ the same project keeps the same number on every page and in every case study.</p
 <p class="obj lim"><span>Limitations</span>US 1999–2008 ICD-9 data — effect sizes may not transfer to a current hospital; association is not causation; discharge destination is partly a severity proxy with possible residual confounding; no medication-effect claims.</p>
 
 <div class="tools" aria-label="Tools"><i>Python</i><i>multivariable logistic regression</i><i>adjusted odds ratios</i><i>cohort-flow audit</i></div>
-<div class="btnrow"><a class="btn" href="assets/pdf/P9_case_study.pdf">Case study PDF ↗</a><a class="btn" href="https://github.com/ECHOPI207/diabetes-readmission-analytics">Code ↗</a></div></div></article><article class="card reveal" id="project-03" data-pathway="A">
+<div class="btnrow"><a class="btn" href="assets/pdf/P9_case_study.pdf">Case study PDF ↗</a><a class="btn" href="https://github.com/ECHOPI207/readmission-prediction-audit">Code ↗</a></div></div></article><article class="card reveal" id="project-03" data-pathway="A">
 <a class="cardlink" href="assets/pdf/P2_case_study.pdf" aria-label="Readmission Prediction &amp; Audit case study"><div class="thumb"><img src="assets/img/P2.webp" alt="Readmission Prediction &amp; Audit" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 03</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P2_case_study.pdf">Readmission Prediction &amp; Audit</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Public dataset</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Real Public Data</span></div>
 <p class="obj"><span>Objective</span>Build a leakage-free readmission risk model and audit it for calibration, operational capacity capture and subgroup fairness.</p>
 <p class="obj"><span>Problem</span>A model reported only by AUROC — with no statement of calibration, capacity capture, or for whom it works worst — is not ready for a hospital, whatever its discrimination.</p>
 <p class="obj"><span>Dataset &amp; origin</span>UCI diabetes encounters with the same audited cohort rules as Project 02 (expired/hospice excluded); patient-level train/test split so no patient appears on both sides.</p>
@@ -293,10 +390,10 @@ the same project keeps the same number on every page and in every case study.</p
 <a class="cardlink" href="assets/pdf/P7_case_study.pdf" aria-label="Clinical Database &amp; SQL Analytics case study"><div class="thumb"><img src="assets/img/P7.webp" alt="Clinical Database &amp; SQL Analytics" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 04</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P7_case_study.pdf">Clinical Database &amp; SQL Analytics</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Synthetic data</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Synthetic / Simulated</span></div>
 <p class="obj"><span>Objective</span>Build a constraint-enforced clinical database with audited ETL, explicit terminology handling and independently verified analytics.</p>
 <p class="obj"><span>Problem</span>Every hospital analytics project stands or falls on the database beneath it; terminology silently relabelled or counts computed one way only cannot be trusted.</p>
-<p class="obj"><span>Dataset &amp; origin</span>Synthea synthetic export loaded as 1,171 patients, 53,346 encounters and 299,255 LOINC-coded observations (442 exact duplicates rejected at load), with 8,376 conditions, 42,984 medications and 34,981 procedures.</p>
+<p class="obj"><span>Dataset &amp; origin</span>Synthea synthetic export loaded as 1,171 patients, 53,346 encounters and 299,255 coded observations, 268,891 of them LOINC and the remaining 30,364 SNOMED CT or Synthea-local (442 exact duplicates rejected at load), with 8,376 conditions, 42,984 medications and 34,981 procedures.</p>
 <p class="dlabel">Data label: Synthea synthetic cohort — labelled</p>
 <p class="obj result"><span>Headline result</span>SQL ↔ Python cross-check exact: 1,102 index stays and 373 readmissions from both engines; 15 analytical queries with committed results; measured index optimization.</p>
 <p class="obj lim"><span>Limitations</span>Synthea volumes and code distributions demonstrate method; clinical conclusions require real data. SQLite fits this demonstration scale; a PostgreSQL port is not claimed as done. Synthea-local codes (DALY/QALY/QOLS) are marked non-standard.</p>
@@ -306,7 +403,7 @@ the same project keeps the same number on every page and in every case study.</p
 <a class="cardlink" href="assets/pdf/P8_case_study.pdf" aria-label="FHIR R4 Data Pipeline case study"><div class="thumb"><img src="assets/img/P8.webp" alt="FHIR R4 Data Pipeline" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 05</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P8_case_study.pdf">FHIR R4 Data Pipeline</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Mixed</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Synthetic + Simulated</span></div>
 <p class="obj"><span>Objective</span>Build an end-to-end FHIR R4 pipeline that validates inbound resources with an error taxonomy, produces harmonized analysis-ready vitals, and emits verified clinical alarms.</p>
 <p class="obj"><span>Problem</span>FHIR data in the wild contains invalid datetimes, missing statuses, mixed units and impossible vital-sign combinations; pipelines that silently drop or coerce these produce clean-looking, wrong analytics.</p>
 <p class="obj"><span>Dataset &amp; origin</span>Dated snapshot (2026-12-02) of 3,591 resources from the public HAPI FHIR R4 test server (Patients and Observations for five LOINC vital-sign codes), plus a simulated ICU heart-rate stream (seed 42) for the alarm round-trip.</p>
@@ -319,7 +416,7 @@ the same project keeps the same number on every page and in every case study.</p
 <a class="cardlink" href="assets/pdf/P6_case_study.pdf" aria-label="Operations &amp; Quality Intelligence case study"><div class="thumb"><img src="assets/img/P6.webp" alt="Operations &amp; Quality Intelligence" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 06</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P6_case_study.pdf">Operations &amp; Quality Intelligence</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Mixed</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Synthetic + Modelled</span></div>
 <p class="obj"><span>Objective</span>Determine whether any department&#x27;s outcomes differ beyond chance, whether the system is stable over time, and what bed capacity a +20% demand scenario requires.</p>
 <p class="obj"><span>Problem</span>Quality dashboards that rank departments by raw rates punish small units for noise and excuse large ones by volume; league tables convert chance into reputations.</p>
 <p class="obj"><span>Dataset &amp; origin</span>100,000 admissions across 10 departments (analytical dataset; department labels and volumes demonstrate method), shared by the funnel-plot, SPC and capacity analyses.</p>
@@ -332,12 +429,12 @@ the same project keeps the same number on every page and in every case study.</p
 <a class="cardlink" href="assets/pdf/P11_case_study.pdf" aria-label="Clinical NLP: De-identification &amp; Extraction case study"><div class="thumb"><img src="assets/img/P11.webp" alt="Clinical NLP: De-identification &amp; Extraction" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 07</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P11_case_study.pdf">Clinical NLP: De-identification &amp; Extraction</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Public dataset</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Public Transcriptions + Seeded Synthetic PHI</span></div>
 <p class="obj"><span>Objective</span>De-identify clinical notes with per-category measured performance, then extract medications (terminology-validated) and problems (negation-aware) as structured data.</p>
 <p class="obj"><span>Problem</span>Clinical notes cannot be shared or mined until identifiers are removed, and de-identification that reports only an overall score hides exactly the failures that matter — a single leaked name is a privacy incident.</p>
 <p class="obj"><span>Dataset &amp; origin</span>4,966 public MTSamples medical transcriptions across specialties, with seeded ground truth for per-category scoring.</p>
 <p class="dlabel">Data label: 4,966 public MTSamples transcriptions — public dataset, not hospital records</p>
-<p class="obj result"><span>Headline result</span>De-identification F1 0.917 overall with the weak spot named (NAME precision 0.490); 8,427 medication mentions with 250 RxNorm-validated drugs; 44,643 problem mentions with 22.5% correctly negated.</p>
+<p class="obj result"><span>Headline result</span>De-identification F1 0.968 against PHI the repository injects itself, from the same lists the detector matches on, so recall near 1.000 is what that design produces rather than a measure of real-world performance; LOCATION recall 0.884 is the honest ceiling. On the notes as published the detector fires 29.8 times per 100, part Safe Harbor identifiers the corpus kept, part lexicon over-fire. 8,427 medication mentions with 250 RxNorm-validated drugs; 44,643 problem mentions with 22.5% correctly negated.</p>
 <p class="obj lim"><span>Limitations</span>Name de-identification needs a stronger recognizer before unsupervised use; MTSamples transcriptions differ from EHR-native text; seeded ground truth may not match naturally occurring identifier recall; RxNorm validation covers drug identity, not dose/frequency parsing.</p>
 
 <div class="tools" aria-label="Tools"><i>Python</i><i>pattern + lexicon recognizers</i><i>RxNorm validation</i><i>NegEx-style negation detection</i></div>
@@ -345,34 +442,34 @@ the same project keeps the same number on every page and in every case study.</p
 <a class="cardlink" href="assets/pdf/P3_case_study.pdf" aria-label="HL7 → FHIR → OMOP Interoperability Engine case study"><div class="thumb"><img src="assets/img/P3.webp" alt="HL7 → FHIR → OMOP Interoperability Engine" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 08</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P3_case_study.pdf">HL7 → FHIR → OMOP Interoperability Engine</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Simulated data</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Synthetic / Simulated</span></div>
 <p class="obj"><span>Objective</span>Transform an HL7 v2 feed into FHIR R4 and OMOP CDM with exact stage-to-stage reconciliation, measured concept coverage and a passing data-quality suite.</p>
 <p class="obj"><span>Problem</span>Hospitals run on HL7 v2, exchange on FHIR and research on OMOP; integration work must speak all three and prove that what came out accounts for everything that went in.</p>
 <p class="obj"><span>Dataset &amp; origin</span>Constructed HL7 v2 ADT/ORU test feed of 773 messages, including duplicates and malformed messages for the accounting test.</p>
 <p class="dlabel">Data label: Constructed 773-message HL7 test corpus — labelled (not a live hospital interface)</p>
-<p class="obj result"><span>Headline result</span>773 messages exactly accounted for (763 processed + 8 duplicates + 2 rejected); OMOP output 203 persons / 200 visits / 926 measurements / 200 conditions; 99.24% measurement concept coverage; 11/11 data-quality checks pass.</p>
-<p class="obj lim"><span>Limitations</span>The feed covers ADT/ORU types; other message variants and Z-segments would need mapping extension. Drug and procedure concept coverage is thinner than the measurement domain. Production volume and malformed-message rates will differ from the test corpus.</p>
+<p class="obj result"><span>Headline result</span>773 messages exactly accounted for (763 processed + 8 duplicates + 2 rejected); FHIR 203 patients / 200 encounters / 926 observations / 200 conditions, 0 errors in the official HL7 FHIR Validator across all 203 patients' bundles; OMOP loads 201 persons / 198 visits / 916 measurements / 198 conditions (2 persons without a birth year, required in CDM v5.4, are excluded and counted); 99.24% measurement concept coverage; 11/11 data-quality checks pass. Loaded into PostgreSQL with the OHDSI DDL and the real Athena vocabulary, every condition maps to a standard SNOMED concept and OHDSI DQD passes 2,331 of 2,340 checks (99.62%), with 0 conformance and 0 plausibility failures. On an independent Synthea feed (111 patients, 511 encounters, 9,720 lab results) the engine loads every message, reconciles exactly and validates with 0 errors.</p>
+<p class="obj lim"><span>Limitations</span>The feed is synthetic and covers ADT/ORU types; Z-segments would need mapping extension. It carries no drugs or procedures, so those OMOP domains stay empty. The 10 validator warnings are the feed's deliberate edge cases (unknown lab code, missing units). Production volume and malformed-message rates will differ from the test corpus.</p>
 
-<div class="tools" aria-label="Tools"><i>Python</i><i>HL7 v2 parsing</i><i>FHIR R4</i><i>OMOP CDM</i><i>LOINC → OMOP standard concept mapping</i><i>data-quality checks</i></div>
+<div class="tools" aria-label="Tools"><i>Python</i><i>HL7 v2 parsing</i><i>FHIR R4</i><i>OMOP CDM</i><i>LOINC → OMOP standard concept mapping</i><i>PostgreSQL</i><i>OHDSI DQD</i><i>MLLP / ACK</i><i>Synthea</i><i>data-quality checks</i></div>
 <div class="btnrow"><a class="btn" href="assets/pdf/P3_case_study.pdf">Case study PDF ↗</a><a class="btn" href="https://github.com/ECHOPI207/hl7-fhir-omop-engine">Code ↗</a></div></div></article><article class="card reveal" id="project-09" data-pathway="bridge">
 <a class="cardlink" href="assets/pdf/P1_case_study.pdf" aria-label="Clinical Genomics FHIR Pipeline case study"><div class="thumb"><img src="assets/img/P1.webp" alt="Clinical Genomics FHIR Pipeline" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 09</span><span class="lay2">Bridge · both pathways</span></div>
 <h3><a class="tlink" href="assets/pdf/P1_case_study.pdf">Clinical Genomics FHIR Pipeline</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Public dataset</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Real Public Variants + Demo Patient</span></div>
 <p class="obj"><span>Objective</span>Convert a VCF of real ClinVar variants into a validated FHIR Genomics bundle and a clinician-ready report with illustrative decision-support alerts for a demonstration patient.</p>
 <p class="obj"><span>Problem</span>Genomic results fail patients when they arrive as raw variant tables; between the VCF and the clinician sit annotation, significance classification and decision support — the last mile most pipelines skip.</p>
 <p class="obj"><span>Dataset &amp; origin</span>Demo-patient VCF built from 21 real ClinVar variants (dated snapshot 2026-12-02) spanning consequence classes from frameshift to 3′ UTR.</p>
 <p class="dlabel">Data label: Real ClinVar variants (dated snapshot) in a demo-patient VCF; live Ensembl VEP annotation</p>
-<p class="obj result"><span>Headline result</span>21/21 variants VEP-annotated; validated FHIR Genomics bundle (14 resources); 3 illustrative clinical decision-support alerts generated for a demonstration patient (BRCA1 ×2, TP53 Li-Fraumeni pathway); not intended for clinical decision-making.</p>
-<p class="obj lim"><span>Limitations</span>A 21-variant demo panel exercises production-shaped mechanics, not diagnostic-assay breadth; the alerts are illustrative, generated for a demonstration patient, and not intended for clinical decision-making; live VEP annotation may drift as Ensembl updates (dated snapshot pins reproducibility); CDS rules cover the panel&#x27;s actionable genes and production use would need clinical governance; full Genomics Reporting IG profile validation is future work.</p>
+<p class="obj result"><span>Headline result</span>21/21 variants VEP-annotated; FHIR R4 bundle on the HL7 Genomics Reporting IG STU3 profiles (23 resources, including a CYP2C19 Genotype Observation), 0 errors and 46 warnings in the official HL7 FHIR Validator; VCF input with QC gates and a Provenance record; 3 illustrative high-priority alerts for a demonstration patient (BRCA1 ×2, TP53 Li-Fraumeni pathway); CYP2C19 *2, *3 and *17 called from the VCF (demo patient *1/*2) feed a CDS Hooks service that applies the CPIC 2022 clopidogrel guideline at order signing, with JWT client authentication; not intended for clinical decision-making.</p>
+<p class="obj lim"><span>Limitations</span>A 21-variant demo panel exercises production-shaped mechanics, not diagnostic-assay breadth; the alerts are illustrative, generated for a demonstration patient, and not intended for clinical decision-making; live VEP annotation may drift as Ensembl updates (dated snapshot pins reproducibility); CDS rules cover the panel&#x27;s actionable genes and production use would need clinical governance; the CYP2C19 caller reads only *2, *3 and *17, unphased and without copy-number calling, and the CDS Hooks rules cover the CPIC ACS/PCI recommendation only.</p>
 <div class="emph"><b>Health informatics emphasis</b>FHIR interoperability and clinical decision support: genomic results delivered into the EHR as a validated FHIR Genomics bundle with illustrative CDS alerts for a demonstration patient (not intended for clinical decision-making).</div>
-<div class="tools" aria-label="Tools"><i>Python</i><i>Ensembl VEP (REST)</i><i>ClinVar</i><i>FHIR R4 Genomics Reporting</i><i>clinical decision-support rules</i></div>
+<div class="tools" aria-label="Tools"><i>Python</i><i>Ensembl VEP (REST)</i><i>ClinVar</i><i>FHIR R4 Genomics Reporting</i><i>official HL7 FHIR Validator</i><i>CDS Hooks</i><i>pharmacogenomics (CPIC)</i><i>JWT auth</i><i>clinical decision-support rules</i></div>
 <div class="btnrow"><a class="btn" href="assets/pdf/P1_case_study.pdf">Case study PDF ↗</a><a class="btn" href="https://github.com/ECHOPI207/clinical-genomics-fhir-pipeline">Code ↗</a></div></div></article></div>
 <h3 class="subh">Adjacent platform work</h3>
 <div class="grid">
 <article class="card reveal"><a class="cardlink" href="https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform"><div class="thumb"><img src="assets/img/G1.webp" alt="NutriAware" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="lay2">Adjacent · Health platform</span></div><h3><a class="tlink" href="https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform">NutriAware — Malnutrition Intelligence Platform</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Software Platform · No Clinical Dataset</span></div>
 <p class="obj"><span>Summary</span>Health platform for malnutrition risk assessment and monitoring: AI risk assessment, doctor–patient consultation and a knowledge base, with role-based access for patients, doctors, nutritionists and admins.</p><p class="obj lim"><span>Notes</span>CI deploys; methodology and research protocol included in the repository.</p>
 <div class="tools"><i>React</i><i>TypeScript</i><i>Firebase</i></div>
 <div class="btnrow"><a class="btn" href="https://github.com/ECHOPI207/NutriAware-Malnutrition-Intelligence-Platform">View on GitHub ↗</a></div></div></article>
@@ -386,15 +483,15 @@ the same project keeps the same number on every page and in every case study.</p
 <p class="ssub">Each skill links to the project card that implements it. Power BI is stated precisely: star
 schema plus a DAX measure set (20 KPI measures), implemented and verified in Python/Streamlit, with the DAX
 written for Power BI Desktop but not executed there — no shipped Power BI report file is claimed.</p></div>
-<div class="skillgroup reveal"><h3>Hospital data &amp; KPI analytics</h3><div class="skillrow"><div class="sk">KPI definition and dashboard engineering (Streamlit)</div><div class="proof">Proven by: <a href="#project-01">Project 01</a></div></div><div class="skillrow"><div class="sk">Dimensional modelling / star schemas</div><div class="proof">Proven by: <a href="#project-01">Project 01</a><a href="#project-04">Project 04</a></div></div><div class="skillrow"><div class="sk">Power BI data modelling — star schema + DAX measure set (20 KPI measures), implemented and verified in Python/Streamlit; DAX written for Power BI Desktop, not executed there</div><div class="proof">Proven by: <a href="#project-01">Project 01</a></div></div><div class="skillrow"><div class="sk">SQL database design and analytical querying</div><div class="proof">Proven by: <a href="#project-04">Project 04</a></div></div><div class="skillrow"><div class="sk">Data-quality frameworks and load auditing</div><div class="proof">Proven by: <a href="#project-04">Project 04</a><a href="#project-05">Project 05</a><a href="#project-08">Project 08</a></div></div></div><div class="skillgroup reveal"><h3>Interoperability</h3><div class="skillrow"><div class="sk">HL7 v2 parsing and reconciliation</div><div class="proof">Proven by: <a href="#project-08">Project 08</a></div></div><div class="skillrow"><div class="sk">FHIR R4 pipelines, validation and DetectedIssue reporting</div><div class="proof">Proven by: <a href="#project-05">Project 05</a><a href="#project-08">Project 08</a><a href="#project-09">Project 09</a></div></div><div class="skillrow"><div class="sk">OMOP CDM transformation</div><div class="proof">Proven by: <a href="#project-08">Project 08</a></div></div><div class="skillrow"><div class="sk">Terminology handling (LOINC, SNOMED CT, RxNorm, UCUM)</div><div class="proof">Proven by: <a href="#project-04">Project 04</a><a href="#project-05">Project 05</a><a href="#project-07">Project 07</a><a href="#project-08">Project 08</a></div></div></div><div class="skillgroup reveal"><h3>Clinical analytics &amp; ML</h3><div class="skillrow"><div class="sk">Adjusted readmission analytics (odds ratios → operational rules)</div><div class="proof">Proven by: <a href="#project-02">Project 02</a></div></div><div class="skillrow"><div class="sk">Calibrated risk prediction with fairness auditing and model cards</div><div class="proof">Proven by: <a href="#project-03">Project 03</a></div></div><div class="skillrow"><div class="sk">Clinical NLP de-identification and terminology-validated extraction</div><div class="proof">Proven by: <a href="#project-07">Project 07</a></div></div></div><div class="skillgroup reveal"><h3>Hospital operations &amp; quality</h3><div class="skillrow"><div class="sk">Risk-adjusted funnel plots</div><div class="proof">Proven by: <a href="#project-06">Project 06</a></div></div><div class="skillrow"><div class="sk">Statistical process control</div><div class="proof">Proven by: <a href="#project-06">Project 06</a></div></div><div class="skillrow"><div class="sk">Capacity and demand simulation</div><div class="proof">Proven by: <a href="#project-01">Project 01</a><a href="#project-06">Project 06</a></div></div></div>
+<div class="skillgroup reveal"><h3>Hospital data &amp; KPI analytics</h3><div class="skillrow"><div class="sk">KPI definition and dashboard engineering (Streamlit)</div><div class="proof">Proven by: <a href="#project-01">Project 01</a></div></div><div class="skillrow"><div class="sk">Dimensional modelling / star schemas</div><div class="proof">Proven by: <a href="#project-01">Project 01</a><a href="#project-04">Project 04</a></div></div><div class="skillrow"><div class="sk">Power BI data modelling — star schema + DAX measure set (20 KPI measures), implemented and verified in Python/Streamlit; DAX written for Power BI Desktop, not executed there</div><div class="proof">Proven by: <a href="#project-01">Project 01</a></div></div><div class="skillrow"><div class="sk">SQL database design and analytical querying</div><div class="proof">Proven by: <a href="#project-04">Project 04</a></div></div><div class="skillrow"><div class="sk">Data-quality frameworks and load auditing</div><div class="proof">Proven by: <a href="#project-04">Project 04</a><a href="#project-05">Project 05</a><a href="#project-08">Project 08</a></div></div></div><div class="skillgroup reveal"><h3>Interoperability</h3><div class="skillrow"><div class="sk">HL7 v2 parsing and reconciliation</div><div class="proof">Proven by: <a href="#project-08">Project 08</a></div></div><div class="skillrow"><div class="sk">FHIR R4 pipelines, validation and DetectedIssue reporting</div><div class="proof">Proven by: <a href="#project-05">Project 05</a><a href="#project-08">Project 08</a><a href="#project-09">Project 09</a></div></div><div class="skillrow"><div class="sk">OMOP CDM transformation (PostgreSQL load, Athena vocabulary, OHDSI DQD)</div><div class="proof">Proven by: <a href="#project-08">Project 08</a></div></div><div class="skillrow"><div class="sk">Terminology handling (LOINC, SNOMED CT, RxNorm, UCUM)</div><div class="proof">Proven by: <a href="#project-04">Project 04</a><a href="#project-05">Project 05</a><a href="#project-07">Project 07</a><a href="#project-08">Project 08</a></div></div></div><div class="skillgroup reveal"><h3>Clinical analytics &amp; ML</h3><div class="skillrow"><div class="sk">Adjusted readmission analytics (odds ratios → operational rules)</div><div class="proof">Proven by: <a href="#project-02">Project 02</a></div></div><div class="skillrow"><div class="sk">Calibrated risk prediction with fairness auditing and model cards</div><div class="proof">Proven by: <a href="#project-03">Project 03</a></div></div><div class="skillrow"><div class="sk">Clinical NLP de-identification and terminology-validated extraction</div><div class="proof">Proven by: <a href="#project-07">Project 07</a></div></div></div><div class="skillgroup reveal"><h3>Hospital operations &amp; quality</h3><div class="skillrow"><div class="sk">Risk-adjusted funnel plots</div><div class="proof">Proven by: <a href="#project-06">Project 06</a></div></div><div class="skillrow"><div class="sk">Statistical process control</div><div class="proof">Proven by: <a href="#project-06">Project 06</a></div></div><div class="skillrow"><div class="sk">Capacity and demand simulation</div><div class="proof">Proven by: <a href="#project-01">Project 01</a><a href="#project-06">Project 06</a></div></div></div>
 </section>
 <section class="research" id="research"><div class="shead"><div class="sno">03 — RESEARCH &amp; PUBLICATIONS</div>
 <h2>Research<br><em>in brief</em></h2>
 <p class="ssub">The full research record lives on the Bioinformatics profile. In short:</p></div>
 <div class="svc">
 <div class="s reveal"><div class="pubtag">Published · Peer-reviewed</div><h3>TBI biomarker discovery</h3><p>Mohamed MM, El-Absawy EA, Ahmed HM, Hasan ME. Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery. BioTechnologia 2025;106(2):123–150. Structural characterization of GFAP, S100B and UCHL-1, later reproduced end-to-end in code (Project 12).</p></div>
-<div class="s reveal"><div class="pubtag">Completed analysis · Unpublished</div><h3>Blood proteomics panel evaluation</h3><p>Untargeted blood DIA-MS cannot evaluate the GFAP/UCHL1 panel in this cohort — GFAP and UCHL1 have zero identifications in both fractions. That is a measurement-depth limit, not evidence against targeted GFAP/UCHL-1 immunoassays, which operate orders of magnitude below DIA-MS detection for these analytes. S100B, measurable only in the EV fraction, behaves as a general trauma marker rather than a TBI-specific one.</p></div>
-<div class="s reveal"><div class="pubtag">Research in Progress</div><h3>CSF panel test</h3><p>Prepared and blocked on a sample/channel map; supervised results are not reported until labels can be assigned without circularity.</p></div>
+<div class="s reveal"><div class="pubtag">Completed analysis · Unpublished</div><h3>Blood proteomics panel evaluation</h3><p>Untargeted blood DIA-MS cannot evaluate the GFAP/UCHL1 panel in this cohort: an audit of the full raw DIA-NN reports finds no GFAP or UCHL1 identification in either fraction (the GFAP accession appears only through peptides shared with keratins). That is a measurement-depth limit, not evidence against targeted GFAP/UCH-L1 immunoassays, which work far below DIA-MS detection limits. S100B is seen only in the EV fraction, from a single peptide, and does not separate TBI from other severe trauma (AUROC 0.504). Once extracranial injury is matched, the blood proteome shows almost no brain-specific signal.</p></div>
+<div class="s reveal"><div class="pubtag">Completed analysis · Unpublished</div><h3>CSF panel kinetics</h3><p>In CSF from severe-TBI patients (PXD035289), all three panel proteins rise 7–16× on day 0. GFAP decays more slowly than UCHL1 (half-life about 2.9 vs 1.8 days) but not differently from S100B (about 3.7 days).</p></div>
 </div>
 <p class="ssub"><a href="bioinformatics.html#research">Read the full Research &amp; Publications section on the Bioinformatics profile ↗</a></p>
 </section>
@@ -420,7 +517,7 @@ written for Power BI Desktop but not executed there — no shipped Power BI repo
 <h2 style="font-size:clamp(26px,3.6vw,40px)">Bioinformatics &amp; computational biology</h2>
 <p>Alongside hospital informatics: an M.Sc. in Bioinformatics (University of Sadat City, 2025) with a
 peer-reviewed traumatic-brain-injury biomarker paper in BioTechnologia, a structural reanalysis that reproduces
-that study in code with a live app, a blood-proteomics panel evaluation (PXD079127), and Nextflow/TCGA/clinical-genomics
+that study in code with a live app, a blood-proteomics panel evaluation (PXD079127), a CSF panel kinetics analysis (PXD035289), and Nextflow/TCGA/clinical-genomics
 pipelines. The bridge project above (09) is where the two specializations meet: genomic results delivered as a
 validated FHIR Genomics bundle with decision-support alerts.</p>
 <p style="margin-top:18px"><a class="cta" href="bioinformatics.html">Explore Bioinformatics Profile →</a></p></div></section>
@@ -434,30 +531,24 @@ record across both pathways.</p>
 <p style="color:var(--mut);margin-top:16px">Hospital analytics · FHIR interoperability · clinical ML · proteomics &amp; structural bioinformatics · genomics pipelines</p>
 <div class="cbtns"><a class="cta" href="assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF) ↗</a><a class="cta ghost" href="assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf">Bioinformatics CV (PDF) ↗</a>
 <a class="cta ghost" href="mailto:Mohamed.Mostafa.req@gmail.com">Email me ↗</a>
+<button type="button" class="cta ghost copy-email" data-email="Mohamed.Mostafa.req@gmail.com" aria-label="Copy email address Mohamed.Mostafa.req@gmail.com">Copy Email</button><span class="copy-status" role="status" aria-live="polite"></span>
+<a class="cta ghost" href="https://orcid.org/0009-0001-5108-7527" aria-label="ORCID record 0009-0001-5108-7527">ORCID 0009-0001-5108-7527 ↗</a>
 <a class="cta ghost" href="https://www.linkedin.com/in/mohamed-mostafa-mohamed">LinkedIn ↗</a>
 <a class="cta ghost" href="https://github.com/ECHOPI207">GitHub ↗</a></div>
 <p class="cvnote">The Health Informatics CV is the primary download for this profile; the Bioinformatics CV carries the same verified history with a research-first emphasis.</p>
 <p style="margin-top:18px"><a href="assets/pdf/one_pager.pdf" style="color:var(--teal)">Download the portfolio one-pager (PDF)</a></p></section></main><footer><span>© 2026 Mohamed Mostafa Mohamed — Health Informatics | Bioinformatics | Biomedical Data Science · 12 projects + research record, executed &amp; verified</span>
-<span>Data: GDC · UCI · ClinVar · ENA · HAPI FHIR · PRIDE · UniProt/NCBI</span></footer><script>
+<span>Data: GDC · UCI · ClinVar · ENA · HAPI FHIR · PRIDE · UniProt/NCBI</span><span><a href="data-analyst.html" style="color:var(--teal)">Business Analytics Track ↗</a></span></footer><script>
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const lines=['<b>mohamed@portfolio</b> ~ zsh','$ portfolio start','<span class="ok">✔</span> health informatics ......... 01 · 02 · 03 · 04 · 05 · 06 · 07 · 08','<span class="ok">✔</span> bioinformatics ............. 12 · 11 · 10','<span class="ok">✔</span> bridge project ............. 09 clinical genomics FHIR','<span class="ok">✔</span> research ................... 1 paper · PXD079127 · PXD035289 in progress','<span class="ok">➜</span> 241 automated tests passing — ready'];
-const term=document.getElementById('term');let li=0;
-if(sessionStorage.getItem('booted')||RM){document.getElementById('boot').classList.add('done')}
-else{sessionStorage.setItem('booted','1');(function type(){if(li<lines.length){term.innerHTML+=lines[li++]+'<br>';setTimeout(type,110)}else setTimeout(()=>document.getElementById('boot').classList.add('done'),250)})()}
-const burger=document.getElementById('burger'),navlinks=document.getElementById('navlinks');
-burger.onclick=()=>navlinks.classList.toggle('open');
-navlinks.querySelectorAll('a').forEach(a=>a.onclick=()=>navlinks.classList.remove('open'));
-const items='FHIR R4 ✦ HL7 V2 ✦ OMOP CDM ✦ NEXTFLOW ✦ ALPHAFOLD ✦ PROTEOMICS ✦ KPI ANALYTICS ✦ STAR SCHEMAS ✦ DESEQ2 ✦ VEP ✦ ';
-document.getElementById('mq').textContent=items.repeat(4);
+/* burger handled in assets/js/site.js */
 let docVis=!document.hidden;document.addEventListener('visibilitychange',()=>docVis=!document.hidden);
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
-if(e.target.classList.contains('hstat')&&!RM){const el=e.target.querySelector('.n');if(el&&el.dataset.n&&!el.dataset.done){el.dataset.done='1';const t=+el.dataset.n;let c=0;el.textContent='0';const iv=setInterval(()=>{c+=Math.ceil(t/36);if(c>=t){c=t;clearInterval(iv)}el.textContent=c},26)}}}}),{threshold:.18});
-document.querySelectorAll('.reveal,.hstat').forEach(el=>io.observe(el));
+const markIn=el=>{el.classList.add('in');
+if(el.classList.contains('hstat')&&!RM){const n=el.querySelector('.n');if(n&&n.dataset.n&&!n.dataset.done){n.dataset.done='1';const t=+n.dataset.n;let c=0;n.textContent='0';const iv=setInterval(()=>{c+=Math.ceil(t/36);if(c>=t){c=t;clearInterval(iv)}n.textContent=c},26)}}};const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){markIn(e.target);io.unobserve(e.target)}}),{threshold:.18});
+document.querySelectorAll('.reveal,.hstat').forEach(el=>io.observe(el));const revealAboveFold=()=>{const lim=window.innerHeight+80;document.querySelectorAll('.reveal:not(.in),.hstat:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if((r.width||r.height)&&r.top<lim){markIn(el);io.unobserve(el)}})};revealAboveFold();window.addEventListener('load',revealAboveFold);window.addEventListener('scroll',revealAboveFold,{passive:true});window.addEventListener('hashchange',()=>setTimeout(revealAboveFold,60));
 const filtersEl=document.getElementById('filters');
 if(filtersEl){const defs=[['all','All projects'],['A','Health Informatics'],['B','Bioinformatics']];
-defs.forEach(([key,label],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;if(!i)b.className='on';
-b.onclick=()=>{filtersEl.querySelectorAll('button').forEach(x=>x.className='');b.className='on';
-document.querySelectorAll('.card[data-pathway]').forEach(c=>{const pw=c.dataset.pathway;c.style.display=(key=='all'||pw==key||pw=='bridge')?'':'none'})};filtersEl.appendChild(b)})}
+defs.forEach(([key,label],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',!i?'true':'false');if(!i)b.className='on';
+b.onclick=()=>{filtersEl.querySelectorAll('button').forEach(x=>{x.className='';x.setAttribute('aria-pressed','false')});b.className='on';b.setAttribute('aria-pressed','true');
+document.querySelectorAll('.card[data-pathway]').forEach(c=>{const pw=c.dataset.pathway,show=(key=='all'||pw==key||pw=='bridge');c.style.display=show?'':'none';if(show){markIn(c);io.unobserve(c)}});revealAboveFold()};filtersEl.appendChild(b)})}
 const film=document.getElementById('film');
 if(film){let fdown=false,fx=0,fs=0,fpause=false,filmVis=false;
 new IntersectionObserver(es=>es.forEach(e=>filmVis=e.isIntersecting),{threshold:.15}).observe(film);
@@ -468,5 +559,5 @@ film.addEventListener('mouseenter',()=>fpause=true);film.addEventListener('mouse
 document.getElementById('fprev').onclick=()=>film.scrollBy({left:-380,behavior:'smooth'});
 document.getElementById('fnext').onclick=()=>film.scrollBy({left:380,behavior:'smooth'});
 setInterval(()=>{if(docVis&&filmVis&&!RM&&!fpause&&!fdown){film.scrollLeft+=1.1;if(film.scrollLeft+film.clientWidth>=film.scrollWidth-4)film.scrollLeft=0}},28);}
-</script><script src="assets/js/hero-viz.js?v=3" defer></script>
+</script><script src="assets/js/site.js" defer></script><script src="assets/js/hero-viz.js?v=3" defer></script>
 </body></html>

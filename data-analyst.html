@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Analyst — Mohamed Mostafa</title>
-<meta name="description" content="Data Analyst profile of Mohamed Mostafa: Excel, SQL, Power BI and Python reporting — sales performance, customer churn, employee turnover and survey analytics, backed by audited KPI systems, SQL databases and data-quality validation across 450K+ records. Every measure defined, every headline number cross-checked.">
+<meta name="description" content="Data Analyst profile of Mohamed Mostafa: Excel, SQL, Power BI and Python reporting — sales performance, customer churn, employee turnover and survey analytics, backed by audited KPI systems, SQL databases and data-quality validation across 299,255 coded observations + 53,346 encounters (Synthea export) + 99,340 encounters (UCI Diabetes). Every measure defined, every headline number cross-checked.">
 <link rel="canonical" href="https://echopi207.github.io/biomedical-informatics-portfolio/data-analyst.html">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Data Analyst — Mohamed Mostafa">
-<meta property="og:description" content="Data Analyst profile of Mohamed Mostafa: Excel, SQL, Power BI and Python reporting — sales performance, customer churn, employee turnover and survey analytics, backed by audited KPI systems, SQL databases and data-quality validation across 450K+ records. Every measure defined, every headline number cross-checked.">
+<meta property="og:description" content="Data Analyst profile of Mohamed Mostafa: Excel, SQL, Power BI and Python reporting — sales performance, customer churn, employee turnover and survey analytics, backed by audited KPI systems, SQL databases and data-quality validation across 299,255 coded observations + 53,346 encounters (Synthea export) + 99,340 encounters (UCI Diabetes). Every measure defined, every headline number cross-checked.">
 <meta property="og:image" content="https://echopi207.github.io/biomedical-informatics-portfolio/assets/img/og-card.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://echopi207.github.io/biomedical-informatics-portfolio/data-analyst.html">
@@ -160,7 +160,7 @@ footer{border-top:1px solid var(--line);padding:26px 6vw;color:var(--mut);displa
 .reveal.in{opacity:1;transform:none}
 #burger{display:none}
 @media(max-width:920px){.hero{grid-template-columns:1fr}.hero.compact #helixwrap,#helixwrap{height:420px}.about{grid-template-columns:1fr}.tl{grid-template-columns:80px 20px 1fr}.skills2{grid-template-columns:1fr}.pathways{grid-template-columns:1fr}.jgrid{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr}
-nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(7,5,16,.97);padding:14px 30px 20px;border-bottom:1px solid rgba(139,92,246,.25)}
+nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#070510;padding:14px 30px 20px;border-bottom:1px solid rgba(139,92,246,.25)}
 nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #burger{display:block;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:19px;padding:5px 12px;cursor:pointer}}
 @media(max-width:640px){.hstats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}section{padding:70px 5vw}.trybanner{padding:22px}.trybanner .cta{width:100%;text-align:center}.farrow{display:none}}
@@ -220,12 +220,110 @@ nav .links.open{display:flex}nav .links a{margin:9px 0;font-size:13px}
 #helixwrap[data-cur=da] .vtabs button[aria-selected=true]{background:linear-gradient(135deg,#b8902c,var(--gold));color:#241a02}
 .vtabs+.helixcap{top:62px}
 @media(max-width:480px){.vtabs button{padding:6px 9px;font-size:10.5px}.vtabs{top:12px}.vtabs+.helixcap{top:54px}}
+
+/* ---- Phase 1/2 additions ---- */
+.thumb{background:#0D1017}.thumb img,.frame img{background:transparent;padding:0;cursor:zoom-in}
+.frame{background:#0D1017}
+.badge.data{background:rgba(45,212,191,.10);color:var(--teal);border:1px solid rgba(45,212,191,.55)}
+.card,.pathcard,.flag-card{position:relative}
+.card::after,.pathcard::after,.flag-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--x,50%) var(--y,50%),rgba(139,92,246,.16),transparent 65%)}
+.card:hover::after,.pathcard:hover::after,.flag-card:hover::after{opacity:1}
+.cvdrop{position:relative;display:inline-block}
+.cvdrop-btn{cursor:pointer;font:inherit}
+nav .links .cvdrop-btn{background:none;border:1px solid rgba(139,92,246,.55);color:var(--ink);margin-left:15px;font-size:11px;letter-spacing:.11em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.cvmenu{position:absolute;top:calc(100% + 10px);right:0;min-width:310px;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;box-shadow:0 24px 60px rgba(0,0,0,.55);z-index:80}
+.cvmenu[hidden]{display:none}
+.cvmenu a{display:block;color:var(--ink);text-decoration:none;padding:12px 14px;border-radius:9px;font-size:16.5px;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.cvmenu a:hover,.cvmenu a:focus-visible{background:rgba(94,23,235,.25);color:#fff}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.hero-ctas .cta.ghost{margin-left:0}
+.iconlinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.iconlinks a{display:inline-flex;align-items:center;gap:7px;color:var(--mut);text-decoration:none;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600}
+.iconlinks a:hover{color:#fff;border-color:var(--teal)}
+.iconlinks svg{width:15px;height:15px;fill:currentColor;flex:none}
+.flag-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.flag-card{background:#0D1017;border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
+.flag-card:hover{transform:translateY(-5px);border-color:rgba(139,92,246,.65)}
+.flag-card .thumb img{height:230px}
+.flag-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.flag-no{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--vio2);font-size:12px;letter-spacing:.24em}
+.flag-card h3{font-size:22px;line-height:1.3;margin:8px 0 4px}
+.flag-result{color:#e6e0ff;line-height:1.65;margin-top:10px;font-size:15px}
+.flag-motif{height:230px;display:flex;align-items:center;justify-content:center;background:radial-gradient(420px 220px at 50% 45%,rgba(94,23,235,.28),transparent 70%),#0D1017;border-bottom:1px solid rgba(255,255,255,.08)}
+.flag-motif svg{width:86%;max-width:430px;height:auto}
+.idx-filters button{margin:0 8px 18px 0;padding:9px 18px;border-radius:999px;border:1px solid var(--vio2);background:transparent;color:var(--vio2);cursor:pointer;font-family:inherit;font-weight:600}
+.idx-filters button.on{background:var(--vio);color:#fff;border-color:var(--vio)}
+.idx-table td a{color:var(--teal);white-space:nowrap}
+details.allcards{margin-top:30px;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:6px 18px 18px;background:rgba(13,16,23,.55)}
+details.allcards>summary{cursor:pointer;font-weight:700;font-size:17px;padding:16px 2px;color:#fff}
+.rtimeline{margin-top:44px;border-top:1px solid var(--line);padding-top:30px}
+.rt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+.rt-item{background:#0D1017;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px;position:relative}
+.rt-item::before{content:"";position:absolute;top:-1px;left:20px;width:34px;height:3px;background:linear-gradient(90deg,var(--vio2),var(--teal));border-radius:99px}
+.rt-yr{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--teal);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.rt-item h3{font-size:17px;line-height:1.35;margin:9px 0 7px}
+.rt-item p{color:var(--mut);font-size:14px;line-height:1.6}
+.lightbox{position:fixed;inset:0;z-index:120;background:rgba(4,3,10,.92);display:flex;align-items:center;justify-content:center;padding:28px}
+.lightbox[hidden]{display:none}
+.lightbox figure{max-width:min(1100px,96vw);max-height:92vh;text-align:center}
+.lightbox img{max-width:100%;max-height:84vh;object-fit:contain;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px}
+.lightbox figcaption{color:var(--mut);margin-top:12px;font-size:14px}
+.lb-close{position:absolute;top:18px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:#0D1017;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:920px){.flag-grid{grid-template-columns:1fr}.rt-grid{grid-template-columns:1fr 1fr}
+nav .links .cvdrop{margin:9px 0}nav .links .cvdrop-btn{margin-left:0;font-size:13px}
+.cvmenu{position:static;box-shadow:none;margin-top:8px}}
+@media(max-width:560px){.rt-grid{grid-template-columns:1fr}.hero-ctas .cta{width:100%;text-align:center}.hero-ctas .cvdrop{width:100%}.hero-ctas .cvdrop-btn{width:100%}}
+@media (prefers-reduced-motion: reduce){.card::after,.pathcard::after,.flag-card::after{display:none}}
+
+/* ---- Phase 2: global navbar (all pages) ---- */
+section[id],article[id]{scroll-margin-top:96px}
+nav.gnav{position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;column-gap:18px;padding:12px 26px;background:rgba(6,7,11,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(139,92,246,.22)}
+nav.gnav .logo{font-size:18px;justify-self:start}
+nav.gnav .links{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:nowrap}
+nav.gnav .links>a,nav.gnav .navdrop-btn{display:inline-flex;align-items:center;height:44px;padding:0 16px;margin:0;border:0;border-radius:999px;background:none;color:var(--ink);font:600 13.5px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;opacity:.88;cursor:pointer;white-space:nowrap;transition:background .2s,opacity .2s,color .2s}
+nav.gnav .links>a:hover,nav.gnav .navdrop-btn:hover,nav.gnav .navdrop-btn[aria-expanded="true"]{opacity:1;color:#fff;background:rgba(139,92,246,.22)}
+nav.gnav .links>a.active{opacity:1;color:var(--teal);background:rgba(45,212,191,.13);border-bottom:0}
+nav.gnav .nav-actions{justify-self:end;display:flex;align-items:center;gap:10px}
+nav.gnav .cvdrop-btn{display:inline-flex;align-items:center;height:44px;padding:0 22px;margin:0;border:1px solid #a78bfa;border-radius:999px;background:linear-gradient(135deg,var(--vio),var(--vio2));color:#fff;font:700 13.5px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 28px rgba(94,23,235,.45);white-space:nowrap}
+nav.gnav .cvdrop-btn:hover{filter:brightness(1.14)}
+nav.gnav .navmenu{left:50%;right:auto;transform:translateX(-50%)}
+nav.gnav .navmenu a.active{color:var(--teal);background:rgba(45,212,191,.12)}
+nav.gnav #burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:1px solid rgba(139,92,246,.5);border-radius:12px;color:var(--ink);font-size:20px;cursor:pointer}
+button.cta{font:inherit;cursor:pointer}
+.copy-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:1080px){
+nav.gnav{grid-template-columns:1fr auto;padding:10px 18px}
+nav.gnav #burger{display:inline-flex}
+nav.gnav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#06070B;padding:12px 18px 18px;border-bottom:1px solid rgba(139,92,246,.3);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+nav.gnav .links.open{display:flex}
+nav.gnav .links>a,nav.gnav .navdrop-btn{height:48px;font-size:15.5px;padding:0 16px;margin:0;width:100%;justify-content:flex-start}
+nav.gnav .navdrop{display:block;width:100%}
+nav.gnav .navmenu{position:static;transform:none;box-shadow:none;margin:4px 0 8px;width:100%}
+nav.gnav .navmenu a{height:48px;display:flex;align-items:center;font-size:15.5px}
+nav.gnav .cvmenu a{height:48px;display:flex;align-items:center;font-size:15.5px}
+}
+
+/* Tracks active state + very small screens */
+nav.gnav .navdrop-btn.active{opacity:1;color:var(--teal);background:rgba(45,212,191,.13)}
+@media(max-width:480px){
+nav.gnav{padding:10px 12px;column-gap:10px}
+nav.gnav .logo{font-size:15px;white-space:nowrap}
+nav.gnav .nav-actions{gap:8px}
+nav.gnav .cvdrop-btn{height:40px;padding:0 14px;font-size:12.5px}
+nav.gnav #burger{width:40px;height:40px;font-size:18px}
+}
+.navdrop{position:relative;display:inline-block}
+.navmenu{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);min-width:240px;background:#0D1017;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;box-shadow:0 24px 60px rgba(0,0,0,.55);z-index:80}
+.navmenu[hidden]{display:none!important}
+.navmenu a{display:block;color:var(--ink);text-decoration:none;padding:12px 14px;border-radius:9px;font-size:16.5px;margin:0!important;text-transform:none!important;letter-spacing:0!important}
+.navmenu a:hover,.navmenu a:focus-visible{background:rgba(94,23,235,.25);color:#fff}
+@media(max-width:1080px){nav.gnav .navmenu{position:static;transform:none;box-shadow:none;margin:4px 0 8px;width:100%}}
+nav.gnav .navmenu a,nav.gnav .cvmenu a{font-size:17.5px!important;padding:13px 15px}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}#boot{display:none}</style></noscript>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
-<div id="boot"><div class="term" id="term"></div></div>
-<nav><div class="logo"><a href="index.html">M. MOSTAFA<span>.</span></a></div><button id="burger" type="button" aria-label="Menu">☰</button><div class="links" id="navlinks"><a href="index.html">Home</a><a href="#about">About Me</a><a href="health-informatics.html">Health Informatics</a><a href="bioinformatics.html">Bioinformatics</a><a href="data-analyst.html" class="active" aria-current="page">Data Analyst</a><a href="#research">Research &amp; Publications</a><a href="#skills">Technical Skills</a><a href="#projects">Projects</a><a href="#education">Education &amp; Experience</a><a href="#contact">Contact</a></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
+<nav class="gnav" aria-label="Primary"><div class="logo"><a href="index.html" aria-label="Mohamed Mostafa — home">M. MOSTAFA<span>.</span></a></div><div class="links" id="navlinks"><a href="#projects">Work</a><a href="index.html#research">Research</a><span class="navdrop"><button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="tracks-menu">Tracks ▾</button><span class="navmenu" id="tracks-menu" role="menu" hidden><a role="menuitem" href="health-informatics.html">Health Informatics</a><a role="menuitem" href="bioinformatics.html">Bioinformatics</a></span></span><a href="#about">About</a><a href="#contact">Contact</a></div><div class="nav-actions"><span class="cvdrop"><button type="button" class="cvdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="cv-menu">CV ▾</button><span class="cvmenu" id="cv-menu" role="menu" hidden><a role="menuitem" href="assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF)</a><a role="menuitem" href="assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf">Bioinformatics CV (PDF)</a></span></span><button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
 <div class="kicker">Mohamed Mostafa · Data Analyst</div>
 <h1>Data Analyst<span class="thin">reports decision-makers can interrogate</span></h1>
 <p class="lead">Excel, SQL, Power BI and Python reporting for business and operations: sales performance,
@@ -244,7 +342,6 @@ are treated as part of the deliverable, not a preliminary chore.</p>
 <div class="hstat"><div class="n" data-n="15">15</div><div class="l">Analytical SQL queries</div><div class="l sub">with committed results · SQL ↔ Python cross-check exact</div></div>
 </div>
 </div></header>
-<div class="marquee"><div id="mq"></div></div>
 <section id="projects"><div class="shead"><div class="sno">01 — PROJECTS · DATA ANALYTICS</div>
 <h2>Business questions,<br><em>answered with receipts</em></h2>
 <p class="ssub">Applied analytics projects across sales, customers, HR and surveys come first. Below them, the
@@ -254,35 +351,35 @@ between domains.</p></div>
 <div class="grid two"><article class="card reveal"><div class="thumb"><img src="assets/img/HR-drivers.svg" alt="Employee Turnover &amp; Retention Dashboard — attrition drivers chart" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="lay2">DEPI project · 2025</span></div>
 <h3>Employee Turnover &amp; Retention Dashboard</h3>
-<div class="badges"><span class="badge status">Applied Project</span></div>
+<div class="badges"><span class="badge status">Applied Project</span><span class="badge data">Programme Dataset</span></div>
 <p class="obj"><span>Objective</span>Find what drives employee attrition across 1,470 employees and where retention effort pays back fastest.</p>
 <p class="obj result"><span>Result</span>Overall attrition 16.12% (237 of 1,470). Overtime is the strongest driver — 30.5% attrition vs 10.4% without; Sales highest by department (20.6%); frequent travellers 24.9% vs 8.0% for non-travellers. Distance from home showed no effect (r ≈ −0.01).</p>
 <div class="tools" aria-label="Tools"><i>Power BI</i><i>DAX</i><i>Python</i><i>Excel</i></div>
 <div class="btnrow"><a class="btn" href="assets/pdf/HR_Attrition_Case_Study.pdf">Case study PDF ↗</a><a class="btn" href="assets/files/HR_Attrition_Findings.zip">Findings pack (22 CSV reports) ↗</a><a class="btn" href="https://github.com/ECHOPI207/depi-data-analytics-projects/tree/main/hr-attrition">Analysis code ↗</a></div></div></article><article class="card reveal"><div class="thumb"><img src="assets/img/NOVA-channel.svg" alt="Nova Commerce channel performance — ROAS and cost per conversion" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="lay2">DEPI project · 2025</span></div>
 <h3>Café Performance &amp; Marketing ROI — Nova Commerce</h3>
-<div class="badges"><span class="badge status">Applied Project</span></div>
+<div class="badges"><span class="badge status">Applied Project</span><span class="badge data">Programme Dataset</span></div>
 <p class="obj"><span>Objective</span>Evaluate café sales performance and marketing return, and turn the findings into budget decisions.</p>
 <p class="obj result"><span>Result</span>2,000 campaign records: 14.78M spend → 38.46M revenue (ROAS 2.60). Shop Smart leads on ROAS (2.71) and conversion (53.9%); Paid Ads buys the cheapest conversions (CPA 0.38 vs Email 0.45).</p>
 <div class="tools" aria-label="Tools"><i>Power BI</i><i>DAX</i><i>Excel</i><i>Python</i></div><div class="btnrow"><a class="btn" href="assets/pdf/Nova_Commerce_Case_Study.pdf">Case study PDF ↗</a><a class="btn" href="assets/files/Nova_Marketing_Findings.zip">Findings pack ↗</a><a class="btn" href="https://github.com/ECHOPI207/depi-data-analytics-projects/tree/main/nova-commerce">Analysis code ↗</a></div></div></article><article class="card reveal"><div class="thumb"><img src="assets/img/CHURN-drivers.svg" alt="Customer Churn Analysis — churn drivers chart" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="lay2">Applied project · 2024</span></div>
 <h3>Customer Churn Analysis</h3>
-<div class="badges"><span class="badge status">Applied Project</span></div>
+<div class="badges"><span class="badge status">Applied Project</span><span class="badge data">Real Public Data</span></div>
 <p class="obj"><span>Objective</span>Find which telecom customers leave, why, and where retention effort pays back fastest (public IBM dataset, labelled).</p>
 <p class="obj result"><span>Result</span>7,032 customers analysed; churn 26.6%. Month-to-month contracts churn at 42.7% vs 2.8% for two-year; 53.3% leave within six months; churned customers hold 30.5% of monthly revenue. Logistic-regression benchmark AUC 0.841.</p>
 <div class="tools" aria-label="Tools"><i>Python</i><i>pandas</i><i>scikit-learn</i><i>Excel</i></div><div class="btnrow"><a class="btn" href="assets/pdf/Churn_Case_Study.pdf">Case study PDF ↗</a><a class="btn" href="assets/files/Churn_Findings.zip">Findings pack ↗</a><a class="btn" href="https://github.com/ECHOPI207/depi-data-analytics-projects/tree/main/customer-churn">Analysis code ↗</a></div></div></article><article class="card reveal"><div class="thumb"><img src="assets/img/SURVEY-salary.svg" alt="Data Professional Survey — average salary by role chart" loading="lazy"></div>
 <div class="cbody"><div class="meta"><span class="lay2">Applied project · 2024</span></div>
 <h3>Data Professional Survey Analysis</h3>
-<div class="badges"><span class="badge status">Applied Project</span></div>
+<div class="badges"><span class="badge status">Applied Project</span><span class="badge data">Real Public Data</span></div>
 <p class="obj"><span>Objective</span>Turn 630 survey responses from data professionals into evidence on pay, tools, satisfaction and entry difficulty (public survey dataset, labelled).</p>
-<p class="obj result"><span>Result</span>Data Scientists average $91.1k vs Data Analysts $55.5k (band midpoints); US $79.1k vs India $29.9k; Python favourite of 66.8%; salary happiness lowest at 4.27/10 and the top reason to change jobs (47.1%).</p>
+<p class="obj result"><span>Result</span>Data Scientists average $91.1k vs Data Analysts $55.5k (band midpoints); US $79.1k vs India $29.9k; Python favourite of 66.7%; salary happiness lowest at 4.27/10 and the top reason to change jobs (47.1%).</p>
 <div class="tools" aria-label="Tools"><i>Python</i><i>pandas</i><i>Excel</i><i>Power BI</i></div><div class="btnrow"><a class="btn" href="assets/pdf/Survey_Case_Study.pdf">Case study PDF ↗</a><a class="btn" href="assets/files/Survey_Findings.zip">Findings pack ↗</a><a class="btn" href="https://github.com/ECHOPI207/depi-data-analytics-projects/tree/main/data-professional-survey">Analysis code ↗</a></div></div></article></div>
 <h3 class="subh">Audited analytics systems — methods at production depth</h3>
 <div class="grid two"><article class="card reveal" id="project-01" data-pathway="A">
 <a class="cardlink" href="assets/pdf/P10_case_study.pdf" aria-label="Hospital KPI Dashboard case study"><div class="thumb"><img src="assets/img/P10.webp" alt="Hospital KPI Dashboard" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 01</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P10_case_study.pdf">Hospital KPI Dashboard</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Mixed</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Synthetic + Modelled</span></div>
 <p class="obj"><span>Objective</span>Build a working hospital KPI dashboard in which every KPI has a written, auditable definition enforced by the dimensional model.</p>
 <p class="obj"><span>Problem</span>Most hospital dashboards compute length of stay over all encounters, readmission rates with no index-stay definition, and coverage rates whose denominator nobody can state — precise-looking numbers that mean little.</p>
 <p class="obj"><span>Dataset &amp; origin</span>Synthea synthetic export, 2010–2019 reporting window (29,561 encounters, 1,052 patients, 1,001 organizations); separate 100,000-admission dataset for the capacity layer. No real patients.</p>
@@ -295,10 +392,10 @@ between domains.</p></div>
 <a class="cardlink" href="assets/pdf/P7_case_study.pdf" aria-label="Clinical Database &amp; SQL Analytics case study"><div class="thumb"><img src="assets/img/P7.webp" alt="Clinical Database &amp; SQL Analytics" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 04</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P7_case_study.pdf">Clinical Database &amp; SQL Analytics</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Synthetic data</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Synthetic / Simulated</span></div>
 <p class="obj"><span>Objective</span>Build a constraint-enforced clinical database with audited ETL, explicit terminology handling and independently verified analytics.</p>
 <p class="obj"><span>Problem</span>Every hospital analytics project stands or falls on the database beneath it; terminology silently relabelled or counts computed one way only cannot be trusted.</p>
-<p class="obj"><span>Dataset &amp; origin</span>Synthea synthetic export loaded as 1,171 patients, 53,346 encounters and 299,255 LOINC-coded observations (442 exact duplicates rejected at load), with 8,376 conditions, 42,984 medications and 34,981 procedures.</p>
+<p class="obj"><span>Dataset &amp; origin</span>Synthea synthetic export loaded as 1,171 patients, 53,346 encounters and 299,255 coded observations, 268,891 of them LOINC and the remaining 30,364 SNOMED CT or Synthea-local (442 exact duplicates rejected at load), with 8,376 conditions, 42,984 medications and 34,981 procedures.</p>
 <p class="dlabel">Data label: Synthea synthetic cohort — labelled</p>
 <p class="obj result"><span>Headline result</span>SQL ↔ Python cross-check exact: 1,102 index stays and 373 readmissions from both engines; 15 analytical queries with committed results; measured index optimization.</p>
 <p class="obj lim"><span>Limitations</span>Synthea volumes and code distributions demonstrate method; clinical conclusions require real data. SQLite fits this demonstration scale; a PostgreSQL port is not claimed as done. Synthea-local codes (DALY/QALY/QOLS) are marked non-standard.</p>
@@ -308,7 +405,7 @@ between domains.</p></div>
 <a class="cardlink" href="assets/pdf/P6_case_study.pdf" aria-label="Operations &amp; Quality Intelligence case study"><div class="thumb"><img src="assets/img/P6.webp" alt="Operations &amp; Quality Intelligence" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 06</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P6_case_study.pdf">Operations &amp; Quality Intelligence</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Mixed</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Synthetic + Modelled</span></div>
 <p class="obj"><span>Objective</span>Determine whether any department&#x27;s outcomes differ beyond chance, whether the system is stable over time, and what bed capacity a +20% demand scenario requires.</p>
 <p class="obj"><span>Problem</span>Quality dashboards that rank departments by raw rates punish small units for noise and excuse large ones by volume; league tables convert chance into reputations.</p>
 <p class="obj"><span>Dataset &amp; origin</span>100,000 admissions across 10 departments (analytical dataset; department labels and volumes demonstrate method), shared by the funnel-plot, SPC and capacity analyses.</p>
@@ -321,7 +418,7 @@ between domains.</p></div>
 <a class="cardlink" href="assets/pdf/P2_case_study.pdf" aria-label="Readmission Prediction &amp; Audit case study"><div class="thumb"><img src="assets/img/P2.webp" alt="Readmission Prediction &amp; Audit" loading="lazy"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 03</span><span class="lay2">Health Informatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P2_case_study.pdf">Readmission Prediction &amp; Audit</a></h3>
-<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Data: Public dataset</span></div>
+<div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Real Public Data</span></div>
 <p class="obj"><span>Objective</span>Build a leakage-free readmission risk model and audit it for calibration, operational capacity capture and subgroup fairness.</p>
 <p class="obj"><span>Problem</span>A model reported only by AUROC — with no statement of calibration, capacity capture, or for whom it works worst — is not ready for a hospital, whatever its discrimination.</p>
 <p class="obj"><span>Dataset &amp; origin</span>UCI diabetes encounters with the same audited cohort rules as Project 02 (expired/hospice excluded); patient-level train/test split so no patient appears on both sides.</p>
@@ -392,30 +489,24 @@ record across both pathways.</p>
 <p style="color:var(--mut);margin-top:16px">KPI dashboards · SQL analytics · Power BI reporting · data-quality validation · predictive modelling</p>
 <div class="cbtns"><a class="cta" href="assets/pdf/Mohamed_Mostafa_CV_Data_Analyst.pdf">Data Analyst CV (PDF) ↗</a><a class="cta ghost" href="assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF) ↗</a>
 <a class="cta ghost" href="mailto:Mohamed.Mostafa.req@gmail.com">Email me ↗</a>
+<button type="button" class="cta ghost copy-email" data-email="Mohamed.Mostafa.req@gmail.com" aria-label="Copy email address Mohamed.Mostafa.req@gmail.com">Copy Email</button><span class="copy-status" role="status" aria-live="polite"></span>
+<a class="cta ghost" href="https://orcid.org/0009-0001-5108-7527" aria-label="ORCID record 0009-0001-5108-7527">ORCID 0009-0001-5108-7527 ↗</a>
 <a class="cta ghost" href="https://www.linkedin.com/in/mohamed-mostafa-mohamed">LinkedIn ↗</a>
 <a class="cta ghost" href="https://github.com/ECHOPI207">GitHub ↗</a></div>
 <p class="cvnote">The Data Analyst CV is the primary download for this profile; the Health Informatics CV carries the same verified history with a hospital-systems emphasis.</p>
 <p style="margin-top:18px"><a href="assets/pdf/one_pager.pdf" style="color:var(--teal)">Download the portfolio one-pager (PDF)</a></p></section></main><footer><span>© 2026 Mohamed Mostafa Mohamed — Health Informatics | Bioinformatics | Biomedical Data Science · 12 projects + research record, executed &amp; verified</span>
 <span>Data: GDC · UCI · ClinVar · ENA · HAPI FHIR · PRIDE · UniProt/NCBI</span></footer><script>
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const lines=['<b>mohamed@portfolio</b> ~ zsh','$ portfolio start','<span class="ok">✔</span> health informatics ......... 01 · 02 · 03 · 04 · 05 · 06 · 07 · 08','<span class="ok">✔</span> bioinformatics ............. 12 · 11 · 10','<span class="ok">✔</span> bridge project ............. 09 clinical genomics FHIR','<span class="ok">✔</span> research ................... 1 paper · PXD079127 · PXD035289 in progress','<span class="ok">➜</span> 241 automated tests passing — ready'];
-const term=document.getElementById('term');let li=0;
-if(sessionStorage.getItem('booted')||RM){document.getElementById('boot').classList.add('done')}
-else{sessionStorage.setItem('booted','1');(function type(){if(li<lines.length){term.innerHTML+=lines[li++]+'<br>';setTimeout(type,110)}else setTimeout(()=>document.getElementById('boot').classList.add('done'),250)})()}
-const burger=document.getElementById('burger'),navlinks=document.getElementById('navlinks');
-burger.onclick=()=>navlinks.classList.toggle('open');
-navlinks.querySelectorAll('a').forEach(a=>a.onclick=()=>navlinks.classList.remove('open'));
-const items='FHIR R4 ✦ HL7 V2 ✦ OMOP CDM ✦ NEXTFLOW ✦ ALPHAFOLD ✦ PROTEOMICS ✦ KPI ANALYTICS ✦ STAR SCHEMAS ✦ DESEQ2 ✦ VEP ✦ ';
-document.getElementById('mq').textContent=items.repeat(4);
+/* burger handled in assets/js/site.js */
 let docVis=!document.hidden;document.addEventListener('visibilitychange',()=>docVis=!document.hidden);
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
-if(e.target.classList.contains('hstat')&&!RM){const el=e.target.querySelector('.n');if(el&&el.dataset.n&&!el.dataset.done){el.dataset.done='1';const t=+el.dataset.n;let c=0;el.textContent='0';const iv=setInterval(()=>{c+=Math.ceil(t/36);if(c>=t){c=t;clearInterval(iv)}el.textContent=c},26)}}}}),{threshold:.18});
-document.querySelectorAll('.reveal,.hstat').forEach(el=>io.observe(el));
+const markIn=el=>{el.classList.add('in');
+if(el.classList.contains('hstat')&&!RM){const n=el.querySelector('.n');if(n&&n.dataset.n&&!n.dataset.done){n.dataset.done='1';const t=+n.dataset.n;let c=0;n.textContent='0';const iv=setInterval(()=>{c+=Math.ceil(t/36);if(c>=t){c=t;clearInterval(iv)}n.textContent=c},26)}}};const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){markIn(e.target);io.unobserve(e.target)}}),{threshold:.18});
+document.querySelectorAll('.reveal,.hstat').forEach(el=>io.observe(el));const revealAboveFold=()=>{const lim=window.innerHeight+80;document.querySelectorAll('.reveal:not(.in),.hstat:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if((r.width||r.height)&&r.top<lim){markIn(el);io.unobserve(el)}})};revealAboveFold();window.addEventListener('load',revealAboveFold);window.addEventListener('scroll',revealAboveFold,{passive:true});window.addEventListener('hashchange',()=>setTimeout(revealAboveFold,60));
 const filtersEl=document.getElementById('filters');
 if(filtersEl){const defs=[['all','All projects'],['A','Health Informatics'],['B','Bioinformatics']];
-defs.forEach(([key,label],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;if(!i)b.className='on';
-b.onclick=()=>{filtersEl.querySelectorAll('button').forEach(x=>x.className='');b.className='on';
-document.querySelectorAll('.card[data-pathway]').forEach(c=>{const pw=c.dataset.pathway;c.style.display=(key=='all'||pw==key||pw=='bridge')?'':'none'})};filtersEl.appendChild(b)})}
+defs.forEach(([key,label],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',!i?'true':'false');if(!i)b.className='on';
+b.onclick=()=>{filtersEl.querySelectorAll('button').forEach(x=>{x.className='';x.setAttribute('aria-pressed','false')});b.className='on';b.setAttribute('aria-pressed','true');
+document.querySelectorAll('.card[data-pathway]').forEach(c=>{const pw=c.dataset.pathway,show=(key=='all'||pw==key||pw=='bridge');c.style.display=show?'':'none';if(show){markIn(c);io.unobserve(c)}});revealAboveFold()};filtersEl.appendChild(b)})}
 const film=document.getElementById('film');
 if(film){let fdown=false,fx=0,fs=0,fpause=false,filmVis=false;
 new IntersectionObserver(es=>es.forEach(e=>filmVis=e.isIntersecting),{threshold:.15}).observe(film);
@@ -426,5 +517,5 @@ film.addEventListener('mouseenter',()=>fpause=true);film.addEventListener('mouse
 document.getElementById('fprev').onclick=()=>film.scrollBy({left:-380,behavior:'smooth'});
 document.getElementById('fnext').onclick=()=>film.scrollBy({left:380,behavior:'smooth'});
 setInterval(()=>{if(docVis&&filmVis&&!RM&&!fpause&&!fdown){film.scrollLeft+=1.1;if(film.scrollLeft+film.clientWidth>=film.scrollWidth-4)film.scrollLeft=0}},28);}
-</script><script src="assets/js/hero-viz.js?v=3" defer></script>
+</script><script src="assets/js/site.js" defer></script><script src="assets/js/hero-viz.js?v=3" defer></script>
 </body></html>
