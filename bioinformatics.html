@@ -321,7 +321,7 @@ nav.gnav #burger{width:40px;height:40px;font-size:18px}
 nav.gnav .navmenu a,nav.gnav .cvmenu a{font-size:17.5px!important;padding:13px 15px}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}#boot{display:none}</style></noscript>
-<link rel="stylesheet" href="assets/css/ui.css?v=3">
+<link rel="stylesheet" href="assets/css/ui.css?v=5">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <nav class="gnav" aria-label="Primary"><div class="logo"><a href="index.html" aria-label="Mohamed Mostafa — home">M. MOSTAFA<span>.</span></a></div><div class="links" id="navlinks"><a href="#projects">Work</a><a href="#research">Research</a><span class="navdrop"><button type="button" class="navdrop-btn active" aria-expanded="false" aria-haspopup="true" aria-controls="tracks-menu">Tracks ▾</button><span class="navmenu" id="tracks-menu" role="menu" hidden><a role="menuitem" href="health-informatics.html">Health Informatics</a><a role="menuitem" href="bioinformatics.html" class="active" aria-current="page">Bioinformatics</a></span></span><a href="#about">About</a><a href="#contact">Contact</a></div><div class="nav-actions"><span class="cvdrop"><button type="button" class="cvdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="cv-menu">CV ▾</button><span class="cvmenu" id="cv-menu" role="menu" hidden><a role="menuitem" href="assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF)</a><a role="menuitem" href="assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf">Bioinformatics CV (PDF)</a></span></span><button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div></nav><main id="main"><header class="hero compact"><div class="hero-main">
@@ -422,6 +422,7 @@ structural reanalysis — is presented in full in the Research section above and
 <a class="cardlink" href="assets/pdf/P5_case_study.pdf" aria-label="TCGA-BRCA Multi-omics Analysis case study"><div class="thumb"><img src="assets/img/P5.webp" alt="TCGA-BRCA Multi-omics Analysis" loading="lazy" width="1747" height="942"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 10</span><span class="lay2">Bioinformatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P5_case_study.pdf">TCGA-BRCA Multi-omics Analysis</a></h3>
+<p class="plain">Compares breast tumours with normal tissue to find genes that behave differently, and says clearly which conclusions the data cannot support.</p>
 <div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Secondary Analysis · Public Data</span></div>
 <p class="obj"><span>Objective</span>Characterize differential expression and driver mutation frequencies in a PAM50-stratified TCGA-BRCA cohort, and evaluate survival association with honest power assessment.</p>
 <p class="obj"><span>Problem</span>Multi-omics analysis is easy to over-claim: thousands of DE genes and a survival curve can make any cohort look prognostic.</p>
@@ -435,6 +436,7 @@ structural reanalysis — is presented in full in the Research section above and
 <a class="cardlink" href="assets/pdf/P4_case_study.pdf" aria-label="Reproducible RNA-seq Analysis Pipeline case study"><div class="thumb"><img src="assets/img/P4.webp" alt="Reproducible RNA-seq Analysis Pipeline" loading="lazy" width="1394" height="856"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 11</span><span class="lay2">Bioinformatics</span></div>
 <h3><a class="tlink" href="assets/pdf/P4_case_study.pdf">Reproducible RNA-seq Analysis Pipeline</a></h3>
+<p class="plain">An automated pipeline that turns raw sequencing files into a list of changed genes, checked by recovering a response biologists already know.</p>
 <div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Secondary Analysis · Public Data</span></div>
 <p class="obj"><span>Objective</span>Build a reproducible, resumable Nextflow RNA-seq pipeline and validate it by recovering the known PHO regulon response from raw reads.</p>
 <p class="obj"><span>Problem</span>RNA-seq pipelines are infrastructure: they must run unattended, resume after failure, and produce numbers a biologist can defend.</p>
@@ -448,6 +450,7 @@ structural reanalysis — is presented in full in the Research section above and
 <a class="cardlink" href="assets/pdf/P1_case_study.pdf" aria-label="Clinical Genomics FHIR Pipeline case study"><div class="thumb"><img src="assets/img/P1.webp" alt="Clinical Genomics FHIR Pipeline" loading="lazy" width="1552" height="702"></div></a>
 <div class="cbody"><div class="meta"><span class="pid2">Project 09</span><span class="lay2">Bridge · both pathways</span></div>
 <h3><a class="tlink" href="assets/pdf/P1_case_study.pdf">Clinical Genomics FHIR Pipeline</a></h3>
+<p class="plain">Turns raw genetic test data into a report a clinician can read and a format a health record system can receive, with example medication and risk alerts.</p>
 <div class="badges"><span class="badge status">Implemented Project</span><span class="badge data">Real Public Variants + Demo Patient</span></div>
 <p class="obj"><span>Objective</span>Convert a VCF of real ClinVar variants into a validated FHIR Genomics bundle and a clinician-ready report with illustrative decision-support alerts for a demonstration patient.</p>
 <p class="obj"><span>Problem</span>Genomic results fail patients when they arrive as raw variant tables; between the VCF and the clinician sit annotation, significance classification and decision support — the last mile most pipelines skip.</p>

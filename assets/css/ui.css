@@ -65,3 +65,9 @@
 .opento{margin-top:20px;padding-left:14px;border-left:3px solid var(--teal);max-width:60ch;font-size:16px;line-height:1.6;color:var(--ink)}
 .opento b{color:var(--teal)}
 .opento span{display:block;color:var(--mut);font-size:15px}
+
+/* Plain-language line: what the project is for, before the technical result */
+.plain{color:var(--ink);font-size:16px;line-height:1.55;margin:8px 0 4px}
+.idx-table .plain{display:block;color:#d9d2f7;font-size:14px;font-weight:400;margin:6px 0 0}
+.idx-table td:first-child{width:34%}
+@media(max-width:760px){.idx-table td:first-child{width:auto}.idx-table .plain{font-size:15px;line-height:1.55}}
