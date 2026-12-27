@@ -43,7 +43,7 @@
   /* ---------------- Bioinformatics: DNA helix ---------------- */
   const bio = {
     cap: ['DNA · live render', 'DNA · sequence view'],
-    btn: ['🧬 Explore the data dimension →', '← See the human behind the data'],
+    btn: ['Explore the data dimension →', '← See the human behind the data'],
     draw(t, m) {
       const A = area(), N = 110, bases = 'ACGT', cols = [C.vio, C.teal, C.gold, C.coral];
       const cx = (A.x0 + A.x1) / 2 + mx * W * .05, amp = Math.min(W * .17, (A.y1 - A.y0) * .32);
@@ -92,7 +92,7 @@
   const flowEdges = [['mon', 'hl7', 'ORU'], ['lis', 'hl7', 'ORU'], ['adt', 'hl7', 'ADT'], ['hl7', 'fhir', 'Bundle'], ['fhir', 'omop', 'measurement'], ['fhir', 'kpi', 'Encounter']];
   const hi = {
     cap: ['Vital signs · simulated monitor', 'HL7 v2 → FHIR R4 → OMOP · data flow'],
-    btn: ['🩺 Follow the data flow →', '← Back to the bedside monitor'],
+    btn: ['Follow the data flow →', '← Back to the bedside monitor'],
     draw(t, m) { m ? this.flow(t) : this.monitor(t); },
     monitor(t) {
       const A = area(), narrow = (A.x1 - A.x0) < 330 * D;
@@ -178,7 +178,7 @@
   const lerp = (a, b, u) => a + (b - a) * u;
   const da = {
     cap: ['KPI dashboard · illustrative data', 'k-means segmentation · illustrative data'],
-    btn: ['📊 Run customer segmentation →', '← Back to the dashboard'],
+    btn: ['Run customer segmentation →', '← Back to the dashboard'],
     draw(t, m) { m ? this.kmeans(t) : this.dash(t); },
     dash(t) {
       const A = area(), w = A.x1 - A.x0, h = A.y1 - A.y0, cyc = 7, c = Math.floor(t / cyc), u = ease(clamp((t % cyc) / 1.4, 0, 1));
@@ -263,7 +263,7 @@
   const STREAM = ['ACGTTGCAGGATCCAT', 'OBX|8867-4|HR|72|bpm|PID|ADT^A01|', '12.4%·0.669·38%·+150·99.2%·'];
   const bridge = {
     cap: ['Molecule → patient → decision', 'Data dimension · sequence → message → metric'],
-    btn: ['🧬 Explore the data dimension →', '← See the human behind the data'],
+    btn: ['Explore the data dimension →', '← See the human behind the data'],
     path(A, t, flat) { // sampled snake path through three bands; each point tagged with band & colour
       const bh = (A.y1 - A.y0) / 3, R = bh / 2, y0 = A.y0 + bh * .5, y1 = y0 + 2 * R, y2 = y1 + 2 * R;
       const rx = Math.min(R * .55, 30 * D), xa = A.x0 + rx + 4 * D, xb = A.x1 - rx - 4 * D, st = 3 * D, P = [];

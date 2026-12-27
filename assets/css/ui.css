@@ -1,0 +1,62 @@
+/* Shared UI refinements for the main pages. Loaded after each page's inline styles. */
+
+/* Specialty chips: one accent each, matching the hero animation tabs */
+.idline .chip:nth-of-type(1){border-color:rgba(45,212,191,.5);background:rgba(45,212,191,.09)}
+.idline .chip:nth-of-type(2){border-color:rgba(139,92,246,.55);background:rgba(94,23,235,.14)}
+.idline .chip:nth-of-type(3){border-color:rgba(232,193,90,.5);background:rgba(232,193,90,.08)}
+
+/* Hero animation toggle is secondary to the page's main call to action */
+.dimbtn{background:rgba(7,5,16,.72);border:1px solid rgba(255,255,255,.22);color:var(--ink);font-weight:600;box-shadow:none;animation:none;min-height:44px}
+.dimbtn:hover{filter:none;border-color:var(--teal);color:#fff}
+
+/* Reading size */
+.flag-result,.rescard p:not(.small):not(.pubmeta):not(.leg),.rescard li{font-size:16px}
+
+/* Research cards: conclusion first, full record on demand */
+.resmore{margin-top:16px;border:1px solid var(--line);border-radius:14px;padding:0 18px}
+.resmore>summary{cursor:pointer;min-height:48px;padding:12px 0;line-height:1.5;font-weight:600;color:var(--teal)}
+.resmore>summary:hover{color:#fff}
+.resmore[open]{padding-bottom:18px}
+.resmore>summary:focus-visible,details.allcards>summary:focus-visible,.testverify summary:focus-visible,.twrap:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+
+/* Targets: 24px minimum with a mouse, 44px on touch-sized screens */
+.idx-table td a,.tvtable td a{display:inline-flex;align-items:center;min-height:28px}
+.proof a{padding:4px 10px}
+
+@media(max-width:760px){
+ .idx-table{min-width:0;background:none}
+ .twrap:has(>.idx-table){border:0;overflow:visible}
+ .idx-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .idx-table tbody,.idx-table tr,.idx-table td{display:block}
+ .idx-table tr{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+ .idx-table td{border:0;padding:0;margin-top:10px;font-size:15px}
+ .idx-table td:first-child{margin-top:0;font-size:17px;line-height:1.4}
+ .idx-table td[data-label]::before{content:attr(data-label);display:block;color:var(--mut);font-size:12px;margin-bottom:2px}
+ .idx-table .links-cell{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+ .idx-table .links-cell .dotsep{display:none}
+ .idx-table .links-cell a,.idx-table .links-cell .chart-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin:0;border:1px solid rgba(45,212,191,.6);border-radius:999px;font:600 14px 'Space Grotesk',system-ui,sans-serif;text-decoration:none}
+ .proof a{padding:11px 14px;margin:0 6px 8px 0}
+ .iconlinks a{min-height:44px}
+ .tvtable td a{min-height:44px}
+}
+
+.hstat a{display:inline-block;min-height:24px;line-height:24px}
+.testverify summary{min-height:28px;line-height:28px}
+#contact p a{display:inline-block;min-height:28px;line-height:28px}
+
+/* Phones: use the full width and trim nested padding */
+@media(max-width:640px){
+ section{padding:56px 5vw}
+ .rescard{padding:20px 18px}
+ .resmore{padding:0 14px}
+ .resmore .bio{padding:18px 16px}
+ .resmore .pipe span{padding:5px 11px;border-radius:12px}
+ .tl{grid-template-columns:minmax(0,1fr);gap:4px;padding:16px 0}
+ .tl .dot{display:none}
+ .tl .yr{font-size:15px}
+ .skillgroup{padding:18px 16px}
+ .svc .s{padding:18px}
+ .svc .n{display:none}
+ .idx-table tr{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
+ .idx-table td:first-child,.idx-table td[data-label="Headline result"],.idx-table .links-cell{grid-column:1/-1}
+}

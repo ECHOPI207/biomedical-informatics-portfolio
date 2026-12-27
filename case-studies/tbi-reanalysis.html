@@ -6,8 +6,18 @@
 <title>TBI Biomarker Structural Reanalysis — Case Study · Mohamed Mostafa</title>
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/favicon.png">
-<meta name="description" content="Reproducing a published structural-bioinformatics study of GFAP, S100B and UCHL-1 in versioned code: 447 thesis-era models rescored, a 44-row audit, and an interactive 3D viewer.">
-<link rel="stylesheet" href="assets/case.css">
+<meta name="description" content="Case study: a published TBI biomarker study rebuilt in code, with 447 models rescored, a 44-row audit of its claims and an interactive 3D viewer.">
+<link rel="canonical" href="https://echopi207.github.io/biomedical-informatics-portfolio/case-studies/tbi-reanalysis.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TBI Biomarker Structural Reanalysis — Case Study · Mohamed Mostafa">
+<meta property="og:description" content="Case study: a published TBI biomarker study rebuilt in code, with 447 models rescored, a 44-row audit of its claims and an interactive 3D viewer.">
+<meta property="og:url" content="https://echopi207.github.io/biomedical-informatics-portfolio/case-studies/tbi-reanalysis.html">
+<meta property="og:image" content="https://echopi207.github.io/biomedical-informatics-portfolio/assets/img/og-card.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/case.css?v=2">
 </head>
 <body>
 <nav class="gnav" aria-label="Primary"><div class="logo"><a href="../index.html" aria-label="Mohamed Mostafa — home">M. MOSTAFA<span>.</span></a></div><div class="links" id="navlinks"><a href="../index.html#work">Work</a><a href="../index.html#research" class="active" aria-current="page">Research</a><span class="navdrop"><button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="tracks-menu">Tracks ▾</button><span class="navmenu" id="tracks-menu" role="menu" hidden><a role="menuitem" href="../health-informatics.html">Health Informatics</a><a role="menuitem" href="../bioinformatics.html">Bioinformatics</a></span></span><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></div><div class="nav-actions"><span class="cvdrop"><button type="button" class="cvdrop-btn" aria-expanded="false" aria-haspopup="true" aria-controls="cv-menu">CV ▾</button><span class="cvmenu" id="cv-menu" role="menu" hidden><a role="menuitem" href="../assets/pdf/Mohamed_Mostafa_CV_Health_Informatics.pdf">Health Informatics CV (PDF)</a><a role="menuitem" href="../assets/pdf/Mohamed_Mostafa_CV_Bioinformatics.pdf">Bioinformatics CV (PDF)</a></span></span><button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div></nav>
@@ -15,7 +25,7 @@
 <p class="kicker">Case study · Project 12 · Research reproducibility</p>
 <h1>Reproducing a published structural study in code</h1>
 <p class="lede">The published study characterised three traumatic-brain-injury biomarkers — GFAP, S100B and UCHL-1 — through roughly forty web servers, with results transcribed by hand and no code preserved. This project rebuilds that analysis in versioned code and grades every published number against recomputation. The verdict is mixed in the most useful way: the domain architecture, catalytic triad and conservation analysis reproduce exactly, while the headline burial inference and half of the model ranking do not.</p>
-<img class="heroimg" src="../assets/img/P12.webp" alt="AlphaFold models of GFAP, S100B and UCHL-1 coloured by per-residue pLDDT confidence">
+<img class="heroimg" src="../assets/img/P12.webp" alt="AlphaFold models of GFAP, S100B and UCHL-1 coloured by per-residue pLDDT confidence" width="1200" height="524">
 <div class="grid">
   <div class="card stat"><div class="n">447</div><div class="l">Thesis-era PDB models rescored (GFAP 344 · S100B 92 · UCHL-1 11)</div></div>
   <div class="card stat"><div class="n">44</div><div class="l">Audit rows: 38 thesis claims + 6 extension analyses</div></div>
