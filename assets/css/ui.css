@@ -60,3 +60,8 @@
  .idx-table tr{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
  .idx-table td:first-child,.idx-table td[data-label="Headline result"],.idx-table .links-cell{grid-column:1/-1}
 }
+
+/* Availability line in the home hero */
+.opento{margin-top:20px;padding-left:14px;border-left:3px solid var(--teal);max-width:60ch;font-size:16px;line-height:1.6;color:var(--ink)}
+.opento b{color:var(--teal)}
+.opento span{display:block;color:var(--mut);font-size:15px}
